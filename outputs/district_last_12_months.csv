@@ -1,0 +1,71 @@
+council_district,family,requests
+1,Animal services,929
+1,Health & environment,315
+1,Neighborhood & property,1137
+1,Other,241
+1,Parking,373
+1,Parks & trees,1034
+1,Snow,20
+1,Solid waste,6421
+1,Streets & public works,3020
+1,Water & sewer,1518
+2,Animal services,1392
+2,Health & environment,510
+2,Neighborhood & property,2128
+2,Other,275
+2,Parking,312
+2,Parks & trees,1364
+2,Snow,42
+2,Solid waste,5064
+2,Streets & public works,2759
+2,Water & sewer,1979
+3,Animal services,4737
+3,Health & environment,1455
+3,Neighborhood & property,9553
+3,Other,600
+3,Parking,1004
+3,Parks & trees,1853
+3,Snow,70
+3,Solid waste,9611
+3,Streets & public works,3595
+3,Water & sewer,2869
+4,Animal services,2654
+4,Health & environment,1300
+4,Neighborhood & property,4529
+4,Other,768
+4,Parking,911
+4,Parks & trees,2478
+4,Snow,47
+4,Solid waste,5855
+4,Streets & public works,5537
+4,Water & sewer,2728
+5,Animal services,4313
+5,Health & environment,1270
+5,Neighborhood & property,6945
+5,Other,498
+5,Parking,652
+5,Parks & trees,1605
+5,Snow,110
+5,Solid waste,10121
+5,Streets & public works,3345
+5,Water & sewer,3008
+6,Animal services,1561
+6,Health & environment,668
+6,Neighborhood & property,2615
+6,Other,520
+6,Parking,389
+6,Parks & trees,3349
+6,Snow,57
+6,Solid waste,8311
+6,Streets & public works,4748
+6,Water & sewer,3172
+Unknown,Animal services,586
+Unknown,Health & environment,371
+Unknown,Neighborhood & property,620
+Unknown,Other,2086
+Unknown,Parking,347
+Unknown,Parks & trees,206
+Unknown,Snow,211
+Unknown,Solid waste,1744
+Unknown,Streets & public works,1052
+Unknown,Water & sewer,720

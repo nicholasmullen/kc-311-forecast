@@ -1,0 +1,2746 @@
+family,week_start,requests,in_core
+Animal services,2025-06-02,1,False
+Animal services,2025-06-09,11,False
+Animal services,2025-06-16,0,False
+Animal services,2025-06-23,0,False
+Animal services,2025-06-30,0,False
+Animal services,2025-07-07,0,False
+Animal services,2025-07-14,0,False
+Animal services,2025-07-21,0,False
+Animal services,2025-07-28,231,False
+Animal services,2025-08-04,407,False
+Animal services,2025-08-11,346,False
+Animal services,2025-08-18,349,False
+Animal services,2025-08-25,366,False
+Animal services,2025-09-01,335,False
+Animal services,2025-09-08,324,False
+Animal services,2025-09-15,305,False
+Animal services,2025-09-22,314,False
+Animal services,2025-09-29,313,False
+Animal services,2025-10-06,342,False
+Animal services,2025-10-13,334,False
+Animal services,2025-10-20,305,False
+Animal services,2025-10-27,325,False
+Animal services,2025-11-03,282,False
+Animal services,2025-11-10,292,False
+Animal services,2025-11-17,314,False
+Animal services,2025-11-24,250,False
+Animal services,2025-12-01,291,False
+Animal services,2025-12-08,297,False
+Animal services,2025-12-15,324,False
+Animal services,2025-12-22,288,False
+Animal services,2025-12-29,308,False
+Animal services,2026-01-05,317,False
+Animal services,2026-01-12,298,False
+Animal services,2026-01-19,399,False
+Animal services,2026-01-26,254,False
+Animal services,2026-02-02,291,False
+Animal services,2026-02-09,291,False
+Animal services,2026-02-16,282,False
+Animal services,2026-02-23,307,False
+Animal services,2026-03-02,323,False
+Animal services,2026-03-09,327,False
+Animal services,2026-03-16,287,False
+Animal services,2026-03-23,326,False
+Animal services,2026-03-30,312,False
+Animal services,2026-04-06,343,False
+Animal services,2026-04-13,371,False
+Animal services,2026-04-20,352,False
+Animal services,2026-04-27,349,False
+Animal services,2026-05-04,330,False
+Animal services,2026-05-11,311,False
+Animal services,2026-05-18,342,False
+Animal services,2026-05-25,331,False
+Animal services,2026-06-01,319,False
+Animal services,2026-06-08,383,False
+Animal services,2026-06-15,329,False
+Animal services,2026-06-22,333,False
+Animal services,2026-06-29,355,False
+Animal services,2026-07-06,368,False
+Animal services,2026-07-13,302,False
+Animal services,2026-07-20,323,False
+Animal services,2026-07-27,317,False
+Animal services,2026-08-03,311,False
+Animal services,2026-08-10,290,False
+Animal services,2026-08-17,218,False
+Animal services,2026-08-24,309,False
+Animal services,2026-08-31,318,False
+Animal services,2026-09-07,323,False
+Animal services,2026-09-14,285,False
+Animal services,2026-09-21,313,False
+Animal services,2026-09-28,269,False
+Animal services,2026-10-05,295,False
+Animal services,2026-10-12,309,False
+Animal services,2026-10-19,267,False
+Animal services,2026-10-26,328,False
+Animal services,2026-11-02,277,False
+Animal services,2026-11-09,276,False
+Animal services,2026-11-16,274,False
+Animal services,2026-11-23,196,False
+Animal services,2026-11-30,264,False
+Health & environment,2021-03-01,39,True
+Health & environment,2021-03-08,110,True
+Health & environment,2021-03-15,77,True
+Health & environment,2021-03-22,95,True
+Health & environment,2021-03-29,101,True
+Health & environment,2021-04-05,122,True
+Health & environment,2021-04-12,115,True
+Health & environment,2021-04-19,103,True
+Health & environment,2021-04-26,105,True
+Health & environment,2021-05-03,119,True
+Health & environment,2021-05-10,93,True
+Health & environment,2021-05-17,104,True
+Health & environment,2021-05-24,107,True
+Health & environment,2021-05-31,74,True
+Health & environment,2021-06-07,125,True
+Health & environment,2021-06-14,75,True
+Health & environment,2021-06-21,114,True
+Health & environment,2021-06-28,103,True
+Health & environment,2021-07-05,97,True
+Health & environment,2021-07-12,125,True
+Health & environment,2021-07-19,111,True
+Health & environment,2021-07-26,115,True
+Health & environment,2021-08-02,233,True
+Health & environment,2021-08-09,204,True
+Health & environment,2021-08-16,161,True
+Health & environment,2021-08-23,191,True
+Health & environment,2021-08-30,166,True
+Health & environment,2021-09-06,148,True
+Health & environment,2021-09-13,150,True
+Health & environment,2021-09-20,130,True
+Health & environment,2021-09-27,160,True
+Health & environment,2021-10-04,156,True
+Health & environment,2021-10-11,122,True
+Health & environment,2021-10-18,139,True
+Health & environment,2021-10-25,97,True
+Health & environment,2021-11-01,105,True
+Health & environment,2021-11-08,74,True
+Health & environment,2021-11-15,76,True
+Health & environment,2021-11-22,37,True
+Health & environment,2021-11-29,79,True
+Health & environment,2021-12-06,82,True
+Health & environment,2021-12-13,76,True
+Health & environment,2021-12-20,55,True
+Health & environment,2021-12-27,58,True
+Health & environment,2022-01-03,98,True
+Health & environment,2022-01-10,99,True
+Health & environment,2022-01-17,65,True
+Health & environment,2022-01-24,84,True
+Health & environment,2022-01-31,71,True
+Health & environment,2022-02-07,75,True
+Health & environment,2022-02-14,76,True
+Health & environment,2022-02-21,60,True
+Health & environment,2022-02-28,84,True
+Health & environment,2022-03-07,56,True
+Health & environment,2022-03-14,101,True
+Health & environment,2022-03-21,74,True
+Health & environment,2022-03-28,77,True
+Health & environment,2022-04-04,69,True
+Health & environment,2022-04-11,73,True
+Health & environment,2022-04-18,91,True
+Health & environment,2022-04-25,90,True
+Health & environment,2022-05-02,74,True
+Health & environment,2022-05-09,128,True
+Health & environment,2022-05-16,96,True
+Health & environment,2022-05-23,108,True
+Health & environment,2022-05-30,78,True
+Health & environment,2022-06-06,117,True
+Health & environment,2022-06-13,140,True
+Health & environment,2022-06-20,122,True
+Health & environment,2022-06-27,105,True
+Health & environment,2022-07-04,91,True
+Health & environment,2022-07-11,86,True
+Health & environment,2022-07-18,99,True
+Health & environment,2022-07-25,113,True
+Health & environment,2022-08-01,131,True
+Health & environment,2022-08-08,134,True
+Health & environment,2022-08-15,99,True
+Health & environment,2022-08-22,116,True
+Health & environment,2022-08-29,118,True
+Health & environment,2022-09-05,90,True
+Health & environment,2022-09-12,86,True
+Health & environment,2022-09-19,105,True
+Health & environment,2022-09-26,105,True
+Health & environment,2022-10-03,118,True
+Health & environment,2022-10-10,86,True
+Health & environment,2022-10-17,108,True
+Health & environment,2022-10-24,88,True
+Health & environment,2022-10-31,95,True
+Health & environment,2022-11-07,71,True
+Health & environment,2022-11-14,70,True
+Health & environment,2022-11-21,47,True
+Health & environment,2022-11-28,96,True
+Health & environment,2022-12-05,84,True
+Health & environment,2022-12-12,82,True
+Health & environment,2022-12-19,65,True
+Health & environment,2022-12-26,101,True
+Health & environment,2023-01-02,77,True
+Health & environment,2023-01-09,100,True
+Health & environment,2023-01-16,73,True
+Health & environment,2023-01-23,60,True
+Health & environment,2023-01-30,74,True
+Health & environment,2023-02-06,88,True
+Health & environment,2023-02-13,62,True
+Health & environment,2023-02-20,73,True
+Health & environment,2023-02-27,73,True
+Health & environment,2023-03-06,76,True
+Health & environment,2023-03-13,59,True
+Health & environment,2023-03-20,74,True
+Health & environment,2023-03-27,70,True
+Health & environment,2023-04-03,70,True
+Health & environment,2023-04-10,107,True
+Health & environment,2023-04-17,124,True
+Health & environment,2023-04-24,99,True
+Health & environment,2023-05-01,66,True
+Health & environment,2023-05-08,117,True
+Health & environment,2023-05-15,109,True
+Health & environment,2023-05-22,87,True
+Health & environment,2023-05-29,94,True
+Health & environment,2023-06-05,95,True
+Health & environment,2023-06-12,89,True
+Health & environment,2023-06-19,69,True
+Health & environment,2023-06-26,97,True
+Health & environment,2023-07-03,78,True
+Health & environment,2023-07-10,128,True
+Health & environment,2023-07-17,104,True
+Health & environment,2023-07-24,86,True
+Health & environment,2023-07-31,116,True
+Health & environment,2023-08-07,103,True
+Health & environment,2023-08-14,122,True
+Health & environment,2023-08-21,126,True
+Health & environment,2023-08-28,147,True
+Health & environment,2023-09-04,107,True
+Health & environment,2023-09-11,113,True
+Health & environment,2023-09-18,104,True
+Health & environment,2023-09-25,113,True
+Health & environment,2023-10-02,87,True
+Health & environment,2023-10-09,90,True
+Health & environment,2023-10-16,92,True
+Health & environment,2023-10-23,115,True
+Health & environment,2023-10-30,88,True
+Health & environment,2023-11-06,58,True
+Health & environment,2023-11-13,113,True
+Health & environment,2023-11-20,67,True
+Health & environment,2023-11-27,70,True
+Health & environment,2023-12-04,84,True
+Health & environment,2023-12-11,94,True
+Health & environment,2023-12-18,60,True
+Health & environment,2023-12-25,46,True
+Health & environment,2024-01-01,47,True
+Health & environment,2024-01-08,70,True
+Health & environment,2024-01-15,133,True
+Health & environment,2024-01-22,87,True
+Health & environment,2024-01-29,93,True
+Health & environment,2024-02-05,69,True
+Health & environment,2024-02-12,52,True
+Health & environment,2024-02-19,64,True
+Health & environment,2024-02-26,76,True
+Health & environment,2024-03-04,60,True
+Health & environment,2024-03-11,81,True
+Health & environment,2024-03-18,79,True
+Health & environment,2024-03-25,77,True
+Health & environment,2024-04-01,76,True
+Health & environment,2024-04-08,83,True
+Health & environment,2024-04-15,87,True
+Health & environment,2024-04-22,79,True
+Health & environment,2024-04-29,103,True
+Health & environment,2024-05-06,62,True
+Health & environment,2024-05-13,66,True
+Health & environment,2024-05-20,132,True
+Health & environment,2024-05-27,126,True
+Health & environment,2024-06-03,118,True
+Health & environment,2024-06-10,94,True
+Health & environment,2024-06-17,90,True
+Health & environment,2024-06-24,106,True
+Health & environment,2024-07-01,135,True
+Health & environment,2024-07-08,108,True
+Health & environment,2024-07-15,129,True
+Health & environment,2024-07-22,102,True
+Health & environment,2024-07-29,88,True
+Health & environment,2024-08-05,114,True
+Health & environment,2024-08-12,102,True
+Health & environment,2024-08-19,114,True
+Health & environment,2024-08-26,122,True
+Health & environment,2024-09-02,74,True
+Health & environment,2024-09-09,97,True
+Health & environment,2024-09-16,91,True
+Health & environment,2024-09-23,110,True
+Health & environment,2024-09-30,119,True
+Health & environment,2024-10-07,125,True
+Health & environment,2024-10-14,111,True
+Health & environment,2024-10-21,94,True
+Health & environment,2024-10-28,95,True
+Health & environment,2024-11-04,92,True
+Health & environment,2024-11-11,93,True
+Health & environment,2024-11-18,109,True
+Health & environment,2024-11-25,45,True
+Health & environment,2024-12-02,87,True
+Health & environment,2024-12-09,78,True
+Health & environment,2024-12-16,79,True
+Health & environment,2024-12-23,50,True
+Health & environment,2024-12-30,62,True
+Health & environment,2025-01-06,62,True
+Health & environment,2025-01-13,75,True
+Health & environment,2025-01-20,76,True
+Health & environment,2025-01-27,80,True
+Health & environment,2025-02-03,65,True
+Health & environment,2025-02-10,78,True
+Health & environment,2025-02-17,50,True
+Health & environment,2025-02-24,71,True
+Health & environment,2025-03-03,80,True
+Health & environment,2025-03-10,71,True
+Health & environment,2025-03-17,110,True
+Health & environment,2025-03-24,81,True
+Health & environment,2025-03-31,84,True
+Health & environment,2025-04-07,110,True
+Health & environment,2025-04-14,86,True
+Health & environment,2025-04-21,123,True
+Health & environment,2025-04-28,97,True
+Health & environment,2025-05-05,89,True
+Health & environment,2025-05-12,113,True
+Health & environment,2025-05-19,111,True
+Health & environment,2025-05-26,121,True
+Health & environment,2025-06-02,116,True
+Health & environment,2025-06-09,121,True
+Health & environment,2025-06-16,86,True
+Health & environment,2025-06-23,145,True
+Health & environment,2025-06-30,130,True
+Health & environment,2025-07-07,124,True
+Health & environment,2025-07-14,152,True
+Health & environment,2025-07-21,139,True
+Health & environment,2025-07-28,142,True
+Health & environment,2025-08-04,116,True
+Health & environment,2025-08-11,122,True
+Health & environment,2025-08-18,116,True
+Health & environment,2025-08-25,129,True
+Health & environment,2025-09-01,77,True
+Health & environment,2025-09-08,104,True
+Health & environment,2025-09-15,96,True
+Health & environment,2025-09-22,96,True
+Health & environment,2025-09-29,118,True
+Health & environment,2025-10-06,107,True
+Health & environment,2025-10-13,109,True
+Health & environment,2025-10-20,92,True
+Health & environment,2025-10-27,99,True
+Health & environment,2025-11-03,101,True
+Health & environment,2025-11-10,152,True
+Health & environment,2025-11-17,102,True
+Health & environment,2025-11-24,60,True
+Health & environment,2025-12-01,92,True
+Health & environment,2025-12-08,94,True
+Health & environment,2025-12-15,78,True
+Health & environment,2025-12-22,57,True
+Health & environment,2025-12-29,87,True
+Health & environment,2026-01-05,111,True
+Health & environment,2026-01-12,82,True
+Health & environment,2026-01-19,90,True
+Health & environment,2026-01-26,107,True
+Health & environment,2026-02-02,102,True
+Health & environment,2026-02-09,86,True
+Health & environment,2026-02-16,87,True
+Health & environment,2026-02-23,91,True
+Health & environment,2026-03-02,104,True
+Health & environment,2026-03-09,118,True
+Health & environment,2026-03-16,96,True
+Health & environment,2026-03-23,135,True
+Health & environment,2026-03-30,122,True
+Health & environment,2026-04-06,128,True
+Health & environment,2026-04-13,147,True
+Health & environment,2026-04-20,141,True
+Health & environment,2026-04-27,120,True
+Health & environment,2026-05-04,124,True
+Health & environment,2026-05-11,108,True
+Health & environment,2026-05-18,103,True
+Health & environment,2026-05-25,108,True
+Health & environment,2026-06-01,137,True
+Health & environment,2026-06-08,147,True
+Health & environment,2026-06-15,107,True
+Health & environment,2026-06-22,143,True
+Health & environment,2026-06-29,172,True
+Health & environment,2026-07-06,140,True
+Health & environment,2026-07-13,138,True
+Health & environment,2026-07-20,143,True
+Health & environment,2026-07-27,110,True
+Health & environment,2026-08-03,119,True
+Health & environment,2026-08-10,129,True
+Health & environment,2026-08-17,105,True
+Health & environment,2026-08-24,129,True
+Health & environment,2026-08-31,119,True
+Health & environment,2026-09-07,151,True
+Health & environment,2026-09-14,110,True
+Health & environment,2026-09-21,117,True
+Health & environment,2026-09-28,107,True
+Health & environment,2026-10-05,126,True
+Health & environment,2026-10-12,99,True
+Health & environment,2026-10-19,113,True
+Health & environment,2026-10-26,115,True
+Health & environment,2026-11-02,103,True
+Health & environment,2026-11-09,98,True
+Health & environment,2026-11-16,115,True
+Health & environment,2026-11-23,60,True
+Health & environment,2026-11-30,90,True
+Neighborhood & property,2021-03-01,40,True
+Neighborhood & property,2021-03-08,122,True
+Neighborhood & property,2021-03-15,115,True
+Neighborhood & property,2021-03-22,132,True
+Neighborhood & property,2021-03-29,137,True
+Neighborhood & property,2021-04-05,144,True
+Neighborhood & property,2021-04-12,148,True
+Neighborhood & property,2021-04-19,113,True
+Neighborhood & property,2021-04-26,196,True
+Neighborhood & property,2021-05-03,556,True
+Neighborhood & property,2021-05-10,716,True
+Neighborhood & property,2021-05-17,1143,True
+Neighborhood & property,2021-05-24,1241,True
+Neighborhood & property,2021-05-31,875,True
+Neighborhood & property,2021-06-07,1081,True
+Neighborhood & property,2021-06-14,663,True
+Neighborhood & property,2021-06-21,795,True
+Neighborhood & property,2021-06-28,767,True
+Neighborhood & property,2021-07-05,570,True
+Neighborhood & property,2021-07-12,794,True
+Neighborhood & property,2021-07-19,2426,True
+Neighborhood & property,2021-07-26,905,True
+Neighborhood & property,2021-08-02,680,True
+Neighborhood & property,2021-08-09,606,True
+Neighborhood & property,2021-08-16,508,True
+Neighborhood & property,2021-08-23,513,True
+Neighborhood & property,2021-08-30,471,True
+Neighborhood & property,2021-09-06,425,True
+Neighborhood & property,2021-09-13,489,True
+Neighborhood & property,2021-09-20,390,True
+Neighborhood & property,2021-09-27,405,True
+Neighborhood & property,2021-10-04,374,True
+Neighborhood & property,2021-10-11,374,True
+Neighborhood & property,2021-10-18,386,True
+Neighborhood & property,2021-10-25,404,True
+Neighborhood & property,2021-11-01,305,True
+Neighborhood & property,2021-11-08,235,True
+Neighborhood & property,2021-11-15,265,True
+Neighborhood & property,2021-11-22,142,True
+Neighborhood & property,2021-11-29,254,True
+Neighborhood & property,2021-12-06,222,True
+Neighborhood & property,2021-12-13,212,True
+Neighborhood & property,2021-12-20,161,True
+Neighborhood & property,2021-12-27,185,True
+Neighborhood & property,2022-01-03,148,True
+Neighborhood & property,2022-01-10,208,True
+Neighborhood & property,2022-01-17,146,True
+Neighborhood & property,2022-01-24,222,True
+Neighborhood & property,2022-01-31,148,True
+Neighborhood & property,2022-02-07,234,True
+Neighborhood & property,2022-02-14,185,True
+Neighborhood & property,2022-02-21,147,True
+Neighborhood & property,2022-02-28,312,True
+Neighborhood & property,2022-03-07,181,True
+Neighborhood & property,2022-03-14,285,True
+Neighborhood & property,2022-03-21,309,True
+Neighborhood & property,2022-03-28,330,True
+Neighborhood & property,2022-04-04,286,True
+Neighborhood & property,2022-04-11,339,True
+Neighborhood & property,2022-04-18,360,True
+Neighborhood & property,2022-04-25,432,True
+Neighborhood & property,2022-05-02,421,True
+Neighborhood & property,2022-05-09,732,True
+Neighborhood & property,2022-05-16,745,True
+Neighborhood & property,2022-05-23,644,True
+Neighborhood & property,2022-05-30,587,True
+Neighborhood & property,2022-06-06,649,True
+Neighborhood & property,2022-06-13,546,True
+Neighborhood & property,2022-06-20,443,True
+Neighborhood & property,2022-06-27,601,True
+Neighborhood & property,2022-07-04,476,True
+Neighborhood & property,2022-07-11,565,True
+Neighborhood & property,2022-07-18,505,True
+Neighborhood & property,2022-07-25,475,True
+Neighborhood & property,2022-08-01,495,True
+Neighborhood & property,2022-08-08,506,True
+Neighborhood & property,2022-08-15,480,True
+Neighborhood & property,2022-08-22,498,True
+Neighborhood & property,2022-08-29,518,True
+Neighborhood & property,2022-09-05,463,True
+Neighborhood & property,2022-09-12,398,True
+Neighborhood & property,2022-09-19,353,True
+Neighborhood & property,2022-09-26,310,True
+Neighborhood & property,2022-10-03,320,True
+Neighborhood & property,2022-10-10,310,True
+Neighborhood & property,2022-10-17,242,True
+Neighborhood & property,2022-10-24,263,True
+Neighborhood & property,2022-10-31,268,True
+Neighborhood & property,2022-11-07,268,True
+Neighborhood & property,2022-11-14,253,True
+Neighborhood & property,2022-11-21,167,True
+Neighborhood & property,2022-11-28,241,True
+Neighborhood & property,2022-12-05,303,True
+Neighborhood & property,2022-12-12,256,True
+Neighborhood & property,2022-12-19,140,True
+Neighborhood & property,2022-12-26,163,True
+Neighborhood & property,2023-01-02,259,True
+Neighborhood & property,2023-01-09,298,True
+Neighborhood & property,2023-01-16,297,True
+Neighborhood & property,2023-01-23,241,True
+Neighborhood & property,2023-01-30,249,True
+Neighborhood & property,2023-02-06,233,True
+Neighborhood & property,2023-02-13,230,True
+Neighborhood & property,2023-02-20,227,True
+Neighborhood & property,2023-02-27,343,True
+Neighborhood & property,2023-03-06,309,True
+Neighborhood & property,2023-03-13,294,True
+Neighborhood & property,2023-03-20,293,True
+Neighborhood & property,2023-03-27,404,True
+Neighborhood & property,2023-04-03,342,True
+Neighborhood & property,2023-04-10,370,True
+Neighborhood & property,2023-04-17,422,True
+Neighborhood & property,2023-04-24,565,True
+Neighborhood & property,2023-05-01,605,True
+Neighborhood & property,2023-05-08,818,True
+Neighborhood & property,2023-05-15,705,True
+Neighborhood & property,2023-05-22,753,True
+Neighborhood & property,2023-05-29,535,True
+Neighborhood & property,2023-06-05,622,True
+Neighborhood & property,2023-06-12,572,True
+Neighborhood & property,2023-06-19,555,True
+Neighborhood & property,2023-06-26,545,True
+Neighborhood & property,2023-07-03,481,True
+Neighborhood & property,2023-07-10,571,True
+Neighborhood & property,2023-07-17,586,True
+Neighborhood & property,2023-07-24,607,True
+Neighborhood & property,2023-07-31,632,True
+Neighborhood & property,2023-08-07,623,True
+Neighborhood & property,2023-08-14,642,True
+Neighborhood & property,2023-08-21,543,True
+Neighborhood & property,2023-08-28,544,True
+Neighborhood & property,2023-09-04,492,True
+Neighborhood & property,2023-09-11,478,True
+Neighborhood & property,2023-09-18,395,True
+Neighborhood & property,2023-09-25,531,True
+Neighborhood & property,2023-10-02,505,True
+Neighborhood & property,2023-10-09,470,True
+Neighborhood & property,2023-10-16,470,True
+Neighborhood & property,2023-10-23,373,True
+Neighborhood & property,2023-10-30,360,True
+Neighborhood & property,2023-11-06,375,True
+Neighborhood & property,2023-11-13,361,True
+Neighborhood & property,2023-11-20,211,True
+Neighborhood & property,2023-11-27,295,True
+Neighborhood & property,2023-12-04,373,True
+Neighborhood & property,2023-12-11,325,True
+Neighborhood & property,2023-12-18,408,True
+Neighborhood & property,2023-12-25,277,True
+Neighborhood & property,2024-01-01,328,True
+Neighborhood & property,2024-01-08,190,True
+Neighborhood & property,2024-01-15,121,True
+Neighborhood & property,2024-01-22,255,True
+Neighborhood & property,2024-01-29,548,True
+Neighborhood & property,2024-02-05,527,True
+Neighborhood & property,2024-02-12,346,True
+Neighborhood & property,2024-02-19,459,True
+Neighborhood & property,2024-02-26,642,True
+Neighborhood & property,2024-03-04,517,True
+Neighborhood & property,2024-03-11,621,True
+Neighborhood & property,2024-03-18,475,True
+Neighborhood & property,2024-03-25,425,True
+Neighborhood & property,2024-04-01,478,True
+Neighborhood & property,2024-04-08,520,True
+Neighborhood & property,2024-04-15,632,True
+Neighborhood & property,2024-04-22,576,True
+Neighborhood & property,2024-04-29,682,True
+Neighborhood & property,2024-05-06,147,True
+Neighborhood & property,2024-05-13,218,True
+Neighborhood & property,2024-05-20,191,True
+Neighborhood & property,2024-05-27,211,True
+Neighborhood & property,2024-06-03,1151,True
+Neighborhood & property,2024-06-10,783,True
+Neighborhood & property,2024-06-17,641,True
+Neighborhood & property,2024-06-24,776,True
+Neighborhood & property,2024-07-01,696,True
+Neighborhood & property,2024-07-08,817,True
+Neighborhood & property,2024-07-15,700,True
+Neighborhood & property,2024-07-22,654,True
+Neighborhood & property,2024-07-29,606,True
+Neighborhood & property,2024-08-05,689,True
+Neighborhood & property,2024-08-12,725,True
+Neighborhood & property,2024-08-19,677,True
+Neighborhood & property,2024-08-26,587,True
+Neighborhood & property,2024-09-02,505,True
+Neighborhood & property,2024-09-09,566,True
+Neighborhood & property,2024-09-16,514,True
+Neighborhood & property,2024-09-23,523,True
+Neighborhood & property,2024-09-30,460,True
+Neighborhood & property,2024-10-07,434,True
+Neighborhood & property,2024-10-14,372,True
+Neighborhood & property,2024-10-21,391,True
+Neighborhood & property,2024-10-28,406,True
+Neighborhood & property,2024-11-04,377,True
+Neighborhood & property,2024-11-11,339,True
+Neighborhood & property,2024-11-18,403,True
+Neighborhood & property,2024-11-25,228,True
+Neighborhood & property,2024-12-02,286,True
+Neighborhood & property,2024-12-09,265,True
+Neighborhood & property,2024-12-16,353,True
+Neighborhood & property,2024-12-23,289,True
+Neighborhood & property,2024-12-30,277,True
+Neighborhood & property,2025-01-06,148,True
+Neighborhood & property,2025-01-13,211,True
+Neighborhood & property,2025-01-20,271,True
+Neighborhood & property,2025-01-27,383,True
+Neighborhood & property,2025-02-03,402,True
+Neighborhood & property,2025-02-10,315,True
+Neighborhood & property,2025-02-17,174,True
+Neighborhood & property,2025-02-24,395,True
+Neighborhood & property,2025-03-03,509,True
+Neighborhood & property,2025-03-10,591,True
+Neighborhood & property,2025-03-17,586,True
+Neighborhood & property,2025-03-24,554,True
+Neighborhood & property,2025-03-31,520,True
+Neighborhood & property,2025-04-07,459,True
+Neighborhood & property,2025-04-14,486,True
+Neighborhood & property,2025-04-21,587,True
+Neighborhood & property,2025-04-28,720,True
+Neighborhood & property,2025-05-05,790,True
+Neighborhood & property,2025-05-12,844,True
+Neighborhood & property,2025-05-19,741,True
+Neighborhood & property,2025-05-26,644,True
+Neighborhood & property,2025-06-02,760,True
+Neighborhood & property,2025-06-09,697,True
+Neighborhood & property,2025-06-16,645,True
+Neighborhood & property,2025-06-23,689,True
+Neighborhood & property,2025-06-30,635,True
+Neighborhood & property,2025-07-07,691,True
+Neighborhood & property,2025-07-14,638,True
+Neighborhood & property,2025-07-21,620,True
+Neighborhood & property,2025-07-28,718,True
+Neighborhood & property,2025-08-04,725,True
+Neighborhood & property,2025-08-11,660,True
+Neighborhood & property,2025-08-18,699,True
+Neighborhood & property,2025-08-25,684,True
+Neighborhood & property,2025-09-01,551,True
+Neighborhood & property,2025-09-08,546,True
+Neighborhood & property,2025-09-15,544,True
+Neighborhood & property,2025-09-22,487,True
+Neighborhood & property,2025-09-29,521,True
+Neighborhood & property,2025-10-06,423,True
+Neighborhood & property,2025-10-13,494,True
+Neighborhood & property,2025-10-20,364,True
+Neighborhood & property,2025-10-27,358,True
+Neighborhood & property,2025-11-03,387,True
+Neighborhood & property,2025-11-10,299,True
+Neighborhood & property,2025-11-17,416,True
+Neighborhood & property,2025-11-24,248,True
+Neighborhood & property,2025-12-01,223,True
+Neighborhood & property,2025-12-08,386,True
+Neighborhood & property,2025-12-15,305,True
+Neighborhood & property,2025-12-22,260,True
+Neighborhood & property,2025-12-29,299,True
+Neighborhood & property,2026-01-05,429,True
+Neighborhood & property,2026-01-12,401,True
+Neighborhood & property,2026-01-19,336,True
+Neighborhood & property,2026-01-26,200,True
+Neighborhood & property,2026-02-02,313,True
+Neighborhood & property,2026-02-09,407,True
+Neighborhood & property,2026-02-16,419,True
+Neighborhood & property,2026-02-23,441,True
+Neighborhood & property,2026-03-02,480,True
+Neighborhood & property,2026-03-09,497,True
+Neighborhood & property,2026-03-16,401,True
+Neighborhood & property,2026-03-23,458,True
+Neighborhood & property,2026-03-30,498,True
+Neighborhood & property,2026-04-06,495,True
+Neighborhood & property,2026-04-13,506,True
+Neighborhood & property,2026-04-20,539,True
+Neighborhood & property,2026-04-27,608,True
+Neighborhood & property,2026-05-04,680,True
+Neighborhood & property,2026-05-11,804,True
+Neighborhood & property,2026-05-18,706,True
+Neighborhood & property,2026-05-25,730,True
+Neighborhood & property,2026-06-01,894,True
+Neighborhood & property,2026-06-08,1045,True
+Neighborhood & property,2026-06-15,672,True
+Neighborhood & property,2026-06-22,862,True
+Neighborhood & property,2026-06-29,697,True
+Neighborhood & property,2026-07-06,750,True
+Neighborhood & property,2026-07-13,814,True
+Neighborhood & property,2026-07-20,712,True
+Neighborhood & property,2026-07-27,752,True
+Neighborhood & property,2026-08-03,670,True
+Neighborhood & property,2026-08-10,711,True
+Neighborhood & property,2026-08-17,674,True
+Neighborhood & property,2026-08-24,753,True
+Neighborhood & property,2026-08-31,691,True
+Neighborhood & property,2026-09-07,471,True
+Neighborhood & property,2026-09-14,504,True
+Neighborhood & property,2026-09-21,531,True
+Neighborhood & property,2026-09-28,461,True
+Neighborhood & property,2026-10-05,528,True
+Neighborhood & property,2026-10-12,474,True
+Neighborhood & property,2026-10-19,444,True
+Neighborhood & property,2026-10-26,383,True
+Neighborhood & property,2026-11-02,326,True
+Neighborhood & property,2026-11-09,329,True
+Neighborhood & property,2026-11-16,325,True
+Neighborhood & property,2026-11-23,161,True
+Neighborhood & property,2026-11-30,309,True
+Other,2021-03-01,23,True
+Other,2021-03-08,93,True
+Other,2021-03-15,78,True
+Other,2021-03-22,76,True
+Other,2021-03-29,100,True
+Other,2021-04-05,101,True
+Other,2021-04-12,103,True
+Other,2021-04-19,102,True
+Other,2021-04-26,129,True
+Other,2021-05-03,103,True
+Other,2021-05-10,117,True
+Other,2021-05-17,156,True
+Other,2021-05-24,139,True
+Other,2021-05-31,122,True
+Other,2021-06-07,141,True
+Other,2021-06-14,76,True
+Other,2021-06-21,100,True
+Other,2021-06-28,116,True
+Other,2021-07-05,123,True
+Other,2021-07-12,96,True
+Other,2021-07-19,106,True
+Other,2021-07-26,105,True
+Other,2021-08-02,103,True
+Other,2021-08-09,109,True
+Other,2021-08-16,106,True
+Other,2021-08-23,105,True
+Other,2021-08-30,102,True
+Other,2021-09-06,78,True
+Other,2021-09-13,120,True
+Other,2021-09-20,93,True
+Other,2021-09-27,128,True
+Other,2021-10-04,93,True
+Other,2021-10-11,96,True
+Other,2021-10-18,93,True
+Other,2021-10-25,74,True
+Other,2021-11-01,78,True
+Other,2021-11-08,90,True
+Other,2021-11-15,65,True
+Other,2021-11-22,39,True
+Other,2021-11-29,76,True
+Other,2021-12-06,96,True
+Other,2021-12-13,101,True
+Other,2021-12-20,41,True
+Other,2021-12-27,55,True
+Other,2022-01-03,70,True
+Other,2022-01-10,104,True
+Other,2022-01-17,75,True
+Other,2022-01-24,80,True
+Other,2022-01-31,59,True
+Other,2022-02-07,67,True
+Other,2022-02-14,87,True
+Other,2022-02-21,75,True
+Other,2022-02-28,88,True
+Other,2022-03-07,83,True
+Other,2022-03-14,102,True
+Other,2022-03-21,130,True
+Other,2022-03-28,111,True
+Other,2022-04-04,98,True
+Other,2022-04-11,126,True
+Other,2022-04-18,119,True
+Other,2022-04-25,150,True
+Other,2022-05-02,151,True
+Other,2022-05-09,130,True
+Other,2022-05-16,125,True
+Other,2022-05-23,118,True
+Other,2022-05-30,155,True
+Other,2022-06-06,170,True
+Other,2022-06-13,127,True
+Other,2022-06-20,122,True
+Other,2022-06-27,159,True
+Other,2022-07-04,129,True
+Other,2022-07-11,148,True
+Other,2022-07-18,133,True
+Other,2022-07-25,154,True
+Other,2022-08-01,152,True
+Other,2022-08-08,121,True
+Other,2022-08-15,143,True
+Other,2022-08-22,133,True
+Other,2022-08-29,105,True
+Other,2022-09-05,103,True
+Other,2022-09-12,96,True
+Other,2022-09-19,115,True
+Other,2022-09-26,104,True
+Other,2022-10-03,174,True
+Other,2022-10-10,119,True
+Other,2022-10-17,94,True
+Other,2022-10-24,106,True
+Other,2022-10-31,118,True
+Other,2022-11-07,73,True
+Other,2022-11-14,78,True
+Other,2022-11-21,44,True
+Other,2022-11-28,91,True
+Other,2022-12-05,78,True
+Other,2022-12-12,54,True
+Other,2022-12-19,50,True
+Other,2022-12-26,53,True
+Other,2023-01-02,72,True
+Other,2023-01-09,142,True
+Other,2023-01-16,71,True
+Other,2023-01-23,88,True
+Other,2023-01-30,94,True
+Other,2023-02-06,92,True
+Other,2023-02-13,68,True
+Other,2023-02-20,94,True
+Other,2023-02-27,100,True
+Other,2023-03-06,106,True
+Other,2023-03-13,124,True
+Other,2023-03-20,101,True
+Other,2023-03-27,112,True
+Other,2023-04-03,123,True
+Other,2023-04-10,127,True
+Other,2023-04-17,113,True
+Other,2023-04-24,117,True
+Other,2023-05-01,137,True
+Other,2023-05-08,120,True
+Other,2023-05-15,103,True
+Other,2023-05-22,135,True
+Other,2023-05-29,124,True
+Other,2023-06-05,124,True
+Other,2023-06-12,164,True
+Other,2023-06-19,128,True
+Other,2023-06-26,120,True
+Other,2023-07-03,142,True
+Other,2023-07-10,148,True
+Other,2023-07-17,167,True
+Other,2023-07-24,173,True
+Other,2023-07-31,188,True
+Other,2023-08-07,176,True
+Other,2023-08-14,156,True
+Other,2023-08-21,170,True
+Other,2023-08-28,144,True
+Other,2023-09-04,106,True
+Other,2023-09-11,122,True
+Other,2023-09-18,118,True
+Other,2023-09-25,121,True
+Other,2023-10-02,159,True
+Other,2023-10-09,110,True
+Other,2023-10-16,165,True
+Other,2023-10-23,122,True
+Other,2023-10-30,135,True
+Other,2023-11-06,97,True
+Other,2023-11-13,104,True
+Other,2023-11-20,76,True
+Other,2023-11-27,110,True
+Other,2023-12-04,93,True
+Other,2023-12-11,127,True
+Other,2023-12-18,119,True
+Other,2023-12-25,126,True
+Other,2024-01-01,95,True
+Other,2024-01-08,146,True
+Other,2024-01-15,85,True
+Other,2024-01-22,195,True
+Other,2024-01-29,210,True
+Other,2024-02-05,162,True
+Other,2024-02-12,134,True
+Other,2024-02-19,110,True
+Other,2024-02-26,139,True
+Other,2024-03-04,195,True
+Other,2024-03-11,184,True
+Other,2024-03-18,171,True
+Other,2024-03-25,125,True
+Other,2024-04-01,114,True
+Other,2024-04-08,112,True
+Other,2024-04-15,113,True
+Other,2024-04-22,177,True
+Other,2024-04-29,140,True
+Other,2024-05-06,83,True
+Other,2024-05-13,116,True
+Other,2024-05-20,125,True
+Other,2024-05-27,126,True
+Other,2024-06-03,157,True
+Other,2024-06-10,244,True
+Other,2024-06-17,224,True
+Other,2024-06-24,156,True
+Other,2024-07-01,129,True
+Other,2024-07-08,200,True
+Other,2024-07-15,147,True
+Other,2024-07-22,148,True
+Other,2024-07-29,193,True
+Other,2024-08-05,203,True
+Other,2024-08-12,258,True
+Other,2024-08-19,161,True
+Other,2024-08-26,164,True
+Other,2024-09-02,122,True
+Other,2024-09-09,113,True
+Other,2024-09-16,126,True
+Other,2024-09-23,129,True
+Other,2024-09-30,123,True
+Other,2024-10-07,129,True
+Other,2024-10-14,111,True
+Other,2024-10-21,146,True
+Other,2024-10-28,131,True
+Other,2024-11-04,106,True
+Other,2024-11-11,112,True
+Other,2024-11-18,143,True
+Other,2024-11-25,80,True
+Other,2024-12-02,98,True
+Other,2024-12-09,90,True
+Other,2024-12-16,178,True
+Other,2024-12-23,57,True
+Other,2024-12-30,98,True
+Other,2025-01-06,240,True
+Other,2025-01-13,188,True
+Other,2025-01-20,84,True
+Other,2025-01-27,114,True
+Other,2025-02-03,112,True
+Other,2025-02-10,96,True
+Other,2025-02-17,60,True
+Other,2025-02-24,129,True
+Other,2025-03-03,116,True
+Other,2025-03-10,142,True
+Other,2025-03-17,136,True
+Other,2025-03-24,164,True
+Other,2025-03-31,136,True
+Other,2025-04-07,126,True
+Other,2025-04-14,139,True
+Other,2025-04-21,141,True
+Other,2025-04-28,112,True
+Other,2025-05-05,119,True
+Other,2025-05-12,115,True
+Other,2025-05-19,116,True
+Other,2025-05-26,138,True
+Other,2025-06-02,139,True
+Other,2025-06-09,107,True
+Other,2025-06-16,108,True
+Other,2025-06-23,139,True
+Other,2025-06-30,103,True
+Other,2025-07-07,117,True
+Other,2025-07-14,122,True
+Other,2025-07-21,115,True
+Other,2025-07-28,123,True
+Other,2025-08-04,118,True
+Other,2025-08-11,113,True
+Other,2025-08-18,121,True
+Other,2025-08-25,118,True
+Other,2025-09-01,85,True
+Other,2025-09-08,157,True
+Other,2025-09-15,99,True
+Other,2025-09-22,107,True
+Other,2025-09-29,86,True
+Other,2025-10-06,96,True
+Other,2025-10-13,69,True
+Other,2025-10-20,91,True
+Other,2025-10-27,122,True
+Other,2025-11-03,99,True
+Other,2025-11-10,139,True
+Other,2025-11-17,80,True
+Other,2025-11-24,68,True
+Other,2025-12-01,85,True
+Other,2025-12-08,83,True
+Other,2025-12-15,80,True
+Other,2025-12-22,59,True
+Other,2025-12-29,49,True
+Other,2026-01-05,76,True
+Other,2026-01-12,71,True
+Other,2026-01-19,81,True
+Other,2026-01-26,102,True
+Other,2026-02-02,90,True
+Other,2026-02-09,115,True
+Other,2026-02-16,76,True
+Other,2026-02-23,96,True
+Other,2026-03-02,96,True
+Other,2026-03-09,115,True
+Other,2026-03-16,110,True
+Other,2026-03-23,108,True
+Other,2026-03-30,85,True
+Other,2026-04-06,109,True
+Other,2026-04-13,114,True
+Other,2026-04-20,127,True
+Other,2026-04-27,105,True
+Other,2026-05-04,101,True
+Other,2026-05-11,91,True
+Other,2026-05-18,91,True
+Other,2026-05-25,114,True
+Other,2026-06-01,117,True
+Other,2026-06-08,105,True
+Other,2026-06-15,107,True
+Other,2026-06-22,143,True
+Other,2026-06-29,139,True
+Other,2026-07-06,106,True
+Other,2026-07-13,110,True
+Other,2026-07-20,92,True
+Other,2026-07-27,102,True
+Other,2026-08-03,100,True
+Other,2026-08-10,98,True
+Other,2026-08-17,70,True
+Other,2026-08-24,111,True
+Other,2026-08-31,89,True
+Other,2026-09-07,89,True
+Other,2026-09-14,103,True
+Other,2026-09-21,100,True
+Other,2026-09-28,94,True
+Other,2026-10-05,91,True
+Other,2026-10-12,103,True
+Other,2026-10-19,109,True
+Other,2026-10-26,108,True
+Other,2026-11-02,65,True
+Other,2026-11-09,64,True
+Other,2026-11-16,91,True
+Other,2026-11-23,40,True
+Other,2026-11-30,68,True
+Parking,2021-03-01,33,True
+Parking,2021-03-08,92,True
+Parking,2021-03-15,92,True
+Parking,2021-03-22,84,True
+Parking,2021-03-29,71,True
+Parking,2021-04-05,77,True
+Parking,2021-04-12,102,True
+Parking,2021-04-19,93,True
+Parking,2021-04-26,91,True
+Parking,2021-05-03,71,True
+Parking,2021-05-10,65,True
+Parking,2021-05-17,67,True
+Parking,2021-05-24,68,True
+Parking,2021-05-31,63,True
+Parking,2021-06-07,91,True
+Parking,2021-06-14,92,True
+Parking,2021-06-21,92,True
+Parking,2021-06-28,86,True
+Parking,2021-07-05,82,True
+Parking,2021-07-12,94,True
+Parking,2021-07-19,86,True
+Parking,2021-07-26,80,True
+Parking,2021-08-02,89,True
+Parking,2021-08-09,76,True
+Parking,2021-08-16,87,True
+Parking,2021-08-23,85,True
+Parking,2021-08-30,84,True
+Parking,2021-09-06,78,True
+Parking,2021-09-13,84,True
+Parking,2021-09-20,67,True
+Parking,2021-09-27,85,True
+Parking,2021-10-04,76,True
+Parking,2021-10-11,57,True
+Parking,2021-10-18,61,True
+Parking,2021-10-25,58,True
+Parking,2021-11-01,74,True
+Parking,2021-11-08,56,True
+Parking,2021-11-15,87,True
+Parking,2021-11-22,35,True
+Parking,2021-11-29,68,True
+Parking,2021-12-06,72,True
+Parking,2021-12-13,61,True
+Parking,2021-12-20,52,True
+Parking,2021-12-27,58,True
+Parking,2022-01-03,63,True
+Parking,2022-01-10,74,True
+Parking,2022-01-17,66,True
+Parking,2022-01-24,62,True
+Parking,2022-01-31,79,True
+Parking,2022-02-07,83,True
+Parking,2022-02-14,62,True
+Parking,2022-02-21,55,True
+Parking,2022-02-28,100,True
+Parking,2022-03-07,73,True
+Parking,2022-03-14,92,True
+Parking,2022-03-21,72,True
+Parking,2022-03-28,78,True
+Parking,2022-04-04,74,True
+Parking,2022-04-11,101,True
+Parking,2022-04-18,83,True
+Parking,2022-04-25,95,True
+Parking,2022-05-02,86,True
+Parking,2022-05-09,84,True
+Parking,2022-05-16,90,True
+Parking,2022-05-23,80,True
+Parking,2022-05-30,68,True
+Parking,2022-06-06,92,True
+Parking,2022-06-13,84,True
+Parking,2022-06-20,89,True
+Parking,2022-06-27,98,True
+Parking,2022-07-04,87,True
+Parking,2022-07-11,91,True
+Parking,2022-07-18,115,True
+Parking,2022-07-25,84,True
+Parking,2022-08-01,116,True
+Parking,2022-08-08,94,True
+Parking,2022-08-15,97,True
+Parking,2022-08-22,98,True
+Parking,2022-08-29,97,True
+Parking,2022-09-05,105,True
+Parking,2022-09-12,94,True
+Parking,2022-09-19,94,True
+Parking,2022-09-26,64,True
+Parking,2022-10-03,94,True
+Parking,2022-10-10,70,True
+Parking,2022-10-17,87,True
+Parking,2022-10-24,72,True
+Parking,2022-10-31,75,True
+Parking,2022-11-07,82,True
+Parking,2022-11-14,72,True
+Parking,2022-11-21,53,True
+Parking,2022-11-28,101,True
+Parking,2022-12-05,74,True
+Parking,2022-12-12,46,True
+Parking,2022-12-19,47,True
+Parking,2022-12-26,86,True
+Parking,2023-01-02,83,True
+Parking,2023-01-09,83,True
+Parking,2023-01-16,77,True
+Parking,2023-01-23,70,True
+Parking,2023-01-30,67,True
+Parking,2023-02-06,88,True
+Parking,2023-02-13,66,True
+Parking,2023-02-20,80,True
+Parking,2023-02-27,102,True
+Parking,2023-03-06,101,True
+Parking,2023-03-13,80,True
+Parking,2023-03-20,80,True
+Parking,2023-03-27,96,True
+Parking,2023-04-03,91,True
+Parking,2023-04-10,93,True
+Parking,2023-04-17,94,True
+Parking,2023-04-24,93,True
+Parking,2023-05-01,84,True
+Parking,2023-05-08,83,True
+Parking,2023-05-15,75,True
+Parking,2023-05-22,94,True
+Parking,2023-05-29,76,True
+Parking,2023-06-05,109,True
+Parking,2023-06-12,88,True
+Parking,2023-06-19,94,True
+Parking,2023-06-26,118,True
+Parking,2023-07-03,87,True
+Parking,2023-07-10,99,True
+Parking,2023-07-17,102,True
+Parking,2023-07-24,100,True
+Parking,2023-07-31,98,True
+Parking,2023-08-07,101,True
+Parking,2023-08-14,103,True
+Parking,2023-08-21,98,True
+Parking,2023-08-28,107,True
+Parking,2023-09-04,97,True
+Parking,2023-09-11,111,True
+Parking,2023-09-18,114,True
+Parking,2023-09-25,64,True
+Parking,2023-10-02,87,True
+Parking,2023-10-09,88,True
+Parking,2023-10-16,76,True
+Parking,2023-10-23,76,True
+Parking,2023-10-30,86,True
+Parking,2023-11-06,81,True
+Parking,2023-11-13,112,True
+Parking,2023-11-20,52,True
+Parking,2023-11-27,86,True
+Parking,2023-12-04,95,True
+Parking,2023-12-11,74,True
+Parking,2023-12-18,81,True
+Parking,2023-12-25,51,True
+Parking,2024-01-01,67,True
+Parking,2024-01-08,77,True
+Parking,2024-01-15,58,True
+Parking,2024-01-22,104,True
+Parking,2024-01-29,105,True
+Parking,2024-02-05,104,True
+Parking,2024-02-12,82,True
+Parking,2024-02-19,82,True
+Parking,2024-02-26,107,True
+Parking,2024-03-04,96,True
+Parking,2024-03-11,83,True
+Parking,2024-03-18,71,True
+Parking,2024-03-25,81,True
+Parking,2024-04-01,100,True
+Parking,2024-04-08,91,True
+Parking,2024-04-15,100,True
+Parking,2024-04-22,82,True
+Parking,2024-04-29,66,True
+Parking,2024-05-06,79,True
+Parking,2024-05-13,73,True
+Parking,2024-05-20,100,True
+Parking,2024-05-27,74,True
+Parking,2024-06-03,79,True
+Parking,2024-06-10,79,True
+Parking,2024-06-17,76,True
+Parking,2024-06-24,87,True
+Parking,2024-07-01,77,True
+Parking,2024-07-08,105,True
+Parking,2024-07-15,102,True
+Parking,2024-07-22,77,True
+Parking,2024-07-29,80,True
+Parking,2024-08-05,101,True
+Parking,2024-08-12,96,True
+Parking,2024-08-19,87,True
+Parking,2024-08-26,75,True
+Parking,2024-09-02,75,True
+Parking,2024-09-09,91,True
+Parking,2024-09-16,73,True
+Parking,2024-09-23,76,True
+Parking,2024-09-30,63,True
+Parking,2024-10-07,60,True
+Parking,2024-10-14,83,True
+Parking,2024-10-21,72,True
+Parking,2024-10-28,67,True
+Parking,2024-11-04,66,True
+Parking,2024-11-11,51,True
+Parking,2024-11-18,66,True
+Parking,2024-11-25,57,True
+Parking,2024-12-02,78,True
+Parking,2024-12-09,70,True
+Parking,2024-12-16,45,True
+Parking,2024-12-23,46,True
+Parking,2024-12-30,44,True
+Parking,2025-01-06,99,True
+Parking,2025-01-13,75,True
+Parking,2025-01-20,78,True
+Parking,2025-01-27,103,True
+Parking,2025-02-03,81,True
+Parking,2025-02-10,84,True
+Parking,2025-02-17,58,True
+Parking,2025-02-24,88,True
+Parking,2025-03-03,82,True
+Parking,2025-03-10,93,True
+Parking,2025-03-17,97,True
+Parking,2025-03-24,82,True
+Parking,2025-03-31,82,True
+Parking,2025-04-07,77,True
+Parking,2025-04-14,102,True
+Parking,2025-04-21,80,True
+Parking,2025-04-28,72,True
+Parking,2025-05-05,88,True
+Parking,2025-05-12,88,True
+Parking,2025-05-19,90,True
+Parking,2025-05-26,64,True
+Parking,2025-06-02,97,True
+Parking,2025-06-09,75,True
+Parking,2025-06-16,70,True
+Parking,2025-06-23,92,True
+Parking,2025-06-30,87,True
+Parking,2025-07-07,96,True
+Parking,2025-07-14,88,True
+Parking,2025-07-21,60,True
+Parking,2025-07-28,97,True
+Parking,2025-08-04,66,True
+Parking,2025-08-11,91,True
+Parking,2025-08-18,85,True
+Parking,2025-08-25,85,True
+Parking,2025-09-01,82,True
+Parking,2025-09-08,81,True
+Parking,2025-09-15,87,True
+Parking,2025-09-22,73,True
+Parking,2025-09-29,74,True
+Parking,2025-10-06,89,True
+Parking,2025-10-13,76,True
+Parking,2025-10-20,68,True
+Parking,2025-10-27,70,True
+Parking,2025-11-03,73,True
+Parking,2025-11-10,53,True
+Parking,2025-11-17,59,True
+Parking,2025-11-24,44,True
+Parking,2025-12-01,55,True
+Parking,2025-12-08,78,True
+Parking,2025-12-15,85,True
+Parking,2025-12-22,56,True
+Parking,2025-12-29,54,True
+Parking,2026-01-05,75,True
+Parking,2026-01-12,66,True
+Parking,2026-01-19,60,True
+Parking,2026-01-26,59,True
+Parking,2026-02-02,89,True
+Parking,2026-02-09,73,True
+Parking,2026-02-16,76,True
+Parking,2026-02-23,81,True
+Parking,2026-03-02,94,True
+Parking,2026-03-09,65,True
+Parking,2026-03-16,77,True
+Parking,2026-03-23,88,True
+Parking,2026-03-30,80,True
+Parking,2026-04-06,74,True
+Parking,2026-04-13,90,True
+Parking,2026-04-20,99,True
+Parking,2026-04-27,75,True
+Parking,2026-05-04,74,True
+Parking,2026-05-11,80,True
+Parking,2026-05-18,77,True
+Parking,2026-05-25,68,True
+Parking,2026-06-01,90,True
+Parking,2026-06-08,116,True
+Parking,2026-06-15,82,True
+Parking,2026-06-22,76,True
+Parking,2026-06-29,91,True
+Parking,2026-07-06,83,True
+Parking,2026-07-13,79,True
+Parking,2026-07-20,86,True
+Parking,2026-07-27,87,True
+Parking,2026-08-03,92,True
+Parking,2026-08-10,67,True
+Parking,2026-08-17,68,True
+Parking,2026-08-24,96,True
+Parking,2026-08-31,84,True
+Parking,2026-09-07,64,True
+Parking,2026-09-14,66,True
+Parking,2026-09-21,58,True
+Parking,2026-09-28,76,True
+Parking,2026-10-05,89,True
+Parking,2026-10-12,72,True
+Parking,2026-10-19,78,True
+Parking,2026-10-26,77,True
+Parking,2026-11-02,76,True
+Parking,2026-11-09,69,True
+Parking,2026-11-16,75,True
+Parking,2026-11-23,34,True
+Parking,2026-11-30,77,True
+Parks & trees,2021-03-01,31,True
+Parks & trees,2021-03-08,114,True
+Parks & trees,2021-03-15,83,True
+Parks & trees,2021-03-22,77,True
+Parks & trees,2021-03-29,132,True
+Parks & trees,2021-04-05,102,True
+Parks & trees,2021-04-12,130,True
+Parks & trees,2021-04-19,71,True
+Parks & trees,2021-04-26,159,True
+Parks & trees,2021-05-03,116,True
+Parks & trees,2021-05-10,157,True
+Parks & trees,2021-05-17,175,True
+Parks & trees,2021-05-24,197,True
+Parks & trees,2021-05-31,121,True
+Parks & trees,2021-06-07,257,True
+Parks & trees,2021-06-14,183,True
+Parks & trees,2021-06-21,241,True
+Parks & trees,2021-06-28,270,True
+Parks & trees,2021-07-05,250,True
+Parks & trees,2021-07-12,225,True
+Parks & trees,2021-07-19,206,True
+Parks & trees,2021-07-26,179,True
+Parks & trees,2021-08-02,210,True
+Parks & trees,2021-08-09,328,True
+Parks & trees,2021-08-16,300,True
+Parks & trees,2021-08-23,278,True
+Parks & trees,2021-08-30,199,True
+Parks & trees,2021-09-06,198,True
+Parks & trees,2021-09-13,169,True
+Parks & trees,2021-09-20,181,True
+Parks & trees,2021-09-27,161,True
+Parks & trees,2021-10-04,117,True
+Parks & trees,2021-10-11,159,True
+Parks & trees,2021-10-18,133,True
+Parks & trees,2021-10-25,107,True
+Parks & trees,2021-11-01,92,True
+Parks & trees,2021-11-08,88,True
+Parks & trees,2021-11-15,66,True
+Parks & trees,2021-11-22,38,True
+Parks & trees,2021-11-29,77,True
+Parks & trees,2021-12-06,59,True
+Parks & trees,2021-12-13,311,True
+Parks & trees,2021-12-20,67,True
+Parks & trees,2021-12-27,58,True
+Parks & trees,2022-01-03,42,True
+Parks & trees,2022-01-10,51,True
+Parks & trees,2022-01-17,29,True
+Parks & trees,2022-01-24,58,True
+Parks & trees,2022-01-31,42,True
+Parks & trees,2022-02-07,43,True
+Parks & trees,2022-02-14,58,True
+Parks & trees,2022-02-21,46,True
+Parks & trees,2022-02-28,88,True
+Parks & trees,2022-03-07,53,True
+Parks & trees,2022-03-14,72,True
+Parks & trees,2022-03-21,70,True
+Parks & trees,2022-03-28,111,True
+Parks & trees,2022-04-04,123,True
+Parks & trees,2022-04-11,124,True
+Parks & trees,2022-04-18,80,True
+Parks & trees,2022-04-25,159,True
+Parks & trees,2022-05-02,121,True
+Parks & trees,2022-05-09,201,True
+Parks & trees,2022-05-16,166,True
+Parks & trees,2022-05-23,213,True
+Parks & trees,2022-05-30,249,True
+Parks & trees,2022-06-06,528,True
+Parks & trees,2022-06-13,304,True
+Parks & trees,2022-06-20,295,True
+Parks & trees,2022-06-27,252,True
+Parks & trees,2022-07-04,188,True
+Parks & trees,2022-07-11,234,True
+Parks & trees,2022-07-18,208,True
+Parks & trees,2022-07-25,237,True
+Parks & trees,2022-08-01,243,True
+Parks & trees,2022-08-08,187,True
+Parks & trees,2022-08-15,221,True
+Parks & trees,2022-08-22,212,True
+Parks & trees,2022-08-29,232,True
+Parks & trees,2022-09-05,150,True
+Parks & trees,2022-09-12,196,True
+Parks & trees,2022-09-19,199,True
+Parks & trees,2022-09-26,174,True
+Parks & trees,2022-10-03,127,True
+Parks & trees,2022-10-10,176,True
+Parks & trees,2022-10-17,102,True
+Parks & trees,2022-10-24,128,True
+Parks & trees,2022-10-31,96,True
+Parks & trees,2022-11-07,69,True
+Parks & trees,2022-11-14,47,True
+Parks & trees,2022-11-21,52,True
+Parks & trees,2022-11-28,77,True
+Parks & trees,2022-12-05,66,True
+Parks & trees,2022-12-12,38,True
+Parks & trees,2022-12-19,28,True
+Parks & trees,2022-12-26,47,True
+Parks & trees,2023-01-02,54,True
+Parks & trees,2023-01-09,73,True
+Parks & trees,2023-01-16,59,True
+Parks & trees,2023-01-23,45,True
+Parks & trees,2023-01-30,48,True
+Parks & trees,2023-02-06,115,True
+Parks & trees,2023-02-13,57,True
+Parks & trees,2023-02-20,60,True
+Parks & trees,2023-02-27,116,True
+Parks & trees,2023-03-06,96,True
+Parks & trees,2023-03-13,80,True
+Parks & trees,2023-03-20,81,True
+Parks & trees,2023-03-27,145,True
+Parks & trees,2023-04-03,159,True
+Parks & trees,2023-04-10,160,True
+Parks & trees,2023-04-17,182,True
+Parks & trees,2023-04-24,176,True
+Parks & trees,2023-05-01,220,True
+Parks & trees,2023-05-08,226,True
+Parks & trees,2023-05-15,191,True
+Parks & trees,2023-05-22,194,True
+Parks & trees,2023-05-29,238,True
+Parks & trees,2023-06-05,191,True
+Parks & trees,2023-06-12,225,True
+Parks & trees,2023-06-19,219,True
+Parks & trees,2023-06-26,238,True
+Parks & trees,2023-07-03,438,True
+Parks & trees,2023-07-10,766,True
+Parks & trees,2023-07-17,648,True
+Parks & trees,2023-07-24,455,True
+Parks & trees,2023-07-31,569,True
+Parks & trees,2023-08-07,312,True
+Parks & trees,2023-08-14,303,True
+Parks & trees,2023-08-21,225,True
+Parks & trees,2023-08-28,233,True
+Parks & trees,2023-09-04,216,True
+Parks & trees,2023-09-11,175,True
+Parks & trees,2023-09-18,224,True
+Parks & trees,2023-09-25,218,True
+Parks & trees,2023-10-02,164,True
+Parks & trees,2023-10-09,172,True
+Parks & trees,2023-10-16,154,True
+Parks & trees,2023-10-23,174,True
+Parks & trees,2023-10-30,93,True
+Parks & trees,2023-11-06,106,True
+Parks & trees,2023-11-13,101,True
+Parks & trees,2023-11-20,53,True
+Parks & trees,2023-11-27,59,True
+Parks & trees,2023-12-04,97,True
+Parks & trees,2023-12-11,62,True
+Parks & trees,2023-12-18,59,True
+Parks & trees,2023-12-25,51,True
+Parks & trees,2024-01-01,52,True
+Parks & trees,2024-01-08,244,True
+Parks & trees,2024-01-15,39,True
+Parks & trees,2024-01-22,93,True
+Parks & trees,2024-01-29,132,True
+Parks & trees,2024-02-05,103,True
+Parks & trees,2024-02-12,71,True
+Parks & trees,2024-02-19,99,True
+Parks & trees,2024-02-26,115,True
+Parks & trees,2024-03-04,126,True
+Parks & trees,2024-03-11,134,True
+Parks & trees,2024-03-18,107,True
+Parks & trees,2024-03-25,119,True
+Parks & trees,2024-04-01,121,True
+Parks & trees,2024-04-08,181,True
+Parks & trees,2024-04-15,418,True
+Parks & trees,2024-04-22,359,True
+Parks & trees,2024-04-29,248,True
+Parks & trees,2024-05-06,189,True
+Parks & trees,2024-05-13,203,True
+Parks & trees,2024-05-20,723,True
+Parks & trees,2024-05-27,520,True
+Parks & trees,2024-06-03,324,True
+Parks & trees,2024-06-10,299,True
+Parks & trees,2024-06-17,304,True
+Parks & trees,2024-06-24,454,True
+Parks & trees,2024-07-01,371,True
+Parks & trees,2024-07-08,291,True
+Parks & trees,2024-07-15,297,True
+Parks & trees,2024-07-22,258,True
+Parks & trees,2024-07-29,546,True
+Parks & trees,2024-08-05,320,True
+Parks & trees,2024-08-12,287,True
+Parks & trees,2024-08-19,230,True
+Parks & trees,2024-08-26,248,True
+Parks & trees,2024-09-02,205,True
+Parks & trees,2024-09-09,172,True
+Parks & trees,2024-09-16,210,True
+Parks & trees,2024-09-23,242,True
+Parks & trees,2024-09-30,194,True
+Parks & trees,2024-10-07,157,True
+Parks & trees,2024-10-14,159,True
+Parks & trees,2024-10-21,190,True
+Parks & trees,2024-10-28,249,True
+Parks & trees,2024-11-04,130,True
+Parks & trees,2024-11-11,122,True
+Parks & trees,2024-11-18,201,True
+Parks & trees,2024-11-25,64,True
+Parks & trees,2024-12-02,78,True
+Parks & trees,2024-12-09,76,True
+Parks & trees,2024-12-16,63,True
+Parks & trees,2024-12-23,47,True
+Parks & trees,2024-12-30,52,True
+Parks & trees,2025-01-06,34,True
+Parks & trees,2025-01-13,38,True
+Parks & trees,2025-01-20,37,True
+Parks & trees,2025-01-27,50,True
+Parks & trees,2025-02-03,57,True
+Parks & trees,2025-02-10,36,True
+Parks & trees,2025-02-17,30,True
+Parks & trees,2025-02-24,97,True
+Parks & trees,2025-03-03,294,True
+Parks & trees,2025-03-10,238,True
+Parks & trees,2025-03-17,187,True
+Parks & trees,2025-03-24,160,True
+Parks & trees,2025-03-31,126,True
+Parks & trees,2025-04-07,165,True
+Parks & trees,2025-04-14,154,True
+Parks & trees,2025-04-21,255,True
+Parks & trees,2025-04-28,214,True
+Parks & trees,2025-05-05,192,True
+Parks & trees,2025-05-12,221,True
+Parks & trees,2025-05-19,497,True
+Parks & trees,2025-05-26,178,True
+Parks & trees,2025-06-02,293,True
+Parks & trees,2025-06-09,251,True
+Parks & trees,2025-06-16,328,True
+Parks & trees,2025-06-23,590,True
+Parks & trees,2025-06-30,309,True
+Parks & trees,2025-07-07,438,True
+Parks & trees,2025-07-14,494,True
+Parks & trees,2025-07-21,427,True
+Parks & trees,2025-07-28,323,True
+Parks & trees,2025-08-04,336,True
+Parks & trees,2025-08-11,315,True
+Parks & trees,2025-08-18,564,True
+Parks & trees,2025-08-25,274,True
+Parks & trees,2025-09-01,190,True
+Parks & trees,2025-09-08,195,True
+Parks & trees,2025-09-15,246,True
+Parks & trees,2025-09-22,230,True
+Parks & trees,2025-09-29,199,True
+Parks & trees,2025-10-06,192,True
+Parks & trees,2025-10-13,175,True
+Parks & trees,2025-10-20,178,True
+Parks & trees,2025-10-27,135,True
+Parks & trees,2025-11-03,124,True
+Parks & trees,2025-11-10,111,True
+Parks & trees,2025-11-17,106,True
+Parks & trees,2025-11-24,81,True
+Parks & trees,2025-12-01,52,True
+Parks & trees,2025-12-08,130,True
+Parks & trees,2025-12-15,86,True
+Parks & trees,2025-12-22,68,True
+Parks & trees,2025-12-29,63,True
+Parks & trees,2026-01-05,75,True
+Parks & trees,2026-01-12,79,True
+Parks & trees,2026-01-19,56,True
+Parks & trees,2026-01-26,36,True
+Parks & trees,2026-02-02,65,True
+Parks & trees,2026-02-09,109,True
+Parks & trees,2026-02-16,103,True
+Parks & trees,2026-02-23,97,True
+Parks & trees,2026-03-02,160,True
+Parks & trees,2026-03-09,158,True
+Parks & trees,2026-03-16,125,True
+Parks & trees,2026-03-23,135,True
+Parks & trees,2026-03-30,173,True
+Parks & trees,2026-04-06,143,True
+Parks & trees,2026-04-13,242,True
+Parks & trees,2026-04-20,311,True
+Parks & trees,2026-04-27,254,True
+Parks & trees,2026-05-04,194,True
+Parks & trees,2026-05-11,238,True
+Parks & trees,2026-05-18,638,True
+Parks & trees,2026-05-25,318,True
+Parks & trees,2026-06-01,491,True
+Parks & trees,2026-06-08,806,True
+Parks & trees,2026-06-15,622,True
+Parks & trees,2026-06-22,408,True
+Parks & trees,2026-06-29,294,True
+Parks & trees,2026-07-06,389,True
+Parks & trees,2026-07-13,306,True
+Parks & trees,2026-07-20,273,True
+Parks & trees,2026-07-27,334,True
+Parks & trees,2026-08-03,289,True
+Parks & trees,2026-08-10,261,True
+Parks & trees,2026-08-17,236,True
+Parks & trees,2026-08-24,243,True
+Parks & trees,2026-08-31,258,True
+Parks & trees,2026-09-07,438,True
+Parks & trees,2026-09-14,313,True
+Parks & trees,2026-09-21,199,True
+Parks & trees,2026-09-28,221,True
+Parks & trees,2026-10-05,177,True
+Parks & trees,2026-10-12,398,True
+Parks & trees,2026-10-19,180,True
+Parks & trees,2026-10-26,154,True
+Parks & trees,2026-11-02,152,True
+Parks & trees,2026-11-09,100,True
+Parks & trees,2026-11-16,183,True
+Parks & trees,2026-11-23,37,True
+Parks & trees,2026-11-30,98,True
+Snow,2021-12-27,29,False
+Snow,2022-01-03,561,False
+Snow,2022-01-10,47,False
+Snow,2022-01-17,44,False
+Snow,2022-01-24,6,False
+Snow,2022-01-31,313,False
+Snow,2022-02-07,3,False
+Snow,2022-02-14,181,False
+Snow,2022-02-21,23,False
+Snow,2022-02-28,1,False
+Snow,2022-03-07,25,False
+Snow,2022-03-14,4,False
+Snow,2022-03-21,1,False
+Snow,2022-03-28,0,False
+Snow,2022-04-04,0,False
+Snow,2022-04-11,0,False
+Snow,2022-04-18,1,False
+Snow,2022-04-25,0,False
+Snow,2022-05-02,0,False
+Snow,2022-05-09,0,False
+Snow,2022-05-16,0,False
+Snow,2022-05-23,0,False
+Snow,2022-05-30,0,False
+Snow,2022-06-06,0,False
+Snow,2022-06-13,0,False
+Snow,2022-06-20,0,False
+Snow,2022-06-27,0,False
+Snow,2022-07-04,0,False
+Snow,2022-07-11,0,False
+Snow,2022-07-18,0,False
+Snow,2022-07-25,0,False
+Snow,2022-08-01,0,False
+Snow,2022-08-08,0,False
+Snow,2022-08-15,0,False
+Snow,2022-08-22,0,False
+Snow,2022-08-29,0,False
+Snow,2022-09-05,0,False
+Snow,2022-09-12,0,False
+Snow,2022-09-19,0,False
+Snow,2022-09-26,0,False
+Snow,2022-10-03,0,False
+Snow,2022-10-10,0,False
+Snow,2022-10-17,1,False
+Snow,2022-10-24,0,False
+Snow,2022-10-31,0,False
+Snow,2022-11-07,1,False
+Snow,2022-11-14,1,False
+Snow,2022-11-21,0,False
+Snow,2022-11-28,2,False
+Snow,2022-12-05,0,False
+Snow,2022-12-12,5,False
+Snow,2022-12-19,35,False
+Snow,2022-12-26,23,False
+Snow,2023-01-02,1,False
+Snow,2023-01-09,1,False
+Snow,2023-01-16,0,False
+Snow,2023-01-23,4,False
+Snow,2023-01-30,3,False
+Snow,2023-02-06,19,False
+Snow,2023-02-13,18,False
+Snow,2023-02-20,1,False
+Snow,2023-02-27,2,False
+Snow,2023-03-06,0,False
+Snow,2023-03-13,0,False
+Snow,2023-03-20,0,False
+Snow,2023-03-27,0,False
+Snow,2023-04-03,0,False
+Snow,2023-04-10,0,False
+Snow,2023-04-17,0,False
+Snow,2023-04-24,0,False
+Snow,2023-05-01,0,False
+Snow,2023-05-08,0,False
+Snow,2023-05-15,0,False
+Snow,2023-05-22,0,False
+Snow,2023-05-29,0,False
+Snow,2023-06-05,0,False
+Snow,2023-06-12,0,False
+Snow,2023-06-19,0,False
+Snow,2023-06-26,0,False
+Snow,2023-07-03,0,False
+Snow,2023-07-10,0,False
+Snow,2023-07-17,0,False
+Snow,2023-07-24,0,False
+Snow,2023-07-31,0,False
+Snow,2023-08-07,0,False
+Snow,2023-08-14,0,False
+Snow,2023-08-21,0,False
+Snow,2023-08-28,0,False
+Snow,2023-09-04,0,False
+Snow,2023-09-11,0,False
+Snow,2023-09-18,0,False
+Snow,2023-09-25,0,False
+Snow,2023-10-02,0,False
+Snow,2023-10-09,0,False
+Snow,2023-10-16,0,False
+Snow,2023-10-23,0,False
+Snow,2023-10-30,0,False
+Snow,2023-11-06,0,False
+Snow,2023-11-13,0,False
+Snow,2023-11-20,0,False
+Snow,2023-11-27,11,False
+Snow,2023-12-04,0,False
+Snow,2023-12-11,0,False
+Snow,2023-12-18,0,False
+Snow,2023-12-25,2,False
+Snow,2024-01-01,0,False
+Snow,2024-01-08,818,False
+Snow,2024-01-15,381,False
+Snow,2024-01-22,129,False
+Snow,2024-01-29,3,False
+Snow,2024-02-05,0,False
+Snow,2024-02-12,3,False
+Snow,2024-02-19,0,False
+Snow,2024-02-26,4,False
+Snow,2024-03-04,0,False
+Snow,2024-03-11,0,False
+Snow,2024-03-18,1,False
+Snow,2024-03-25,0,False
+Snow,2024-04-01,0,False
+Snow,2024-04-08,0,False
+Snow,2024-04-15,0,False
+Snow,2024-04-22,0,False
+Snow,2024-04-29,0,False
+Snow,2024-05-06,0,False
+Snow,2024-05-13,0,False
+Snow,2024-05-20,0,False
+Snow,2024-05-27,0,False
+Snow,2024-06-03,0,False
+Snow,2024-06-10,0,False
+Snow,2024-06-17,0,False
+Snow,2024-06-24,0,False
+Snow,2024-07-01,0,False
+Snow,2024-07-08,0,False
+Snow,2024-07-15,0,False
+Snow,2024-07-22,0,False
+Snow,2024-07-29,0,False
+Snow,2024-08-05,0,False
+Snow,2024-08-12,0,False
+Snow,2024-08-19,0,False
+Snow,2024-08-26,0,False
+Snow,2024-09-02,0,False
+Snow,2024-09-09,0,False
+Snow,2024-09-16,0,False
+Snow,2024-09-23,0,False
+Snow,2024-09-30,0,False
+Snow,2024-10-07,0,False
+Snow,2024-10-14,0,False
+Snow,2024-10-21,0,False
+Snow,2024-10-28,0,False
+Snow,2024-11-04,0,False
+Snow,2024-11-11,0,False
+Snow,2024-11-18,0,False
+Snow,2024-11-25,0,False
+Snow,2024-12-02,8,False
+Snow,2024-12-09,0,False
+Snow,2024-12-16,0,False
+Snow,2024-12-23,0,False
+Snow,2024-12-30,1,False
+Snow,2025-01-06,7268,False
+Snow,2025-01-13,463,False
+Snow,2025-01-20,80,False
+Snow,2025-01-27,20,False
+Snow,2025-02-03,2,False
+Snow,2025-02-10,188,False
+Snow,2025-02-17,354,False
+Snow,2025-02-24,3,False
+Snow,2025-03-03,20,False
+Snow,2025-03-10,1,False
+Snow,2025-03-17,1,False
+Snow,2025-03-24,0,False
+Snow,2025-03-31,0,False
+Snow,2025-04-07,0,False
+Snow,2025-04-14,0,False
+Snow,2025-04-21,0,False
+Snow,2025-04-28,0,False
+Snow,2025-05-05,0,False
+Snow,2025-05-12,0,False
+Snow,2025-05-19,0,False
+Snow,2025-05-26,0,False
+Snow,2025-06-02,0,False
+Snow,2025-06-09,0,False
+Snow,2025-06-16,0,False
+Snow,2025-06-23,0,False
+Snow,2025-06-30,0,False
+Snow,2025-07-07,0,False
+Snow,2025-07-14,0,False
+Snow,2025-07-21,0,False
+Snow,2025-07-28,0,False
+Snow,2025-08-04,0,False
+Snow,2025-08-11,0,False
+Snow,2025-08-18,0,False
+Snow,2025-08-25,0,False
+Snow,2025-09-01,0,False
+Snow,2025-09-08,0,False
+Snow,2025-09-15,0,False
+Snow,2025-09-22,0,False
+Snow,2025-09-29,0,False
+Snow,2025-10-06,0,False
+Snow,2025-10-13,0,False
+Snow,2025-10-20,1,False
+Snow,2025-10-27,0,False
+Snow,2025-11-03,0,False
+Snow,2025-11-10,1,False
+Snow,2025-11-17,0,False
+Snow,2025-11-24,0,False
+Snow,2025-12-01,83,False
+Snow,2025-12-08,1,False
+Snow,2025-12-15,0,False
+Snow,2025-12-22,0,False
+Snow,2025-12-29,0,False
+Snow,2026-01-05,0,False
+Snow,2026-01-12,6,False
+Snow,2026-01-19,43,False
+Snow,2026-01-26,408,False
+Snow,2026-02-02,6,False
+Snow,2026-02-09,2,False
+Snow,2026-02-16,1,False
+Snow,2026-02-23,1,False
+Snow,2026-03-02,0,False
+Snow,2026-03-09,0,False
+Snow,2026-03-16,5,False
+Snow,2026-03-23,0,False
+Snow,2026-03-30,0,False
+Snow,2026-04-06,0,False
+Snow,2026-04-13,0,False
+Snow,2026-04-20,0,False
+Snow,2026-04-27,0,False
+Snow,2026-05-04,0,False
+Snow,2026-05-11,0,False
+Snow,2026-05-18,0,False
+Snow,2026-05-25,0,False
+Snow,2026-06-01,0,False
+Snow,2026-06-08,0,False
+Snow,2026-06-15,0,False
+Snow,2026-06-22,0,False
+Snow,2026-06-29,0,False
+Snow,2026-07-06,0,False
+Snow,2026-07-13,0,False
+Snow,2026-07-20,0,False
+Snow,2026-07-27,0,False
+Snow,2026-08-03,0,False
+Snow,2026-08-10,0,False
+Snow,2026-08-17,0,False
+Snow,2026-08-24,0,False
+Snow,2026-08-31,0,False
+Snow,2026-09-07,0,False
+Snow,2026-09-14,0,False
+Snow,2026-09-21,0,False
+Snow,2026-09-28,0,False
+Snow,2026-10-05,0,False
+Snow,2026-10-12,0,False
+Snow,2026-10-19,0,False
+Snow,2026-10-26,0,False
+Snow,2026-11-02,0,False
+Snow,2026-11-09,0,False
+Snow,2026-11-16,0,False
+Snow,2026-11-23,0,False
+Snow,2026-11-30,1,False
+Solid waste,2021-03-01,235,True
+Solid waste,2021-03-08,635,True
+Solid waste,2021-03-15,550,True
+Solid waste,2021-03-22,508,True
+Solid waste,2021-03-29,649,True
+Solid waste,2021-04-05,775,True
+Solid waste,2021-04-12,681,True
+Solid waste,2021-04-19,667,True
+Solid waste,2021-04-26,936,True
+Solid waste,2021-05-03,809,True
+Solid waste,2021-05-10,588,True
+Solid waste,2021-05-17,647,True
+Solid waste,2021-05-24,647,True
+Solid waste,2021-05-31,546,True
+Solid waste,2021-06-07,731,True
+Solid waste,2021-06-14,803,True
+Solid waste,2021-06-21,751,True
+Solid waste,2021-06-28,592,True
+Solid waste,2021-07-05,667,True
+Solid waste,2021-07-12,721,True
+Solid waste,2021-07-19,790,True
+Solid waste,2021-07-26,810,True
+Solid waste,2021-08-02,731,True
+Solid waste,2021-08-09,1045,True
+Solid waste,2021-08-16,722,True
+Solid waste,2021-08-23,874,True
+Solid waste,2021-08-30,615,True
+Solid waste,2021-09-06,611,True
+Solid waste,2021-09-13,714,True
+Solid waste,2021-09-20,561,True
+Solid waste,2021-09-27,607,True
+Solid waste,2021-10-04,583,True
+Solid waste,2021-10-11,606,True
+Solid waste,2021-10-18,605,True
+Solid waste,2021-10-25,755,True
+Solid waste,2021-11-01,712,True
+Solid waste,2021-11-08,502,True
+Solid waste,2021-11-15,753,True
+Solid waste,2021-11-22,448,True
+Solid waste,2021-11-29,865,True
+Solid waste,2021-12-06,668,True
+Solid waste,2021-12-13,739,True
+Solid waste,2021-12-20,448,True
+Solid waste,2021-12-27,497,True
+Solid waste,2022-01-03,1011,True
+Solid waste,2022-01-10,726,True
+Solid waste,2022-01-17,471,True
+Solid waste,2022-01-24,511,True
+Solid waste,2022-01-31,227,True
+Solid waste,2022-02-07,690,True
+Solid waste,2022-02-14,386,True
+Solid waste,2022-02-21,766,True
+Solid waste,2022-02-28,726,True
+Solid waste,2022-03-07,336,True
+Solid waste,2022-03-14,741,True
+Solid waste,2022-03-21,765,True
+Solid waste,2022-03-28,705,True
+Solid waste,2022-04-04,792,True
+Solid waste,2022-04-11,1005,True
+Solid waste,2022-04-18,672,True
+Solid waste,2022-04-25,866,True
+Solid waste,2022-05-02,653,True
+Solid waste,2022-05-09,896,True
+Solid waste,2022-05-16,848,True
+Solid waste,2022-05-23,633,True
+Solid waste,2022-05-30,656,True
+Solid waste,2022-06-06,789,True
+Solid waste,2022-06-13,774,True
+Solid waste,2022-06-20,829,True
+Solid waste,2022-06-27,790,True
+Solid waste,2022-07-04,919,True
+Solid waste,2022-07-11,998,True
+Solid waste,2022-07-18,820,True
+Solid waste,2022-07-25,881,True
+Solid waste,2022-08-01,917,True
+Solid waste,2022-08-08,670,True
+Solid waste,2022-08-15,674,True
+Solid waste,2022-08-22,719,True
+Solid waste,2022-08-29,794,True
+Solid waste,2022-09-05,721,True
+Solid waste,2022-09-12,675,True
+Solid waste,2022-09-19,684,True
+Solid waste,2022-09-26,713,True
+Solid waste,2022-10-03,685,True
+Solid waste,2022-10-10,753,True
+Solid waste,2022-10-17,692,True
+Solid waste,2022-10-24,782,True
+Solid waste,2022-10-31,755,True
+Solid waste,2022-11-07,627,True
+Solid waste,2022-11-14,815,True
+Solid waste,2022-11-21,519,True
+Solid waste,2022-11-28,1616,True
+Solid waste,2022-12-05,932,True
+Solid waste,2022-12-12,1262,True
+Solid waste,2022-12-19,441,True
+Solid waste,2022-12-26,1275,True
+Solid waste,2023-01-02,897,True
+Solid waste,2023-01-09,838,True
+Solid waste,2023-01-16,843,True
+Solid waste,2023-01-23,768,True
+Solid waste,2023-01-30,655,True
+Solid waste,2023-02-06,810,True
+Solid waste,2023-02-13,651,True
+Solid waste,2023-02-20,750,True
+Solid waste,2023-02-27,774,True
+Solid waste,2023-03-06,689,True
+Solid waste,2023-03-13,646,True
+Solid waste,2023-03-20,914,True
+Solid waste,2023-03-27,850,True
+Solid waste,2023-04-03,838,True
+Solid waste,2023-04-10,800,True
+Solid waste,2023-04-17,1623,True
+Solid waste,2023-04-24,916,True
+Solid waste,2023-05-01,888,True
+Solid waste,2023-05-08,976,True
+Solid waste,2023-05-15,925,True
+Solid waste,2023-05-22,954,True
+Solid waste,2023-05-29,1051,True
+Solid waste,2023-06-05,1014,True
+Solid waste,2023-06-12,995,True
+Solid waste,2023-06-19,1037,True
+Solid waste,2023-06-26,1032,True
+Solid waste,2023-07-03,779,True
+Solid waste,2023-07-10,1162,True
+Solid waste,2023-07-17,5773,True
+Solid waste,2023-07-24,1375,True
+Solid waste,2023-07-31,1287,True
+Solid waste,2023-08-07,1119,True
+Solid waste,2023-08-14,1049,True
+Solid waste,2023-08-21,1762,True
+Solid waste,2023-08-28,1098,True
+Solid waste,2023-09-04,958,True
+Solid waste,2023-09-11,850,True
+Solid waste,2023-09-18,908,True
+Solid waste,2023-09-25,895,True
+Solid waste,2023-10-02,860,True
+Solid waste,2023-10-09,698,True
+Solid waste,2023-10-16,845,True
+Solid waste,2023-10-23,664,True
+Solid waste,2023-10-30,764,True
+Solid waste,2023-11-06,608,True
+Solid waste,2023-11-13,875,True
+Solid waste,2023-11-20,408,True
+Solid waste,2023-11-27,938,True
+Solid waste,2023-12-04,759,True
+Solid waste,2023-12-11,708,True
+Solid waste,2023-12-18,569,True
+Solid waste,2023-12-25,910,True
+Solid waste,2024-01-01,567,True
+Solid waste,2024-01-08,737,True
+Solid waste,2024-01-15,1408,True
+Solid waste,2024-01-22,3700,True
+Solid waste,2024-01-29,831,True
+Solid waste,2024-02-05,712,True
+Solid waste,2024-02-12,675,True
+Solid waste,2024-02-19,626,True
+Solid waste,2024-02-26,739,True
+Solid waste,2024-03-04,656,True
+Solid waste,2024-03-11,607,True
+Solid waste,2024-03-18,592,True
+Solid waste,2024-03-25,668,True
+Solid waste,2024-04-01,653,True
+Solid waste,2024-04-08,729,True
+Solid waste,2024-04-15,715,True
+Solid waste,2024-04-22,783,True
+Solid waste,2024-04-29,723,True
+Solid waste,2024-05-06,873,True
+Solid waste,2024-05-13,1070,True
+Solid waste,2024-05-20,984,True
+Solid waste,2024-05-27,852,True
+Solid waste,2024-06-03,1249,True
+Solid waste,2024-06-10,1035,True
+Solid waste,2024-06-17,869,True
+Solid waste,2024-06-24,1094,True
+Solid waste,2024-07-01,776,True
+Solid waste,2024-07-08,1124,True
+Solid waste,2024-07-15,1024,True
+Solid waste,2024-07-22,1212,True
+Solid waste,2024-07-29,1166,True
+Solid waste,2024-08-05,1145,True
+Solid waste,2024-08-12,1248,True
+Solid waste,2024-08-19,1336,True
+Solid waste,2024-08-26,1195,True
+Solid waste,2024-09-02,1106,True
+Solid waste,2024-09-09,959,True
+Solid waste,2024-09-16,1154,True
+Solid waste,2024-09-23,1103,True
+Solid waste,2024-09-30,1211,True
+Solid waste,2024-10-07,1168,True
+Solid waste,2024-10-14,1200,True
+Solid waste,2024-10-21,1151,True
+Solid waste,2024-10-28,1289,True
+Solid waste,2024-11-04,1255,True
+Solid waste,2024-11-11,990,True
+Solid waste,2024-11-18,1386,True
+Solid waste,2024-11-25,919,True
+Solid waste,2024-12-02,1679,True
+Solid waste,2024-12-09,981,True
+Solid waste,2024-12-16,1128,True
+Solid waste,2024-12-23,887,True
+Solid waste,2024-12-30,1580,True
+Solid waste,2025-01-06,393,True
+Solid waste,2025-01-13,2124,True
+Solid waste,2025-01-20,1148,True
+Solid waste,2025-01-27,955,True
+Solid waste,2025-02-03,919,True
+Solid waste,2025-02-10,852,True
+Solid waste,2025-02-17,748,True
+Solid waste,2025-02-24,1255,True
+Solid waste,2025-03-03,974,True
+Solid waste,2025-03-10,999,True
+Solid waste,2025-03-17,943,True
+Solid waste,2025-03-24,1041,True
+Solid waste,2025-03-31,976,True
+Solid waste,2025-04-07,1169,True
+Solid waste,2025-04-14,928,True
+Solid waste,2025-04-21,971,True
+Solid waste,2025-04-28,976,True
+Solid waste,2025-05-05,869,True
+Solid waste,2025-05-12,927,True
+Solid waste,2025-05-19,928,True
+Solid waste,2025-05-26,873,True
+Solid waste,2025-06-02,1033,True
+Solid waste,2025-06-09,1127,True
+Solid waste,2025-06-16,1041,True
+Solid waste,2025-06-23,1280,True
+Solid waste,2025-06-30,1037,True
+Solid waste,2025-07-07,1507,True
+Solid waste,2025-07-14,1113,True
+Solid waste,2025-07-21,1151,True
+Solid waste,2025-07-28,1075,True
+Solid waste,2025-08-04,1004,True
+Solid waste,2025-08-11,969,True
+Solid waste,2025-08-18,950,True
+Solid waste,2025-08-25,882,True
+Solid waste,2025-09-01,832,True
+Solid waste,2025-09-08,947,True
+Solid waste,2025-09-15,1009,True
+Solid waste,2025-09-22,1015,True
+Solid waste,2025-09-29,946,True
+Solid waste,2025-10-06,967,True
+Solid waste,2025-10-13,983,True
+Solid waste,2025-10-20,906,True
+Solid waste,2025-10-27,998,True
+Solid waste,2025-11-03,971,True
+Solid waste,2025-11-10,788,True
+Solid waste,2025-11-17,912,True
+Solid waste,2025-11-24,631,True
+Solid waste,2025-12-01,817,True
+Solid waste,2025-12-08,1039,True
+Solid waste,2025-12-15,1034,True
+Solid waste,2025-12-22,829,True
+Solid waste,2025-12-29,971,True
+Solid waste,2026-01-05,1217,True
+Solid waste,2026-01-12,855,True
+Solid waste,2026-01-19,619,True
+Solid waste,2026-01-26,700,True
+Solid waste,2026-02-02,893,True
+Solid waste,2026-02-09,740,True
+Solid waste,2026-02-16,614,True
+Solid waste,2026-02-23,705,True
+Solid waste,2026-03-02,732,True
+Solid waste,2026-03-09,936,True
+Solid waste,2026-03-16,868,True
+Solid waste,2026-03-23,948,True
+Solid waste,2026-03-30,882,True
+Solid waste,2026-04-06,1029,True
+Solid waste,2026-04-13,972,True
+Solid waste,2026-04-20,887,True
+Solid waste,2026-04-27,902,True
+Solid waste,2026-05-04,868,True
+Solid waste,2026-05-11,962,True
+Solid waste,2026-05-18,973,True
+Solid waste,2026-05-25,918,True
+Solid waste,2026-06-01,1035,True
+Solid waste,2026-06-08,1039,True
+Solid waste,2026-06-15,1204,True
+Solid waste,2026-06-22,1222,True
+Solid waste,2026-06-29,881,True
+Solid waste,2026-07-06,1201,True
+Solid waste,2026-07-13,970,True
+Solid waste,2026-07-20,844,True
+Solid waste,2026-07-27,871,True
+Solid waste,2026-08-03,876,True
+Solid waste,2026-08-10,872,True
+Solid waste,2026-08-17,648,True
+Solid waste,2026-08-24,907,True
+Solid waste,2026-08-31,896,True
+Solid waste,2026-09-07,817,True
+Solid waste,2026-09-14,855,True
+Solid waste,2026-09-21,826,True
+Solid waste,2026-09-28,865,True
+Solid waste,2026-10-05,869,True
+Solid waste,2026-10-12,863,True
+Solid waste,2026-10-19,981,True
+Solid waste,2026-10-26,935,True
+Solid waste,2026-11-02,957,True
+Solid waste,2026-11-09,838,True
+Solid waste,2026-11-16,1114,True
+Solid waste,2026-11-23,588,True
+Solid waste,2026-11-30,1263,True
+Streets & public works,2021-03-01,185,True
+Streets & public works,2021-03-08,710,True
+Streets & public works,2021-03-15,684,True
+Streets & public works,2021-03-22,688,True
+Streets & public works,2021-03-29,740,True
+Streets & public works,2021-04-05,626,True
+Streets & public works,2021-04-12,666,True
+Streets & public works,2021-04-19,749,True
+Streets & public works,2021-04-26,612,True
+Streets & public works,2021-05-03,634,True
+Streets & public works,2021-05-10,571,True
+Streets & public works,2021-05-17,629,True
+Streets & public works,2021-05-24,561,True
+Streets & public works,2021-05-31,511,True
+Streets & public works,2021-06-07,590,True
+Streets & public works,2021-06-14,452,True
+Streets & public works,2021-06-21,500,True
+Streets & public works,2021-06-28,497,True
+Streets & public works,2021-07-05,451,True
+Streets & public works,2021-07-12,624,True
+Streets & public works,2021-07-19,453,True
+Streets & public works,2021-07-26,424,True
+Streets & public works,2021-08-02,468,True
+Streets & public works,2021-08-09,496,True
+Streets & public works,2021-08-16,491,True
+Streets & public works,2021-08-23,455,True
+Streets & public works,2021-08-30,482,True
+Streets & public works,2021-09-06,385,True
+Streets & public works,2021-09-13,464,True
+Streets & public works,2021-09-20,408,True
+Streets & public works,2021-09-27,389,True
+Streets & public works,2021-10-04,376,True
+Streets & public works,2021-10-11,399,True
+Streets & public works,2021-10-18,383,True
+Streets & public works,2021-10-25,325,True
+Streets & public works,2021-11-01,383,True
+Streets & public works,2021-11-08,324,True
+Streets & public works,2021-11-15,340,True
+Streets & public works,2021-11-22,159,True
+Streets & public works,2021-11-29,330,True
+Streets & public works,2021-12-06,277,True
+Streets & public works,2021-12-13,470,True
+Streets & public works,2021-12-20,266,True
+Streets & public works,2021-12-27,273,True
+Streets & public works,2022-01-03,229,True
+Streets & public works,2022-01-10,325,True
+Streets & public works,2022-01-17,274,True
+Streets & public works,2022-01-24,307,True
+Streets & public works,2022-01-31,257,True
+Streets & public works,2022-02-07,405,True
+Streets & public works,2022-02-14,316,True
+Streets & public works,2022-02-21,365,True
+Streets & public works,2022-02-28,579,True
+Streets & public works,2022-03-07,492,True
+Streets & public works,2022-03-14,572,True
+Streets & public works,2022-03-21,933,True
+Streets & public works,2022-03-28,875,True
+Streets & public works,2022-04-04,757,True
+Streets & public works,2022-04-11,737,True
+Streets & public works,2022-04-18,671,True
+Streets & public works,2022-04-25,673,True
+Streets & public works,2022-05-02,632,True
+Streets & public works,2022-05-09,668,True
+Streets & public works,2022-05-16,687,True
+Streets & public works,2022-05-23,582,True
+Streets & public works,2022-05-30,783,True
+Streets & public works,2022-06-06,769,True
+Streets & public works,2022-06-13,694,True
+Streets & public works,2022-06-20,540,True
+Streets & public works,2022-06-27,668,True
+Streets & public works,2022-07-04,564,True
+Streets & public works,2022-07-11,619,True
+Streets & public works,2022-07-18,545,True
+Streets & public works,2022-07-25,555,True
+Streets & public works,2022-08-01,564,True
+Streets & public works,2022-08-08,522,True
+Streets & public works,2022-08-15,530,True
+Streets & public works,2022-08-22,563,True
+Streets & public works,2022-08-29,502,True
+Streets & public works,2022-09-05,435,True
+Streets & public works,2022-09-12,500,True
+Streets & public works,2022-09-19,431,True
+Streets & public works,2022-09-26,440,True
+Streets & public works,2022-10-03,418,True
+Streets & public works,2022-10-10,428,True
+Streets & public works,2022-10-17,379,True
+Streets & public works,2022-10-24,410,True
+Streets & public works,2022-10-31,486,True
+Streets & public works,2022-11-07,371,True
+Streets & public works,2022-11-14,392,True
+Streets & public works,2022-11-21,248,True
+Streets & public works,2022-11-28,456,True
+Streets & public works,2022-12-05,351,True
+Streets & public works,2022-12-12,362,True
+Streets & public works,2022-12-19,218,True
+Streets & public works,2022-12-26,319,True
+Streets & public works,2023-01-02,450,True
+Streets & public works,2023-01-09,453,True
+Streets & public works,2023-01-16,422,True
+Streets & public works,2023-01-23,485,True
+Streets & public works,2023-01-30,451,True
+Streets & public works,2023-02-06,494,True
+Streets & public works,2023-02-13,570,True
+Streets & public works,2023-02-20,626,True
+Streets & public works,2023-02-27,892,True
+Streets & public works,2023-03-06,696,True
+Streets & public works,2023-03-13,725,True
+Streets & public works,2023-03-20,772,True
+Streets & public works,2023-03-27,836,True
+Streets & public works,2023-04-03,717,True
+Streets & public works,2023-04-10,831,True
+Streets & public works,2023-04-17,727,True
+Streets & public works,2023-04-24,551,True
+Streets & public works,2023-05-01,606,True
+Streets & public works,2023-05-08,563,True
+Streets & public works,2023-05-15,517,True
+Streets & public works,2023-05-22,594,True
+Streets & public works,2023-05-29,564,True
+Streets & public works,2023-06-05,619,True
+Streets & public works,2023-06-12,559,True
+Streets & public works,2023-06-19,470,True
+Streets & public works,2023-06-26,427,True
+Streets & public works,2023-07-03,434,True
+Streets & public works,2023-07-10,523,True
+Streets & public works,2023-07-17,541,True
+Streets & public works,2023-07-24,556,True
+Streets & public works,2023-07-31,647,True
+Streets & public works,2023-08-07,551,True
+Streets & public works,2023-08-14,618,True
+Streets & public works,2023-08-21,532,True
+Streets & public works,2023-08-28,578,True
+Streets & public works,2023-09-04,407,True
+Streets & public works,2023-09-11,430,True
+Streets & public works,2023-09-18,487,True
+Streets & public works,2023-09-25,542,True
+Streets & public works,2023-10-02,451,True
+Streets & public works,2023-10-09,439,True
+Streets & public works,2023-10-16,438,True
+Streets & public works,2023-10-23,416,True
+Streets & public works,2023-10-30,401,True
+Streets & public works,2023-11-06,365,True
+Streets & public works,2023-11-13,368,True
+Streets & public works,2023-11-20,235,True
+Streets & public works,2023-11-27,319,True
+Streets & public works,2023-12-04,363,True
+Streets & public works,2023-12-11,346,True
+Streets & public works,2023-12-18,283,True
+Streets & public works,2023-12-25,249,True
+Streets & public works,2024-01-01,323,True
+Streets & public works,2024-01-08,306,True
+Streets & public works,2024-01-15,262,True
+Streets & public works,2024-01-22,1753,True
+Streets & public works,2024-01-29,1826,True
+Streets & public works,2024-02-05,1151,True
+Streets & public works,2024-02-12,592,True
+Streets & public works,2024-02-19,668,True
+Streets & public works,2024-02-26,612,True
+Streets & public works,2024-03-04,527,True
+Streets & public works,2024-03-11,617,True
+Streets & public works,2024-03-18,452,True
+Streets & public works,2024-03-25,485,True
+Streets & public works,2024-04-01,521,True
+Streets & public works,2024-04-08,513,True
+Streets & public works,2024-04-15,572,True
+Streets & public works,2024-04-22,546,True
+Streets & public works,2024-04-29,609,True
+Streets & public works,2024-05-06,484,True
+Streets & public works,2024-05-13,516,True
+Streets & public works,2024-05-20,757,True
+Streets & public works,2024-05-27,527,True
+Streets & public works,2024-06-03,528,True
+Streets & public works,2024-06-10,529,True
+Streets & public works,2024-06-17,418,True
+Streets & public works,2024-06-24,547,True
+Streets & public works,2024-07-01,512,True
+Streets & public works,2024-07-08,482,True
+Streets & public works,2024-07-15,441,True
+Streets & public works,2024-07-22,476,True
+Streets & public works,2024-07-29,434,True
+Streets & public works,2024-08-05,482,True
+Streets & public works,2024-08-12,573,True
+Streets & public works,2024-08-19,451,True
+Streets & public works,2024-08-26,510,True
+Streets & public works,2024-09-02,402,True
+Streets & public works,2024-09-09,461,True
+Streets & public works,2024-09-16,414,True
+Streets & public works,2024-09-23,387,True
+Streets & public works,2024-09-30,382,True
+Streets & public works,2024-10-07,392,True
+Streets & public works,2024-10-14,370,True
+Streets & public works,2024-10-21,338,True
+Streets & public works,2024-10-28,379,True
+Streets & public works,2024-11-04,328,True
+Streets & public works,2024-11-11,382,True
+Streets & public works,2024-11-18,389,True
+Streets & public works,2024-11-25,244,True
+Streets & public works,2024-12-02,288,True
+Streets & public works,2024-12-09,291,True
+Streets & public works,2024-12-16,333,True
+Streets & public works,2024-12-23,211,True
+Streets & public works,2024-12-30,260,True
+Streets & public works,2025-01-06,366,True
+Streets & public works,2025-01-13,506,True
+Streets & public works,2025-01-20,387,True
+Streets & public works,2025-01-27,553,True
+Streets & public works,2025-02-03,548,True
+Streets & public works,2025-02-10,420,True
+Streets & public works,2025-02-17,463,True
+Streets & public works,2025-02-24,986,True
+Streets & public works,2025-03-03,1136,True
+Streets & public works,2025-03-10,915,True
+Streets & public works,2025-03-17,839,True
+Streets & public works,2025-03-24,742,True
+Streets & public works,2025-03-31,679,True
+Streets & public works,2025-04-07,713,True
+Streets & public works,2025-04-14,602,True
+Streets & public works,2025-04-21,640,True
+Streets & public works,2025-04-28,700,True
+Streets & public works,2025-05-05,594,True
+Streets & public works,2025-05-12,581,True
+Streets & public works,2025-05-19,629,True
+Streets & public works,2025-05-26,506,True
+Streets & public works,2025-06-02,675,True
+Streets & public works,2025-06-09,537,True
+Streets & public works,2025-06-16,493,True
+Streets & public works,2025-06-23,550,True
+Streets & public works,2025-06-30,469,True
+Streets & public works,2025-07-07,497,True
+Streets & public works,2025-07-14,559,True
+Streets & public works,2025-07-21,619,True
+Streets & public works,2025-07-28,556,True
+Streets & public works,2025-08-04,547,True
+Streets & public works,2025-08-11,487,True
+Streets & public works,2025-08-18,606,True
+Streets & public works,2025-08-25,523,True
+Streets & public works,2025-09-01,437,True
+Streets & public works,2025-09-08,474,True
+Streets & public works,2025-09-15,449,True
+Streets & public works,2025-09-22,437,True
+Streets & public works,2025-09-29,448,True
+Streets & public works,2025-10-06,452,True
+Streets & public works,2025-10-13,450,True
+Streets & public works,2025-10-20,400,True
+Streets & public works,2025-10-27,378,True
+Streets & public works,2025-11-03,407,True
+Streets & public works,2025-11-10,330,True
+Streets & public works,2025-11-17,386,True
+Streets & public works,2025-11-24,225,True
+Streets & public works,2025-12-01,309,True
+Streets & public works,2025-12-08,411,True
+Streets & public works,2025-12-15,327,True
+Streets & public works,2025-12-22,261,True
+Streets & public works,2025-12-29,250,True
+Streets & public works,2026-01-05,421,True
+Streets & public works,2026-01-12,407,True
+Streets & public works,2026-01-19,309,True
+Streets & public works,2026-01-26,274,True
+Streets & public works,2026-02-02,342,True
+Streets & public works,2026-02-09,365,True
+Streets & public works,2026-02-16,470,True
+Streets & public works,2026-02-23,449,True
+Streets & public works,2026-03-02,557,True
+Streets & public works,2026-03-09,654,True
+Streets & public works,2026-03-16,569,True
+Streets & public works,2026-03-23,504,True
+Streets & public works,2026-03-30,533,True
+Streets & public works,2026-04-06,585,True
+Streets & public works,2026-04-13,680,True
+Streets & public works,2026-04-20,586,True
+Streets & public works,2026-04-27,641,True
+Streets & public works,2026-05-04,568,True
+Streets & public works,2026-05-11,583,True
+Streets & public works,2026-05-18,535,True
+Streets & public works,2026-05-25,470,True
+Streets & public works,2026-06-01,602,True
+Streets & public works,2026-06-08,582,True
+Streets & public works,2026-06-15,567,True
+Streets & public works,2026-06-22,499,True
+Streets & public works,2026-06-29,404,True
+Streets & public works,2026-07-06,491,True
+Streets & public works,2026-07-13,455,True
+Streets & public works,2026-07-20,465,True
+Streets & public works,2026-07-27,494,True
+Streets & public works,2026-08-03,555,True
+Streets & public works,2026-08-10,429,True
+Streets & public works,2026-08-17,454,True
+Streets & public works,2026-08-24,545,True
+Streets & public works,2026-08-31,487,True
+Streets & public works,2026-09-07,435,True
+Streets & public works,2026-09-14,505,True
+Streets & public works,2026-09-21,452,True
+Streets & public works,2026-09-28,460,True
+Streets & public works,2026-10-05,426,True
+Streets & public works,2026-10-12,500,True
+Streets & public works,2026-10-19,419,True
+Streets & public works,2026-10-26,361,True
+Streets & public works,2026-11-02,411,True
+Streets & public works,2026-11-09,385,True
+Streets & public works,2026-11-16,353,True
+Streets & public works,2026-11-23,204,True
+Streets & public works,2026-11-30,265,True
+Water & sewer,2021-03-01,217,True
+Water & sewer,2021-03-08,629,True
+Water & sewer,2021-03-15,525,True
+Water & sewer,2021-03-22,416,True
+Water & sewer,2021-03-29,369,True
+Water & sewer,2021-04-05,397,True
+Water & sewer,2021-04-12,382,True
+Water & sewer,2021-04-19,297,True
+Water & sewer,2021-04-26,423,True
+Water & sewer,2021-05-03,404,True
+Water & sewer,2021-05-10,393,True
+Water & sewer,2021-05-17,410,True
+Water & sewer,2021-05-24,355,True
+Water & sewer,2021-05-31,285,True
+Water & sewer,2021-06-07,466,True
+Water & sewer,2021-06-14,459,True
+Water & sewer,2021-06-21,381,True
+Water & sewer,2021-06-28,366,True
+Water & sewer,2021-07-05,528,True
+Water & sewer,2021-07-12,396,True
+Water & sewer,2021-07-19,451,True
+Water & sewer,2021-07-26,336,True
+Water & sewer,2021-08-02,387,True
+Water & sewer,2021-08-09,349,True
+Water & sewer,2021-08-16,322,True
+Water & sewer,2021-08-23,354,True
+Water & sewer,2021-08-30,386,True
+Water & sewer,2021-09-06,305,True
+Water & sewer,2021-09-13,382,True
+Water & sewer,2021-09-20,338,True
+Water & sewer,2021-09-27,406,True
+Water & sewer,2021-10-04,365,True
+Water & sewer,2021-10-11,372,True
+Water & sewer,2021-10-18,337,True
+Water & sewer,2021-10-25,262,True
+Water & sewer,2021-11-01,275,True
+Water & sewer,2021-11-08,230,True
+Water & sewer,2021-11-15,282,True
+Water & sewer,2021-11-22,276,True
+Water & sewer,2021-11-29,376,True
+Water & sewer,2021-12-06,327,True
+Water & sewer,2021-12-13,340,True
+Water & sewer,2021-12-20,229,True
+Water & sewer,2021-12-27,301,True
+Water & sewer,2022-01-03,403,True
+Water & sewer,2022-01-10,347,True
+Water & sewer,2022-01-17,365,True
+Water & sewer,2022-01-24,371,True
+Water & sewer,2022-01-31,263,True
+Water & sewer,2022-02-07,381,True
+Water & sewer,2022-02-14,322,True
+Water & sewer,2022-02-21,368,True
+Water & sewer,2022-02-28,381,True
+Water & sewer,2022-03-07,185,True
+Water & sewer,2022-03-14,314,True
+Water & sewer,2022-03-21,418,True
+Water & sewer,2022-03-28,477,True
+Water & sewer,2022-04-04,398,True
+Water & sewer,2022-04-11,375,True
+Water & sewer,2022-04-18,336,True
+Water & sewer,2022-04-25,392,True
+Water & sewer,2022-05-02,448,True
+Water & sewer,2022-05-09,466,True
+Water & sewer,2022-05-16,399,True
+Water & sewer,2022-05-23,368,True
+Water & sewer,2022-05-30,585,True
+Water & sewer,2022-06-06,395,True
+Water & sewer,2022-06-13,411,True
+Water & sewer,2022-06-20,368,True
+Water & sewer,2022-06-27,452,True
+Water & sewer,2022-07-04,301,True
+Water & sewer,2022-07-11,357,True
+Water & sewer,2022-07-18,426,True
+Water & sewer,2022-07-25,391,True
+Water & sewer,2022-08-01,429,True
+Water & sewer,2022-08-08,420,True
+Water & sewer,2022-08-15,427,True
+Water & sewer,2022-08-22,448,True
+Water & sewer,2022-08-29,517,True
+Water & sewer,2022-09-05,513,True
+Water & sewer,2022-09-12,444,True
+Water & sewer,2022-09-19,447,True
+Water & sewer,2022-09-26,626,True
+Water & sewer,2022-10-03,692,True
+Water & sewer,2022-10-10,466,True
+Water & sewer,2022-10-17,674,True
+Water & sewer,2022-10-24,631,True
+Water & sewer,2022-10-31,531,True
+Water & sewer,2022-11-07,425,True
+Water & sewer,2022-11-14,566,True
+Water & sewer,2022-11-21,381,True
+Water & sewer,2022-11-28,622,True
+Water & sewer,2022-12-05,479,True
+Water & sewer,2022-12-12,427,True
+Water & sewer,2022-12-19,766,True
+Water & sewer,2022-12-26,1262,True
+Water & sewer,2023-01-02,547,True
+Water & sewer,2023-01-09,505,True
+Water & sewer,2023-01-16,331,True
+Water & sewer,2023-01-23,449,True
+Water & sewer,2023-01-30,479,True
+Water & sewer,2023-02-06,409,True
+Water & sewer,2023-02-13,308,True
+Water & sewer,2023-02-20,326,True
+Water & sewer,2023-02-27,562,True
+Water & sewer,2023-03-06,446,True
+Water & sewer,2023-03-13,434,True
+Water & sewer,2023-03-20,539,True
+Water & sewer,2023-03-27,412,True
+Water & sewer,2023-04-03,440,True
+Water & sewer,2023-04-10,470,True
+Water & sewer,2023-04-17,426,True
+Water & sewer,2023-04-24,356,True
+Water & sewer,2023-05-01,322,True
+Water & sewer,2023-05-08,379,True
+Water & sewer,2023-05-15,336,True
+Water & sewer,2023-05-22,366,True
+Water & sewer,2023-05-29,352,True
+Water & sewer,2023-06-05,347,True
+Water & sewer,2023-06-12,390,True
+Water & sewer,2023-06-19,356,True
+Water & sewer,2023-06-26,400,True
+Water & sewer,2023-07-03,327,True
+Water & sewer,2023-07-10,446,True
+Water & sewer,2023-07-17,443,True
+Water & sewer,2023-07-24,352,True
+Water & sewer,2023-07-31,341,True
+Water & sewer,2023-08-07,384,True
+Water & sewer,2023-08-14,437,True
+Water & sewer,2023-08-21,483,True
+Water & sewer,2023-08-28,491,True
+Water & sewer,2023-09-04,398,True
+Water & sewer,2023-09-11,370,True
+Water & sewer,2023-09-18,434,True
+Water & sewer,2023-09-25,419,True
+Water & sewer,2023-10-02,477,True
+Water & sewer,2023-10-09,422,True
+Water & sewer,2023-10-16,483,True
+Water & sewer,2023-10-23,450,True
+Water & sewer,2023-10-30,381,True
+Water & sewer,2023-11-06,275,True
+Water & sewer,2023-11-13,430,True
+Water & sewer,2023-11-20,218,True
+Water & sewer,2023-11-27,426,True
+Water & sewer,2023-12-04,424,True
+Water & sewer,2023-12-11,350,True
+Water & sewer,2023-12-18,334,True
+Water & sewer,2023-12-25,260,True
+Water & sewer,2024-01-01,326,True
+Water & sewer,2024-01-08,416,True
+Water & sewer,2024-01-15,1120,True
+Water & sewer,2024-01-22,695,True
+Water & sewer,2024-01-29,622,True
+Water & sewer,2024-02-05,574,True
+Water & sewer,2024-02-12,391,True
+Water & sewer,2024-02-19,414,True
+Water & sewer,2024-02-26,613,True
+Water & sewer,2024-03-04,560,True
+Water & sewer,2024-03-11,556,True
+Water & sewer,2024-03-18,522,True
+Water & sewer,2024-03-25,448,True
+Water & sewer,2024-04-01,448,True
+Water & sewer,2024-04-08,437,True
+Water & sewer,2024-04-15,510,True
+Water & sewer,2024-04-22,568,True
+Water & sewer,2024-04-29,499,True
+Water & sewer,2024-05-06,31,True
+Water & sewer,2024-05-13,23,True
+Water & sewer,2024-05-20,36,True
+Water & sewer,2024-05-27,37,True
+Water & sewer,2024-06-03,259,True
+Water & sewer,2024-06-10,422,True
+Water & sewer,2024-06-17,385,True
+Water & sewer,2024-06-24,435,True
+Water & sewer,2024-07-01,643,True
+Water & sewer,2024-07-08,386,True
+Water & sewer,2024-07-15,309,True
+Water & sewer,2024-07-22,379,True
+Water & sewer,2024-07-29,374,True
+Water & sewer,2024-08-05,348,True
+Water & sewer,2024-08-12,368,True
+Water & sewer,2024-08-19,375,True
+Water & sewer,2024-08-26,397,True
+Water & sewer,2024-09-02,363,True
+Water & sewer,2024-09-09,420,True
+Water & sewer,2024-09-16,406,True
+Water & sewer,2024-09-23,372,True
+Water & sewer,2024-09-30,413,True
+Water & sewer,2024-10-07,495,True
+Water & sewer,2024-10-14,439,True
+Water & sewer,2024-10-21,415,True
+Water & sewer,2024-10-28,546,True
+Water & sewer,2024-11-04,256,True
+Water & sewer,2024-11-11,338,True
+Water & sewer,2024-11-18,415,True
+Water & sewer,2024-11-25,226,True
+Water & sewer,2024-12-02,518,True
+Water & sewer,2024-12-09,441,True
+Water & sewer,2024-12-16,450,True
+Water & sewer,2024-12-23,180,True
+Water & sewer,2024-12-30,193,True
+Water & sewer,2025-01-06,349,True
+Water & sewer,2025-01-13,295,True
+Water & sewer,2025-01-20,676,True
+Water & sewer,2025-01-27,500,True
+Water & sewer,2025-02-03,325,True
+Water & sewer,2025-02-10,278,True
+Water & sewer,2025-02-17,583,True
+Water & sewer,2025-02-24,625,True
+Water & sewer,2025-03-03,454,True
+Water & sewer,2025-03-10,518,True
+Water & sewer,2025-03-17,451,True
+Water & sewer,2025-03-24,445,True
+Water & sewer,2025-03-31,490,True
+Water & sewer,2025-04-07,381,True
+Water & sewer,2025-04-14,464,True
+Water & sewer,2025-04-21,403,True
+Water & sewer,2025-04-28,372,True
+Water & sewer,2025-05-05,281,True
+Water & sewer,2025-05-12,327,True
+Water & sewer,2025-05-19,365,True
+Water & sewer,2025-05-26,245,True
+Water & sewer,2025-06-02,282,True
+Water & sewer,2025-06-09,301,True
+Water & sewer,2025-06-16,421,True
+Water & sewer,2025-06-23,521,True
+Water & sewer,2025-06-30,421,True
+Water & sewer,2025-07-07,385,True
+Water & sewer,2025-07-14,397,True
+Water & sewer,2025-07-21,386,True
+Water & sewer,2025-07-28,384,True
+Water & sewer,2025-08-04,334,True
+Water & sewer,2025-08-11,373,True
+Water & sewer,2025-08-18,385,True
+Water & sewer,2025-08-25,333,True
+Water & sewer,2025-09-01,284,True
+Water & sewer,2025-09-08,339,True
+Water & sewer,2025-09-15,322,True
+Water & sewer,2025-09-22,300,True
+Water & sewer,2025-09-29,354,True
+Water & sewer,2025-10-06,350,True
+Water & sewer,2025-10-13,273,True
+Water & sewer,2025-10-20,273,True
+Water & sewer,2025-10-27,314,True
+Water & sewer,2025-11-03,354,True
+Water & sewer,2025-11-10,355,True
+Water & sewer,2025-11-17,361,True
+Water & sewer,2025-11-24,222,True
+Water & sewer,2025-12-01,257,True
+Water & sewer,2025-12-08,291,True
+Water & sewer,2025-12-15,348,True
+Water & sewer,2025-12-22,189,True
+Water & sewer,2025-12-29,246,True
+Water & sewer,2026-01-05,310,True
+Water & sewer,2026-01-12,268,True
+Water & sewer,2026-01-19,349,True
+Water & sewer,2026-01-26,269,True
+Water & sewer,2026-02-02,284,True
+Water & sewer,2026-02-09,347,True
+Water & sewer,2026-02-16,310,True
+Water & sewer,2026-02-23,279,True
+Water & sewer,2026-03-02,282,True
+Water & sewer,2026-03-09,398,True
+Water & sewer,2026-03-16,296,True
+Water & sewer,2026-03-23,289,True
+Water & sewer,2026-03-30,281,True
+Water & sewer,2026-04-06,394,True
+Water & sewer,2026-04-13,344,True
+Water & sewer,2026-04-20,340,True
+Water & sewer,2026-04-27,560,True
+Water & sewer,2026-05-04,285,True
+Water & sewer,2026-05-11,289,True
+Water & sewer,2026-05-18,286,True
+Water & sewer,2026-05-25,226,True
+Water & sewer,2026-06-01,353,True
+Water & sewer,2026-06-08,349,True
+Water & sewer,2026-06-15,295,True
+Water & sewer,2026-06-22,281,True
+Water & sewer,2026-06-29,277,True
+Water & sewer,2026-07-06,326,True
+Water & sewer,2026-07-13,317,True
+Water & sewer,2026-07-20,309,True
+Water & sewer,2026-07-27,382,True
+Water & sewer,2026-08-03,291,True
+Water & sewer,2026-08-10,274,True
+Water & sewer,2026-08-17,277,True
+Water & sewer,2026-08-24,344,True
+Water & sewer,2026-08-31,281,True
+Water & sewer,2026-09-07,257,True
+Water & sewer,2026-09-14,315,True
+Water & sewer,2026-09-21,247,True
+Water & sewer,2026-09-28,310,True
+Water & sewer,2026-10-05,448,True
+Water & sewer,2026-10-12,319,True
+Water & sewer,2026-10-19,348,True
+Water & sewer,2026-10-26,254,True
+Water & sewer,2026-11-02,263,True
+Water & sewer,2026-11-09,332,True
+Water & sewer,2026-11-16,251,True
+Water & sewer,2026-11-23,220,True
+Water & sewer,2026-11-30,286,True

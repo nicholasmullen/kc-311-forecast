@@ -1,0 +1,2349 @@
+month,family,channel,requests
+2021-03-01,Health & environment,Mobile app,23
+2021-03-01,Health & environment,Other,42
+2021-03-01,Health & environment,Phone,235
+2021-03-01,Health & environment,Web form,89
+2021-03-01,Neighborhood & property,Mobile app,178
+2021-03-01,Neighborhood & property,Other,9
+2021-03-01,Neighborhood & property,Phone,42
+2021-03-01,Neighborhood & property,Web form,253
+2021-03-01,Other,Mobile app,51
+2021-03-01,Other,Other,31
+2021-03-01,Other,Phone,167
+2021-03-01,Other,Web form,73
+2021-03-01,Parking,Mobile app,41
+2021-03-01,Parking,Other,22
+2021-03-01,Parking,Phone,207
+2021-03-01,Parking,Web form,67
+2021-03-01,Parks & trees,Mobile app,50
+2021-03-01,Parks & trees,Other,34
+2021-03-01,Parks & trees,Phone,249
+2021-03-01,Parks & trees,Web form,70
+2021-03-01,Solid waste,Mobile app,219
+2021-03-01,Solid waste,Other,141
+2021-03-01,Solid waste,Phone,1633
+2021-03-01,Solid waste,Web form,329
+2021-03-01,Streets & public works,Mobile app,529
+2021-03-01,Streets & public works,Other,269
+2021-03-01,Streets & public works,Phone,1444
+2021-03-01,Streets & public works,Web form,447
+2021-03-01,Water & sewer,Mobile app,93
+2021-03-01,Water & sewer,Other,108
+2021-03-01,Water & sewer,Phone,1481
+2021-03-01,Water & sewer,Web form,337
+2021-04-01,Health & environment,Mobile app,58
+2021-04-01,Health & environment,Other,21
+2021-04-01,Health & environment,Phone,291
+2021-04-01,Health & environment,Web form,98
+2021-04-01,Neighborhood & property,Mobile app,247
+2021-04-01,Neighborhood & property,Other,3
+2021-04-01,Neighborhood & property,Phone,54
+2021-04-01,Neighborhood & property,Web form,314
+2021-04-01,Other,Mobile app,70
+2021-04-01,Other,Other,8
+2021-04-01,Other,Phone,275
+2021-04-01,Other,Web form,118
+2021-04-01,Parking,Mobile app,70
+2021-04-01,Parking,Other,7
+2021-04-01,Parking,Phone,242
+2021-04-01,Parking,Web form,73
+2021-04-01,Parks & trees,Mobile app,112
+2021-04-01,Parks & trees,Other,9
+2021-04-01,Parks & trees,Phone,297
+2021-04-01,Parks & trees,Web form,64
+2021-04-01,Solid waste,Mobile app,412
+2021-04-01,Solid waste,Other,105
+2021-04-01,Solid waste,Phone,2374
+2021-04-01,Solid waste,Web form,373
+2021-04-01,Streets & public works,Mobile app,674
+2021-04-01,Streets & public works,Other,98
+2021-04-01,Streets & public works,Phone,1585
+2021-04-01,Streets & public works,Web form,531
+2021-04-01,Water & sewer,Mobile app,153
+2021-04-01,Water & sewer,Other,30
+2021-04-01,Water & sewer,Phone,1173
+2021-04-01,Water & sewer,Web form,257
+2021-05-01,Health & environment,Mobile app,58
+2021-05-01,Health & environment,Other,18
+2021-05-01,Health & environment,Phone,291
+2021-05-01,Health & environment,Web form,70
+2021-05-01,Neighborhood & property,Mobile app,423
+2021-05-01,Neighborhood & property,Other,44
+2021-05-01,Neighborhood & property,Phone,1197
+2021-05-01,Neighborhood & property,Web form,2062
+2021-05-01,Other,Mobile app,69
+2021-05-01,Other,Other,47
+2021-05-01,Other,Phone,312
+2021-05-01,Other,Web form,100
+2021-05-01,Parking,Mobile app,52
+2021-05-01,Parking,Other,7
+2021-05-01,Parking,Phone,160
+2021-05-01,Parking,Web form,61
+2021-05-01,Parks & trees,Mobile app,119
+2021-05-01,Parks & trees,Other,28
+2021-05-01,Parks & trees,Phone,415
+2021-05-01,Parks & trees,Web form,105
+2021-05-01,Solid waste,Mobile app,399
+2021-05-01,Solid waste,Other,71
+2021-05-01,Solid waste,Phone,1964
+2021-05-01,Solid waste,Web form,312
+2021-05-01,Streets & public works,Mobile app,557
+2021-05-01,Streets & public works,Other,147
+2021-05-01,Streets & public works,Phone,1307
+2021-05-01,Streets & public works,Web form,488
+2021-05-01,Water & sewer,Mobile app,151
+2021-05-01,Water & sewer,Other,26
+2021-05-01,Water & sewer,Phone,1156
+2021-05-01,Water & sewer,Web form,263
+2021-06-01,Health & environment,Mobile app,31
+2021-06-01,Health & environment,Other,19
+2021-06-01,Health & environment,Phone,310
+2021-06-01,Health & environment,Web form,74
+2021-06-01,Neighborhood & property,Mobile app,393
+2021-06-01,Neighborhood & property,Other,50
+2021-06-01,Neighborhood & property,Phone,969
+2021-06-01,Neighborhood & property,Web form,2462
+2021-06-01,Other,Mobile app,76
+2021-06-01,Other,Other,21
+2021-06-01,Other,Phone,306
+2021-06-01,Other,Web form,103
+2021-06-01,Parking,Mobile app,76
+2021-06-01,Parking,Other,7
+2021-06-01,Parking,Phone,218
+2021-06-01,Parking,Web form,87
+2021-06-01,Parks & trees,Mobile app,184
+2021-06-01,Parks & trees,Other,24
+2021-06-01,Parks & trees,Phone,575
+2021-06-01,Parks & trees,Web form,174
+2021-06-01,Solid waste,Mobile app,613
+2021-06-01,Solid waste,Other,73
+2021-06-01,Solid waste,Phone,2040
+2021-06-01,Solid waste,Web form,455
+2021-06-01,Streets & public works,Mobile app,600
+2021-06-01,Streets & public works,Other,76
+2021-06-01,Streets & public works,Phone,1180
+2021-06-01,Streets & public works,Web form,474
+2021-06-01,Water & sewer,Mobile app,219
+2021-06-01,Water & sewer,Other,13
+2021-06-01,Water & sewer,Phone,1201
+2021-06-01,Water & sewer,Web form,371
+2021-07-01,Health & environment,Mobile app,36
+2021-07-01,Health & environment,Other,30
+2021-07-01,Health & environment,Phone,347
+2021-07-01,Health & environment,Web form,84
+2021-07-01,Neighborhood & property,Mobile app,356
+2021-07-01,Neighborhood & property,Other,117
+2021-07-01,Neighborhood & property,Phone,883
+2021-07-01,Neighborhood & property,Web form,3596
+2021-07-01,Other,Mobile app,73
+2021-07-01,Other,Other,17
+2021-07-01,Other,Phone,281
+2021-07-01,Other,Web form,104
+2021-07-01,Parking,Mobile app,72
+2021-07-01,Parking,Other,11
+2021-07-01,Parking,Phone,216
+2021-07-01,Parking,Web form,74
+2021-07-01,Parks & trees,Mobile app,181
+2021-07-01,Parks & trees,Other,36
+2021-07-01,Parks & trees,Phone,525
+2021-07-01,Parks & trees,Web form,210
+2021-07-01,Solid waste,Mobile app,554
+2021-07-01,Solid waste,Other,135
+2021-07-01,Solid waste,Phone,2074
+2021-07-01,Solid waste,Web form,453
+2021-07-01,Streets & public works,Mobile app,594
+2021-07-01,Streets & public works,Other,98
+2021-07-01,Streets & public works,Phone,1023
+2021-07-01,Streets & public works,Web form,405
+2021-07-01,Water & sewer,Mobile app,270
+2021-07-01,Water & sewer,Other,51
+2021-07-01,Water & sewer,Phone,1174
+2021-07-01,Water & sewer,Web form,338
+2021-08-01,Health & environment,Mobile app,123
+2021-08-01,Health & environment,Other,43
+2021-08-01,Health & environment,Phone,526
+2021-08-01,Health & environment,Web form,163
+2021-08-01,Neighborhood & property,Mobile app,397
+2021-08-01,Neighborhood & property,Other,94
+2021-08-01,Neighborhood & property,Phone,753
+2021-08-01,Neighborhood & property,Web form,1267
+2021-08-01,Other,Mobile app,88
+2021-08-01,Other,Other,16
+2021-08-01,Other,Phone,242
+2021-08-01,Other,Web form,114
+2021-08-01,Parking,Mobile app,64
+2021-08-01,Parking,Other,15
+2021-08-01,Parking,Phone,192
+2021-08-01,Parking,Web form,104
+2021-08-01,Parks & trees,Mobile app,284
+2021-08-01,Parks & trees,Other,55
+2021-08-01,Parks & trees,Phone,670
+2021-08-01,Parks & trees,Web form,212
+2021-08-01,Solid waste,Mobile app,788
+2021-08-01,Solid waste,Other,229
+2021-08-01,Solid waste,Phone,2140
+2021-08-01,Solid waste,Web form,468
+2021-08-01,Streets & public works,Mobile app,498
+2021-08-01,Streets & public works,Other,113
+2021-08-01,Streets & public works,Phone,988
+2021-08-01,Streets & public works,Web form,491
+2021-08-01,Water & sewer,Mobile app,212
+2021-08-01,Water & sewer,Other,80
+2021-08-01,Water & sewer,Phone,1025
+2021-08-01,Water & sewer,Web form,269
+2021-09-01,Health & environment,Mobile app,107
+2021-09-01,Health & environment,Other,27
+2021-09-01,Health & environment,Phone,409
+2021-09-01,Health & environment,Web form,103
+2021-09-01,Neighborhood & property,Mobile app,331
+2021-09-01,Neighborhood & property,Other,32
+2021-09-01,Neighborhood & property,Phone,714
+2021-09-01,Neighborhood & property,Web form,833
+2021-09-01,Other,Mobile app,104
+2021-09-01,Other,Other,6
+2021-09-01,Other,Phone,273
+2021-09-01,Other,Web form,78
+2021-09-01,Parking,Mobile app,67
+2021-09-01,Parking,Other,6
+2021-09-01,Parking,Phone,201
+2021-09-01,Parking,Web form,73
+2021-09-01,Parks & trees,Mobile app,159
+2021-09-01,Parks & trees,Other,24
+2021-09-01,Parks & trees,Phone,449
+2021-09-01,Parks & trees,Web form,158
+2021-09-01,Solid waste,Mobile app,580
+2021-09-01,Solid waste,Other,58
+2021-09-01,Solid waste,Phone,1734
+2021-09-01,Solid waste,Web form,372
+2021-09-01,Streets & public works,Mobile app,448
+2021-09-01,Streets & public works,Other,58
+2021-09-01,Streets & public works,Phone,908
+2021-09-01,Streets & public works,Web form,468
+2021-09-01,Water & sewer,Mobile app,170
+2021-09-01,Water & sewer,Other,38
+2021-09-01,Water & sewer,Phone,1121
+2021-09-01,Water & sewer,Web form,241
+2021-10-01,Health & environment,Mobile app,85
+2021-10-01,Health & environment,Other,35
+2021-10-01,Health & environment,Phone,348
+2021-10-01,Health & environment,Web form,92
+2021-10-01,Neighborhood & property,Mobile app,191
+2021-10-01,Neighborhood & property,Other,293
+2021-10-01,Neighborhood & property,Phone,462
+2021-10-01,Neighborhood & property,Web form,685
+2021-10-01,Other,Mobile app,92
+2021-10-01,Other,Other,10
+2021-10-01,Other,Phone,204
+2021-10-01,Other,Web form,76
+2021-10-01,Parking,Mobile app,65
+2021-10-01,Parking,Other,1
+2021-10-01,Parking,Phone,152
+2021-10-01,Parking,Web form,49
+2021-10-01,Parks & trees,Mobile app,104
+2021-10-01,Parks & trees,Other,11
+2021-10-01,Parks & trees,Phone,330
+2021-10-01,Parks & trees,Web form,99
+2021-10-01,Solid waste,Mobile app,603
+2021-10-01,Solid waste,Other,56
+2021-10-01,Solid waste,Phone,1654
+2021-10-01,Solid waste,Web form,356
+2021-10-01,Streets & public works,Mobile app,358
+2021-10-01,Streets & public works,Other,38
+2021-10-01,Streets & public works,Phone,798
+2021-10-01,Streets & public works,Web form,386
+2021-10-01,Water & sewer,Mobile app,161
+2021-10-01,Water & sewer,Other,21
+2021-10-01,Water & sewer,Phone,1030
+2021-10-01,Water & sewer,Web form,217
+2021-11-01,Health & environment,Mobile app,39
+2021-11-01,Health & environment,Other,15
+2021-11-01,Health & environment,Phone,224
+2021-11-01,Health & environment,Web form,48
+2021-11-01,Neighborhood & property,Mobile app,160
+2021-11-01,Neighborhood & property,Other,48
+2021-11-01,Neighborhood & property,Phone,320
+2021-11-01,Neighborhood & property,Web form,506
+2021-11-01,Other,Mobile app,91
+2021-11-01,Other,Other,10
+2021-11-01,Other,Phone,146
+2021-11-01,Other,Web form,54
+2021-11-01,Parking,Mobile app,77
+2021-11-01,Parking,Other,6
+2021-11-01,Parking,Phone,154
+2021-11-01,Parking,Web form,47
+2021-11-01,Parks & trees,Mobile app,101
+2021-11-01,Parks & trees,Other,10
+2021-11-01,Parks & trees,Phone,167
+2021-11-01,Parks & trees,Web form,40
+2021-11-01,Solid waste,Mobile app,608
+2021-11-01,Solid waste,Other,71
+2021-11-01,Solid waste,Phone,1669
+2021-11-01,Solid waste,Web form,379
+2021-11-01,Streets & public works,Mobile app,375
+2021-11-01,Streets & public works,Other,40
+2021-11-01,Streets & public works,Phone,610
+2021-11-01,Streets & public works,Web form,313
+2021-11-01,Water & sewer,Mobile app,187
+2021-11-01,Water & sewer,Other,25
+2021-11-01,Water & sewer,Phone,848
+2021-11-01,Water & sewer,Web form,161
+2021-12-01,Health & environment,Mobile app,26
+2021-12-01,Health & environment,Other,23
+2021-12-01,Health & environment,Phone,229
+2021-12-01,Health & environment,Web form,33
+2021-12-01,Neighborhood & property,Mobile app,189
+2021-12-01,Neighborhood & property,Other,17
+2021-12-01,Neighborhood & property,Phone,466
+2021-12-01,Neighborhood & property,Web form,267
+2021-12-01,Other,Mobile app,74
+2021-12-01,Other,Other,11
+2021-12-01,Other,Phone,197
+2021-12-01,Other,Web form,58
+2021-12-01,Parking,Mobile app,65
+2021-12-01,Parking,Other,13
+2021-12-01,Parking,Phone,156
+2021-12-01,Parking,Web form,42
+2021-12-01,Parks & trees,Mobile app,99
+2021-12-01,Parks & trees,Other,16
+2021-12-01,Parks & trees,Phone,331
+2021-12-01,Parks & trees,Web form,85
+2021-12-01,Solid waste,Mobile app,666
+2021-12-01,Solid waste,Other,54
+2021-12-01,Solid waste,Phone,1767
+2021-12-01,Solid waste,Web form,406
+2021-12-01,Streets & public works,Mobile app,324
+2021-12-01,Streets & public works,Other,64
+2021-12-01,Streets & public works,Phone,723
+2021-12-01,Streets & public works,Web form,358
+2021-12-01,Water & sewer,Mobile app,149
+2021-12-01,Water & sewer,Other,24
+2021-12-01,Water & sewer,Phone,1001
+2021-12-01,Water & sewer,Web form,191
+2022-01-01,Health & environment,Mobile app,36
+2022-01-01,Health & environment,Other,36
+2022-01-01,Health & environment,Phone,240
+2022-01-01,Health & environment,Web form,58
+2022-01-01,Neighborhood & property,Mobile app,112
+2022-01-01,Neighborhood & property,Other,43
+2022-01-01,Neighborhood & property,Phone,317
+2022-01-01,Neighborhood & property,Web form,301
+2022-01-01,Other,Mobile app,58
+2022-01-01,Other,Other,8
+2022-01-01,Other,Phone,214
+2022-01-01,Other,Web form,66
+2022-01-01,Parking,Mobile app,53
+2022-01-01,Parking,Other,5
+2022-01-01,Parking,Phone,174
+2022-01-01,Parking,Web form,65
+2022-01-01,Parks & trees,Mobile app,54
+2022-01-01,Parks & trees,Other,8
+2022-01-01,Parks & trees,Phone,95
+2022-01-01,Parks & trees,Web form,40
+2022-01-01,Snow,Mobile app,186
+2022-01-01,Snow,Other,13
+2022-01-01,Snow,Phone,338
+2022-01-01,Snow,Web form,158
+2022-01-01,Solid waste,Mobile app,596
+2022-01-01,Solid waste,Other,68
+2022-01-01,Solid waste,Phone,1782
+2022-01-01,Solid waste,Web form,399
+2022-01-01,Streets & public works,Mobile app,280
+2022-01-01,Streets & public works,Other,45
+2022-01-01,Streets & public works,Phone,563
+2022-01-01,Streets & public works,Web form,340
+2022-01-01,Water & sewer,Mobile app,175
+2022-01-01,Water & sewer,Other,23
+2022-01-01,Water & sewer,Phone,1169
+2022-01-01,Water & sewer,Web form,235
+2022-02-01,Health & environment,Mobile app,29
+2022-02-01,Health & environment,Other,22
+2022-02-01,Health & environment,Phone,190
+2022-02-01,Health & environment,Web form,45
+2022-02-01,Neighborhood & property,Mobile app,138
+2022-02-01,Neighborhood & property,Other,21
+2022-02-01,Neighborhood & property,Phone,307
+2022-02-01,Neighborhood & property,Web form,263
+2022-02-01,Other,Mobile app,42
+2022-02-01,Other,Other,6
+2022-02-01,Other,Phone,194
+2022-02-01,Other,Web form,48
+2022-02-01,Parking,Mobile app,68
+2022-02-01,Parking,Other,4
+2022-02-01,Parking,Phone,143
+2022-02-01,Parking,Web form,60
+2022-02-01,Parks & trees,Mobile app,60
+2022-02-01,Parks & trees,Other,10
+2022-02-01,Parks & trees,Phone,89
+2022-02-01,Parks & trees,Web form,38
+2022-02-01,Snow,Mobile app,68
+2022-02-01,Snow,Other,17
+2022-02-01,Snow,Phone,386
+2022-02-01,Snow,Web form,41
+2022-02-01,Solid waste,Mobile app,444
+2022-02-01,Solid waste,Other,54
+2022-02-01,Solid waste,Phone,1318
+2022-02-01,Solid waste,Web form,357
+2022-02-01,Streets & public works,Mobile app,406
+2022-02-01,Streets & public works,Other,31
+2022-02-01,Streets & public works,Phone,633
+2022-02-01,Streets & public works,Web form,286
+2022-02-01,Water & sewer,Mobile app,159
+2022-02-01,Water & sewer,Other,19
+2022-02-01,Water & sewer,Phone,969
+2022-02-01,Water & sewer,Web form,191
+2022-03-01,Health & environment,Mobile app,45
+2022-03-01,Health & environment,Other,10
+2022-03-01,Health & environment,Phone,234
+2022-03-01,Health & environment,Web form,64
+2022-03-01,Neighborhood & property,Mobile app,263
+2022-03-01,Neighborhood & property,Other,61
+2022-03-01,Neighborhood & property,Phone,495
+2022-03-01,Neighborhood & property,Web form,466
+2022-03-01,Other,Mobile app,71
+2022-03-01,Other,Other,14
+2022-03-01,Other,Phone,320
+2022-03-01,Other,Web form,67
+2022-03-01,Parking,Mobile app,83
+2022-03-01,Parking,Other,3
+2022-03-01,Parking,Phone,194
+2022-03-01,Parking,Web form,88
+2022-03-01,Parks & trees,Mobile app,90
+2022-03-01,Parks & trees,Other,8
+2022-03-01,Parks & trees,Phone,189
+2022-03-01,Parks & trees,Web form,59
+2022-03-01,Snow,Mobile app,4
+2022-03-01,Snow,Other,2
+2022-03-01,Snow,Phone,24
+2022-03-01,Snow,Web form,1
+2022-03-01,Solid waste,Mobile app,619
+2022-03-01,Solid waste,Other,119
+2022-03-01,Solid waste,Phone,1838
+2022-03-01,Solid waste,Web form,302
+2022-03-01,Streets & public works,Mobile app,1178
+2022-03-01,Streets & public works,Other,107
+2022-03-01,Streets & public works,Phone,1292
+2022-03-01,Streets & public works,Web form,546
+2022-03-01,Water & sewer,Mobile app,217
+2022-03-01,Water & sewer,Other,34
+2022-03-01,Water & sewer,Phone,1142
+2022-03-01,Water & sewer,Web form,213
+2022-04-01,Health & environment,Mobile app,45
+2022-04-01,Health & environment,Other,24
+2022-04-01,Health & environment,Phone,211
+2022-04-01,Health & environment,Web form,57
+2022-04-01,Neighborhood & property,Mobile app,334
+2022-04-01,Neighborhood & property,Other,50
+2022-04-01,Neighborhood & property,Phone,538
+2022-04-01,Neighborhood & property,Web form,558
+2022-04-01,Other,Mobile app,73
+2022-04-01,Other,Other,24
+2022-04-01,Other,Phone,325
+2022-04-01,Other,Web form,91
+2022-04-01,Parking,Mobile app,105
+2022-04-01,Parking,Other,13
+2022-04-01,Parking,Phone,191
+2022-04-01,Parking,Web form,61
+2022-04-01,Parks & trees,Mobile app,141
+2022-04-01,Parks & trees,Other,11
+2022-04-01,Parks & trees,Phone,278
+2022-04-01,Parks & trees,Web form,81
+2022-04-01,Snow,Mobile app,1
+2022-04-01,Solid waste,Mobile app,662
+2022-04-01,Solid waste,Other,264
+2022-04-01,Solid waste,Phone,2246
+2022-04-01,Solid waste,Web form,327
+2022-04-01,Streets & public works,Mobile app,1015
+2022-04-01,Streets & public works,Other,115
+2022-04-01,Streets & public works,Phone,1389
+2022-04-01,Streets & public works,Web form,505
+2022-04-01,Water & sewer,Mobile app,190
+2022-04-01,Water & sewer,Other,60
+2022-04-01,Water & sewer,Phone,1148
+2022-04-01,Water & sewer,Web form,194
+2022-05-01,Health & environment,Mobile app,61
+2022-05-01,Health & environment,Other,20
+2022-05-01,Health & environment,Phone,304
+2022-05-01,Health & environment,Web form,48
+2022-05-01,Neighborhood & property,Mobile app,664
+2022-05-01,Neighborhood & property,Other,62
+2022-05-01,Neighborhood & property,Phone,1015
+2022-05-01,Neighborhood & property,Web form,977
+2022-05-01,Other,Mobile app,71
+2022-05-01,Other,Other,18
+2022-05-01,Other,Phone,397
+2022-05-01,Other,Web form,88
+2022-05-01,Parking,Mobile app,84
+2022-05-01,Parking,Other,8
+2022-05-01,Parking,Phone,185
+2022-05-01,Parking,Web form,83
+2022-05-01,Parks & trees,Mobile app,187
+2022-05-01,Parks & trees,Other,18
+2022-05-01,Parks & trees,Phone,448
+2022-05-01,Parks & trees,Web form,147
+2022-05-01,Solid waste,Mobile app,673
+2022-05-01,Solid waste,Other,177
+2022-05-01,Solid waste,Phone,2007
+2022-05-01,Solid waste,Web form,333
+2022-05-01,Streets & public works,Mobile app,910
+2022-05-01,Streets & public works,Other,145
+2022-05-01,Streets & public works,Phone,1368
+2022-05-01,Streets & public works,Web form,459
+2022-05-01,Water & sewer,Mobile app,312
+2022-05-01,Water & sewer,Other,48
+2022-05-01,Water & sewer,Phone,1375
+2022-05-01,Water & sewer,Web form,167
+2022-06-01,Health & environment,Mobile app,42
+2022-06-01,Health & environment,Other,37
+2022-06-01,Health & environment,Phone,377
+2022-06-01,Health & environment,Web form,52
+2022-06-01,Neighborhood & property,Mobile app,553
+2022-06-01,Neighborhood & property,Other,60
+2022-06-01,Neighborhood & property,Phone,1085
+2022-06-01,Neighborhood & property,Web form,808
+2022-06-01,Other,Mobile app,89
+2022-06-01,Other,Other,26
+2022-06-01,Other,Phone,418
+2022-06-01,Other,Web form,111
+2022-06-01,Parking,Mobile app,97
+2022-06-01,Parking,Other,8
+2022-06-01,Parking,Phone,203
+2022-06-01,Parking,Web form,85
+2022-06-01,Parks & trees,Mobile app,335
+2022-06-01,Parks & trees,Other,49
+2022-06-01,Parks & trees,Phone,862
+2022-06-01,Parks & trees,Web form,218
+2022-06-01,Solid waste,Mobile app,744
+2022-06-01,Solid waste,Other,200
+2022-06-01,Solid waste,Phone,2213
+2022-06-01,Solid waste,Web form,341
+2022-06-01,Streets & public works,Mobile app,933
+2022-06-01,Streets & public works,Other,110
+2022-06-01,Streets & public works,Phone,1464
+2022-06-01,Streets & public works,Web form,521
+2022-06-01,Water & sewer,Mobile app,312
+2022-06-01,Water & sewer,Other,50
+2022-06-01,Water & sewer,Phone,1401
+2022-06-01,Water & sewer,Web form,158
+2022-07-01,Health & environment,Mobile app,41
+2022-07-01,Health & environment,Other,21
+2022-07-01,Health & environment,Phone,299
+2022-07-01,Health & environment,Web form,57
+2022-07-01,Neighborhood & property,Mobile app,494
+2022-07-01,Neighborhood & property,Other,72
+2022-07-01,Neighborhood & property,Phone,858
+2022-07-01,Neighborhood & property,Web form,754
+2022-07-01,Other,Mobile app,89
+2022-07-01,Other,Other,20
+2022-07-01,Other,Phone,380
+2022-07-01,Other,Web form,117
+2022-07-01,Parking,Mobile app,94
+2022-07-01,Parking,Other,10
+2022-07-01,Parking,Phone,215
+2022-07-01,Parking,Web form,81
+2022-07-01,Parks & trees,Mobile app,242
+2022-07-01,Parks & trees,Other,34
+2022-07-01,Parks & trees,Phone,511
+2022-07-01,Parks & trees,Web form,150
+2022-07-01,Solid waste,Mobile app,756
+2022-07-01,Solid waste,Other,235
+2022-07-01,Solid waste,Phone,2484
+2022-07-01,Solid waste,Web form,336
+2022-07-01,Streets & public works,Mobile app,809
+2022-07-01,Streets & public works,Other,110
+2022-07-01,Streets & public works,Phone,1148
+2022-07-01,Streets & public works,Web form,380
+2022-07-01,Water & sewer,Mobile app,261
+2022-07-01,Water & sewer,Other,39
+2022-07-01,Water & sewer,Phone,1112
+2022-07-01,Water & sewer,Web form,140
+2022-08-01,Health & environment,Mobile app,54
+2022-08-01,Health & environment,Other,19
+2022-08-01,Health & environment,Phone,416
+2022-08-01,Health & environment,Web form,59
+2022-08-01,Neighborhood & property,Mobile app,590
+2022-08-01,Neighborhood & property,Other,73
+2022-08-01,Neighborhood & property,Phone,917
+2022-08-01,Neighborhood & property,Web form,711
+2022-08-01,Other,Mobile app,116
+2022-08-01,Other,Other,23
+2022-08-01,Other,Phone,356
+2022-08-01,Other,Web form,119
+2022-08-01,Parking,Mobile app,115
+2022-08-01,Parking,Other,19
+2022-08-01,Parking,Phone,235
+2022-08-01,Parking,Web form,95
+2022-08-01,Parks & trees,Mobile app,255
+2022-08-01,Parks & trees,Other,36
+2022-08-01,Parks & trees,Phone,521
+2022-08-01,Parks & trees,Web form,192
+2022-08-01,Solid waste,Mobile app,544
+2022-08-01,Solid waste,Other,245
+2022-08-01,Solid waste,Phone,2495
+2022-08-01,Solid waste,Web form,200
+2022-08-01,Streets & public works,Mobile app,796
+2022-08-01,Streets & public works,Other,92
+2022-08-01,Streets & public works,Phone,1197
+2022-08-01,Streets & public works,Web form,395
+2022-08-01,Water & sewer,Mobile app,412
+2022-08-01,Water & sewer,Other,51
+2022-08-01,Water & sewer,Phone,1373
+2022-08-01,Water & sewer,Web form,200
+2022-09-01,Health & environment,Mobile app,34
+2022-09-01,Health & environment,Other,28
+2022-09-01,Health & environment,Phone,310
+2022-09-01,Health & environment,Web form,61
+2022-09-01,Neighborhood & property,Mobile app,439
+2022-09-01,Neighborhood & property,Other,68
+2022-09-01,Neighborhood & property,Phone,613
+2022-09-01,Neighborhood & property,Web form,583
+2022-09-01,Other,Mobile app,100
+2022-09-01,Other,Other,26
+2022-09-01,Other,Phone,236
+2022-09-01,Other,Web form,88
+2022-09-01,Parking,Mobile app,101
+2022-09-01,Parking,Other,10
+2022-09-01,Parking,Phone,186
+2022-09-01,Parking,Web form,95
+2022-09-01,Parks & trees,Mobile app,225
+2022-09-01,Parks & trees,Other,26
+2022-09-01,Parks & trees,Phone,419
+2022-09-01,Parks & trees,Web form,126
+2022-09-01,Solid waste,Mobile app,679
+2022-09-01,Solid waste,Other,203
+2022-09-01,Solid waste,Phone,1918
+2022-09-01,Solid waste,Web form,232
+2022-09-01,Streets & public works,Mobile app,611
+2022-09-01,Streets & public works,Other,96
+2022-09-01,Streets & public works,Phone,935
+2022-09-01,Streets & public works,Web form,328
+2022-09-01,Water & sewer,Mobile app,468
+2022-09-01,Water & sewer,Other,41
+2022-09-01,Water & sewer,Phone,1382
+2022-09-01,Water & sewer,Web form,262
+2022-10-01,Health & environment,Mobile app,43
+2022-10-01,Health & environment,Other,16
+2022-10-01,Health & environment,Phone,301
+2022-10-01,Health & environment,Web form,65
+2022-10-01,Neighborhood & property,Mobile app,317
+2022-10-01,Neighborhood & property,Other,71
+2022-10-01,Neighborhood & property,Phone,391
+2022-10-01,Neighborhood & property,Web form,430
+2022-10-01,Other,Mobile app,94
+2022-10-01,Other,Other,25
+2022-10-01,Other,Phone,253
+2022-10-01,Other,Web form,146
+2022-10-01,Parking,Mobile app,104
+2022-10-01,Parking,Other,15
+2022-10-01,Parking,Phone,150
+2022-10-01,Parking,Web form,65
+2022-10-01,Parks & trees,Mobile app,153
+2022-10-01,Parks & trees,Other,15
+2022-10-01,Parks & trees,Phone,329
+2022-10-01,Parks & trees,Web form,69
+2022-10-01,Snow,Phone,1
+2022-10-01,Solid waste,Mobile app,801
+2022-10-01,Solid waste,Other,141
+2022-10-01,Solid waste,Phone,1912
+2022-10-01,Solid waste,Web form,240
+2022-10-01,Streets & public works,Mobile app,559
+2022-10-01,Streets & public works,Other,61
+2022-10-01,Streets & public works,Phone,847
+2022-10-01,Streets & public works,Web form,310
+2022-10-01,Water & sewer,Mobile app,694
+2022-10-01,Water & sewer,Other,54
+2022-10-01,Water & sewer,Phone,1616
+2022-10-01,Water & sewer,Web form,308
+2022-11-01,Health & environment,Mobile app,34
+2022-11-01,Health & environment,Other,17
+2022-11-01,Health & environment,Phone,219
+2022-11-01,Health & environment,Web form,48
+2022-11-01,Neighborhood & property,Mobile app,247
+2022-11-01,Neighborhood & property,Other,69
+2022-11-01,Neighborhood & property,Phone,301
+2022-11-01,Neighborhood & property,Web form,434
+2022-11-01,Other,Mobile app,35
+2022-11-01,Other,Other,12
+2022-11-01,Other,Phone,200
+2022-11-01,Other,Web form,100
+2022-11-01,Parking,Mobile app,105
+2022-11-01,Parking,Other,7
+2022-11-01,Parking,Phone,166
+2022-11-01,Parking,Web form,57
+2022-11-01,Parks & trees,Mobile app,83
+2022-11-01,Parks & trees,Other,7
+2022-11-01,Parks & trees,Phone,155
+2022-11-01,Parks & trees,Web form,39
+2022-11-01,Snow,Mobile app,2
+2022-11-01,Snow,Phone,1
+2022-11-01,Solid waste,Mobile app,802
+2022-11-01,Solid waste,Other,143
+2022-11-01,Solid waste,Phone,2109
+2022-11-01,Solid waste,Web form,245
+2022-11-01,Streets & public works,Mobile app,574
+2022-11-01,Streets & public works,Other,48
+2022-11-01,Streets & public works,Phone,749
+2022-11-01,Streets & public works,Web form,253
+2022-11-01,Water & sewer,Mobile app,487
+2022-11-01,Water & sewer,Other,34
+2022-11-01,Water & sewer,Phone,1420
+2022-11-01,Water & sewer,Web form,228
+2022-12-01,Health & environment,Mobile app,29
+2022-12-01,Health & environment,Other,16
+2022-12-01,Health & environment,Phone,273
+2022-12-01,Health & environment,Web form,51
+2022-12-01,Neighborhood & property,Mobile app,252
+2022-12-01,Neighborhood & property,Other,42
+2022-12-01,Neighborhood & property,Phone,338
+2022-12-01,Neighborhood & property,Web form,313
+2022-12-01,Other,Mobile app,55
+2022-12-01,Other,Other,9
+2022-12-01,Other,Phone,152
+2022-12-01,Other,Web form,56
+2022-12-01,Parking,Mobile app,90
+2022-12-01,Parking,Other,5
+2022-12-01,Parking,Phone,138
+2022-12-01,Parking,Web form,58
+2022-12-01,Parks & trees,Mobile app,51
+2022-12-01,Parks & trees,Other,10
+2022-12-01,Parks & trees,Phone,122
+2022-12-01,Parks & trees,Web form,27
+2022-12-01,Snow,Mobile app,13
+2022-12-01,Snow,Other,2
+2022-12-01,Snow,Phone,45
+2022-12-01,Snow,Web form,4
+2022-12-01,Solid waste,Mobile app,1375
+2022-12-01,Solid waste,Other,101
+2022-12-01,Solid waste,Phone,2706
+2022-12-01,Solid waste,Web form,454
+2022-12-01,Streets & public works,Mobile app,497
+2022-12-01,Streets & public works,Other,41
+2022-12-01,Streets & public works,Phone,654
+2022-12-01,Streets & public works,Web form,259
+2022-12-01,Water & sewer,Mobile app,837
+2022-12-01,Water & sewer,Other,28
+2022-12-01,Water & sewer,Phone,1813
+2022-12-01,Water & sewer,Web form,459
+2023-01-01,Health & environment,Mobile app,38
+2023-01-01,Health & environment,Other,25
+2023-01-01,Health & environment,Phone,243
+2023-01-01,Health & environment,Web form,29
+2023-01-01,Neighborhood & property,Mobile app,323
+2023-01-01,Neighborhood & property,Other,52
+2023-01-01,Neighborhood & property,Phone,405
+2023-01-01,Neighborhood & property,Web form,404
+2023-01-01,Other,Mobile app,59
+2023-01-01,Other,Other,15
+2023-01-01,Other,Phone,182
+2023-01-01,Other,Web form,160
+2023-01-01,Parking,Mobile app,105
+2023-01-01,Parking,Other,9
+2023-01-01,Parking,Phone,166
+2023-01-01,Parking,Web form,64
+2023-01-01,Parks & trees,Mobile app,76
+2023-01-01,Parks & trees,Other,15
+2023-01-01,Parks & trees,Phone,121
+2023-01-01,Parks & trees,Web form,39
+2023-01-01,Snow,Mobile app,2
+2023-01-01,Snow,Other,1
+2023-01-01,Snow,Phone,4
+2023-01-01,Solid waste,Mobile app,1147
+2023-01-01,Solid waste,Other,116
+2023-01-01,Solid waste,Phone,2131
+2023-01-01,Solid waste,Web form,348
+2023-01-01,Streets & public works,Mobile app,733
+2023-01-01,Streets & public works,Other,59
+2023-01-01,Streets & public works,Phone,819
+2023-01-01,Streets & public works,Web form,370
+2023-01-01,Water & sewer,Mobile app,432
+2023-01-01,Water & sewer,Other,35
+2023-01-01,Water & sewer,Phone,1342
+2023-01-01,Water & sewer,Web form,229
+2023-02-01,Health & environment,Mobile app,26
+2023-02-01,Health & environment,Other,19
+2023-02-01,Health & environment,Phone,200
+2023-02-01,Health & environment,Web form,57
+2023-02-01,Neighborhood & property,Mobile app,250
+2023-02-01,Neighborhood & property,Other,55
+2023-02-01,Neighborhood & property,Phone,352
+2023-02-01,Neighborhood & property,Web form,359
+2023-02-01,Other,Mobile app,74
+2023-02-01,Other,Other,18
+2023-02-01,Other,Phone,199
+2023-02-01,Other,Web form,64
+2023-02-01,Parking,Mobile app,73
+2023-02-01,Parking,Other,4
+2023-02-01,Parking,Phone,173
+2023-02-01,Parking,Web form,63
+2023-02-01,Parks & trees,Mobile app,103
+2023-02-01,Parks & trees,Other,5
+2023-02-01,Parks & trees,Phone,160
+2023-02-01,Parks & trees,Web form,50
+2023-02-01,Snow,Mobile app,10
+2023-02-01,Snow,Phone,29
+2023-02-01,Snow,Web form,3
+2023-02-01,Solid waste,Mobile app,918
+2023-02-01,Solid waste,Other,88
+2023-02-01,Solid waste,Phone,1781
+2023-02-01,Solid waste,Web form,189
+2023-02-01,Streets & public works,Mobile app,933
+2023-02-01,Streets & public works,Other,71
+2023-02-01,Streets & public works,Phone,944
+2023-02-01,Streets & public works,Web form,368
+2023-02-01,Water & sewer,Mobile app,320
+2023-02-01,Water & sewer,Other,24
+2023-02-01,Water & sewer,Phone,1095
+2023-02-01,Water & sewer,Web form,147
+2023-03-01,Health & environment,Mobile app,28
+2023-03-01,Health & environment,Other,24
+2023-03-01,Health & environment,Phone,215
+2023-03-01,Health & environment,Web form,53
+2023-03-01,Neighborhood & property,Mobile app,405
+2023-03-01,Neighborhood & property,Other,57
+2023-03-01,Neighborhood & property,Phone,543
+2023-03-01,Neighborhood & property,Web form,447
+2023-03-01,Other,Mobile app,93
+2023-03-01,Other,Other,26
+2023-03-01,Other,Phone,275
+2023-03-01,Other,Web form,95
+2023-03-01,Parking,Mobile app,128
+2023-03-01,Parking,Other,22
+2023-03-01,Parking,Phone,163
+2023-03-01,Parking,Web form,98
+2023-03-01,Parks & trees,Mobile app,125
+2023-03-01,Parks & trees,Other,13
+2023-03-01,Parks & trees,Phone,233
+2023-03-01,Parks & trees,Web form,59
+2023-03-01,Solid waste,Mobile app,1007
+2023-03-01,Solid waste,Other,128
+2023-03-01,Solid waste,Phone,2099
+2023-03-01,Solid waste,Web form,258
+2023-03-01,Streets & public works,Mobile app,1479
+2023-03-01,Streets & public works,Other,100
+2023-03-01,Streets & public works,Phone,1342
+2023-03-01,Streets & public works,Web form,549
+2023-03-01,Water & sewer,Mobile app,466
+2023-03-01,Water & sewer,Other,30
+2023-03-01,Water & sewer,Phone,1403
+2023-03-01,Water & sewer,Web form,228
+2023-04-01,Health & environment,Mobile app,69
+2023-04-01,Health & environment,Other,25
+2023-04-01,Health & environment,Phone,263
+2023-04-01,Health & environment,Web form,47
+2023-04-01,Neighborhood & property,Mobile app,409
+2023-04-01,Neighborhood & property,Other,139
+2023-04-01,Neighborhood & property,Phone,600
+2023-04-01,Neighborhood & property,Web form,592
+2023-04-01,Other,Mobile app,87
+2023-04-01,Other,Other,13
+2023-04-01,Other,Phone,265
+2023-04-01,Other,Web form,122
+2023-04-01,Parking,Mobile app,104
+2023-04-01,Parking,Other,8
+2023-04-01,Parking,Phone,206
+2023-04-01,Parking,Web form,60
+2023-04-01,Parks & trees,Mobile app,235
+2023-04-01,Parks & trees,Other,13
+2023-04-01,Parks & trees,Phone,376
+2023-04-01,Parks & trees,Web form,90
+2023-04-01,Solid waste,Mobile app,1012
+2023-04-01,Solid waste,Other,121
+2023-04-01,Solid waste,Phone,2698
+2023-04-01,Solid waste,Web form,397
+2023-04-01,Streets & public works,Mobile app,1237
+2023-04-01,Streets & public works,Other,77
+2023-04-01,Streets & public works,Phone,1122
+2023-04-01,Streets & public works,Web form,518
+2023-04-01,Water & sewer,Mobile app,312
+2023-04-01,Water & sewer,Other,37
+2023-04-01,Water & sewer,Phone,1192
+2023-04-01,Water & sewer,Web form,173
+2023-05-01,Health & environment,Mobile app,56
+2023-05-01,Health & environment,Other,17
+2023-05-01,Health & environment,Phone,270
+2023-05-01,Health & environment,Web form,82
+2023-05-01,Neighborhood & property,Mobile app,836
+2023-05-01,Neighborhood & property,Other,81
+2023-05-01,Neighborhood & property,Phone,1058
+2023-05-01,Neighborhood & property,Web form,1165
+2023-05-01,Other,Mobile app,118
+2023-05-01,Other,Other,13
+2023-05-01,Other,Phone,286
+2023-05-01,Other,Web form,127
+2023-05-01,Parking,Mobile app,107
+2023-05-01,Parking,Other,7
+2023-05-01,Parking,Phone,191
+2023-05-01,Parking,Web form,68
+2023-05-01,Parks & trees,Mobile app,332
+2023-05-01,Parks & trees,Other,18
+2023-05-01,Parks & trees,Phone,460
+2023-05-01,Parks & trees,Web form,144
+2023-05-01,Solid waste,Mobile app,1090
+2023-05-01,Solid waste,Other,126
+2023-05-01,Solid waste,Phone,2787
+2023-05-01,Solid waste,Web form,307
+2023-05-01,Streets & public works,Mobile app,904
+2023-05-01,Streets & public works,Other,73
+2023-05-01,Streets & public works,Phone,1109
+2023-05-01,Streets & public works,Web form,440
+2023-05-01,Water & sewer,Mobile app,343
+2023-05-01,Water & sewer,Other,34
+2023-05-01,Water & sewer,Phone,1064
+2023-05-01,Water & sewer,Web form,185
+2023-06-01,Health & environment,Mobile app,42
+2023-06-01,Health & environment,Other,18
+2023-06-01,Health & environment,Phone,280
+2023-06-01,Health & environment,Web form,50
+2023-06-01,Neighborhood & property,Mobile app,673
+2023-06-01,Neighborhood & property,Other,50
+2023-06-01,Neighborhood & property,Phone,1034
+2023-06-01,Neighborhood & property,Web form,777
+2023-06-01,Other,Mobile app,148
+2023-06-01,Other,Other,6
+2023-06-01,Other,Phone,285
+2023-06-01,Other,Web form,161
+2023-06-01,Parking,Mobile app,134
+2023-06-01,Parking,Other,37
+2023-06-01,Parking,Phone,174
+2023-06-01,Parking,Web form,91
+2023-06-01,Parks & trees,Mobile app,322
+2023-06-01,Parks & trees,Other,14
+2023-06-01,Parks & trees,Phone,470
+2023-06-01,Parks & trees,Web form,141
+2023-06-01,Solid waste,Mobile app,1189
+2023-06-01,Solid waste,Other,87
+2023-06-01,Solid waste,Phone,2934
+2023-06-01,Solid waste,Web form,326
+2023-06-01,Streets & public works,Mobile app,836
+2023-06-01,Streets & public works,Other,53
+2023-06-01,Streets & public works,Phone,1017
+2023-06-01,Streets & public works,Web form,441
+2023-06-01,Water & sewer,Mobile app,375
+2023-06-01,Water & sewer,Other,28
+2023-06-01,Water & sewer,Phone,974
+2023-06-01,Water & sewer,Web form,195
+2023-07-01,Health & environment,Mobile app,62
+2023-07-01,Health & environment,Other,19
+2023-07-01,Health & environment,Phone,287
+2023-07-01,Health & environment,Web form,52
+2023-07-01,Neighborhood & property,Mobile app,706
+2023-07-01,Neighborhood & property,Other,75
+2023-07-01,Neighborhood & property,Phone,832
+2023-07-01,Neighborhood & property,Web form,775
+2023-07-01,Other,Mobile app,190
+2023-07-01,Other,Other,20
+2023-07-01,Other,Phone,273
+2023-07-01,Other,Web form,192
+2023-07-01,Parking,Mobile app,131
+2023-07-01,Parking,Other,17
+2023-07-01,Parking,Phone,173
+2023-07-01,Parking,Web form,101
+2023-07-01,Parks & trees,Mobile app,1041
+2023-07-01,Parks & trees,Other,24
+2023-07-01,Parks & trees,Phone,1026
+2023-07-01,Parks & trees,Web form,475
+2023-07-01,Solid waste,Mobile app,3957
+2023-07-01,Solid waste,Other,102
+2023-07-01,Solid waste,Phone,4196
+2023-07-01,Solid waste,Web form,1116
+2023-07-01,Streets & public works,Mobile app,885
+2023-07-01,Streets & public works,Other,47
+2023-07-01,Streets & public works,Phone,862
+2023-07-01,Streets & public works,Web form,440
+2023-07-01,Water & sewer,Mobile app,435
+2023-07-01,Water & sewer,Other,33
+2023-07-01,Water & sewer,Phone,986
+2023-07-01,Water & sewer,Web form,220
+2023-08-01,Health & environment,Mobile app,74
+2023-08-01,Health & environment,Other,19
+2023-08-01,Health & environment,Phone,379
+2023-08-01,Health & environment,Web form,62
+2023-08-01,Neighborhood & property,Mobile app,846
+2023-08-01,Neighborhood & property,Other,90
+2023-08-01,Neighborhood & property,Phone,969
+2023-08-01,Neighborhood & property,Web form,873
+2023-08-01,Other,Mobile app,213
+2023-08-01,Other,Other,56
+2023-08-01,Other,Phone,283
+2023-08-01,Other,Web form,220
+2023-08-01,Parking,Mobile app,164
+2023-08-01,Parking,Other,27
+2023-08-01,Parking,Phone,174
+2023-08-01,Parking,Web form,101
+2023-08-01,Parks & trees,Mobile app,497
+2023-08-01,Parks & trees,Other,21
+2023-08-01,Parks & trees,Phone,590
+2023-08-01,Parks & trees,Web form,262
+2023-08-01,Solid waste,Mobile app,1471
+2023-08-01,Solid waste,Other,123
+2023-08-01,Solid waste,Phone,3681
+2023-08-01,Solid waste,Web form,509
+2023-08-01,Streets & public works,Mobile app,1098
+2023-08-01,Streets & public works,Other,45
+2023-08-01,Streets & public works,Phone,968
+2023-08-01,Streets & public works,Web form,541
+2023-08-01,Water & sewer,Mobile app,537
+2023-08-01,Water & sewer,Other,23
+2023-08-01,Water & sewer,Phone,1119
+2023-08-01,Water & sewer,Web form,271
+2023-09-01,Health & environment,Mobile app,140
+2023-09-01,Health & environment,Other,18
+2023-09-01,Health & environment,Phone,288
+2023-09-01,Health & environment,Web form,49
+2023-09-01,Neighborhood & property,Mobile app,553
+2023-09-01,Neighborhood & property,Other,44
+2023-09-01,Neighborhood & property,Phone,708
+2023-09-01,Neighborhood & property,Web form,666
+2023-09-01,Other,Mobile app,111
+2023-09-01,Other,Other,32
+2023-09-01,Other,Phone,194
+2023-09-01,Other,Web form,151
+2023-09-01,Parking,Mobile app,135
+2023-09-01,Parking,Other,36
+2023-09-01,Parking,Phone,147
+2023-09-01,Parking,Web form,86
+2023-09-01,Parks & trees,Mobile app,307
+2023-09-01,Parks & trees,Other,11
+2023-09-01,Parks & trees,Phone,395
+2023-09-01,Parks & trees,Web form,165
+2023-09-01,Solid waste,Mobile app,1060
+2023-09-01,Solid waste,Other,202
+2023-09-01,Solid waste,Phone,2296
+2023-09-01,Solid waste,Web form,314
+2023-09-01,Streets & public works,Mobile app,753
+2023-09-01,Streets & public works,Other,30
+2023-09-01,Streets & public works,Phone,772
+2023-09-01,Streets & public works,Web form,382
+2023-09-01,Water & sewer,Mobile app,401
+2023-09-01,Water & sewer,Other,15
+2023-09-01,Water & sewer,Phone,1101
+2023-09-01,Water & sewer,Web form,214
+2023-10-01,Health & environment,Mobile app,50
+2023-10-01,Health & environment,Other,29
+2023-10-01,Health & environment,Phone,307
+2023-10-01,Health & environment,Web form,40
+2023-10-01,Neighborhood & property,Mobile app,603
+2023-10-01,Neighborhood & property,Other,85
+2023-10-01,Neighborhood & property,Phone,690
+2023-10-01,Neighborhood & property,Web form,600
+2023-10-01,Other,Mobile app,181
+2023-10-01,Other,Other,62
+2023-10-01,Other,Phone,271
+2023-10-01,Other,Web form,115
+2023-10-01,Parking,Mobile app,107
+2023-10-01,Parking,Other,23
+2023-10-01,Parking,Phone,167
+2023-10-01,Parking,Web form,65
+2023-10-01,Parks & trees,Mobile app,223
+2023-10-01,Parks & trees,Other,12
+2023-10-01,Parks & trees,Phone,370
+2023-10-01,Parks & trees,Web form,108
+2023-10-01,Solid waste,Mobile app,843
+2023-10-01,Solid waste,Other,185
+2023-10-01,Solid waste,Phone,2139
+2023-10-01,Solid waste,Web form,207
+2023-10-01,Streets & public works,Mobile app,737
+2023-10-01,Streets & public works,Other,49
+2023-10-01,Streets & public works,Phone,823
+2023-10-01,Streets & public works,Web form,328
+2023-10-01,Water & sewer,Mobile app,420
+2023-10-01,Water & sewer,Other,39
+2023-10-01,Water & sewer,Phone,1345
+2023-10-01,Water & sewer,Web form,203
+2023-11-01,Health & environment,Mobile app,46
+2023-11-01,Health & environment,Other,18
+2023-11-01,Health & environment,Phone,232
+2023-11-01,Health & environment,Web form,48
+2023-11-01,Neighborhood & property,Mobile app,462
+2023-11-01,Neighborhood & property,Other,98
+2023-11-01,Neighborhood & property,Phone,433
+2023-11-01,Neighborhood & property,Web form,388
+2023-11-01,Other,Mobile app,81
+2023-11-01,Other,Other,49
+2023-11-01,Other,Phone,218
+2023-11-01,Other,Web form,77
+2023-11-01,Parking,Mobile app,149
+2023-11-01,Parking,Other,22
+2023-11-01,Parking,Phone,119
+2023-11-01,Parking,Web form,75
+2023-11-01,Parks & trees,Mobile app,98
+2023-11-01,Parks & trees,Other,20
+2023-11-01,Parks & trees,Phone,160
+2023-11-01,Parks & trees,Web form,80
+2023-11-01,Snow,Mobile app,6
+2023-11-01,Snow,Phone,3
+2023-11-01,Snow,Web form,1
+2023-11-01,Solid waste,Mobile app,873
+2023-11-01,Solid waste,Other,153
+2023-11-01,Solid waste,Phone,1852
+2023-11-01,Solid waste,Web form,236
+2023-11-01,Streets & public works,Mobile app,633
+2023-11-01,Streets & public works,Other,38
+2023-11-01,Streets & public works,Phone,533
+2023-11-01,Streets & public works,Web form,269
+2023-11-01,Water & sewer,Mobile app,321
+2023-11-01,Water & sewer,Other,38
+2023-11-01,Water & sewer,Phone,986
+2023-11-01,Water & sewer,Web form,132
+2023-12-01,Health & environment,Mobile app,43
+2023-12-01,Health & environment,Other,29
+2023-12-01,Health & environment,Phone,194
+2023-12-01,Health & environment,Web form,34
+2023-12-01,Neighborhood & property,Mobile app,482
+2023-12-01,Neighborhood & property,Other,61
+2023-12-01,Neighborhood & property,Phone,484
+2023-12-01,Neighborhood & property,Web form,441
+2023-12-01,Other,Mobile app,98
+2023-12-01,Other,Other,35
+2023-12-01,Other,Phone,202
+2023-12-01,Other,Web form,161
+2023-12-01,Parking,Mobile app,101
+2023-12-01,Parking,Other,6
+2023-12-01,Parking,Phone,148
+2023-12-01,Parking,Web form,64
+2023-12-01,Parks & trees,Mobile app,106
+2023-12-01,Parks & trees,Other,16
+2023-12-01,Parks & trees,Phone,130
+2023-12-01,Parks & trees,Web form,31
+2023-12-01,Snow,Mobile app,1
+2023-12-01,Snow,Phone,2
+2023-12-01,Solid waste,Mobile app,999
+2023-12-01,Solid waste,Other,144
+2023-12-01,Solid waste,Phone,1686
+2023-12-01,Solid waste,Web form,303
+2023-12-01,Streets & public works,Mobile app,560
+2023-12-01,Streets & public works,Other,31
+2023-12-01,Streets & public works,Phone,509
+2023-12-01,Streets & public works,Web form,232
+2023-12-01,Water & sewer,Mobile app,297
+2023-12-01,Water & sewer,Other,39
+2023-12-01,Water & sewer,Phone,1025
+2023-12-01,Water & sewer,Web form,105
+2024-01-01,Health & environment,Mobile app,51
+2024-01-01,Health & environment,Other,18
+2024-01-01,Health & environment,Phone,274
+2024-01-01,Health & environment,Web form,59
+2024-01-01,Neighborhood & property,Mobile app,378
+2024-01-01,Neighborhood & property,Other,68
+2024-01-01,Neighborhood & property,Phone,402
+2024-01-01,Neighborhood & property,Web form,345
+2024-01-01,Other,Mobile app,128
+2024-01-01,Other,Other,38
+2024-01-01,Other,Phone,343
+2024-01-01,Other,Web form,136
+2024-01-01,Parking,Mobile app,130
+2024-01-01,Parking,Other,5
+2024-01-01,Parking,Phone,159
+2024-01-01,Parking,Web form,73
+2024-01-01,Parks & trees,Mobile app,183
+2024-01-01,Parks & trees,Other,15
+2024-01-01,Parks & trees,Phone,241
+2024-01-01,Parks & trees,Web form,65
+2024-01-01,Snow,Mobile app,388
+2024-01-01,Snow,Other,22
+2024-01-01,Snow,Phone,694
+2024-01-01,Snow,Web form,226
+2024-01-01,Solid waste,Mobile app,2804
+2024-01-01,Solid waste,Other,187
+2024-01-01,Solid waste,Phone,2854
+2024-01-01,Solid waste,Web form,1088
+2024-01-01,Streets & public works,Mobile app,2193
+2024-01-01,Streets & public works,Other,70
+2024-01-01,Streets & public works,Phone,779
+2024-01-01,Streets & public works,Web form,678
+2024-01-01,Water & sewer,Mobile app,577
+2024-01-01,Water & sewer,Other,52
+2024-01-01,Water & sewer,Phone,2013
+2024-01-01,Water & sewer,Web form,299
+2024-02-01,Health & environment,Mobile app,58
+2024-02-01,Health & environment,Other,13
+2024-02-01,Health & environment,Phone,162
+2024-02-01,Health & environment,Web form,35
+2024-02-01,Neighborhood & property,Mobile app,689
+2024-02-01,Neighborhood & property,Other,69
+2024-02-01,Neighborhood & property,Phone,685
+2024-02-01,Neighborhood & property,Web form,622
+2024-02-01,Other,Mobile app,111
+2024-02-01,Other,Other,60
+2024-02-01,Other,Phone,313
+2024-02-01,Other,Web form,111
+2024-02-01,Parking,Mobile app,131
+2024-02-01,Parking,Other,14
+2024-02-01,Parking,Phone,171
+2024-02-01,Parking,Web form,78
+2024-02-01,Parks & trees,Mobile app,151
+2024-02-01,Parks & trees,Other,8
+2024-02-01,Parks & trees,Phone,174
+2024-02-01,Parks & trees,Web form,67
+2024-02-01,Snow,Mobile app,2
+2024-02-01,Snow,Other,1
+2024-02-01,Snow,Phone,5
+2024-02-01,Solid waste,Mobile app,980
+2024-02-01,Solid waste,Other,139
+2024-02-01,Solid waste,Phone,1583
+2024-02-01,Solid waste,Web form,209
+2024-02-01,Streets & public works,Mobile app,1978
+2024-02-01,Streets & public works,Other,88
+2024-02-01,Streets & public works,Phone,905
+2024-02-01,Streets & public works,Web form,621
+2024-02-01,Water & sewer,Mobile app,363
+2024-02-01,Water & sewer,Other,76
+2024-02-01,Water & sewer,Phone,1458
+2024-02-01,Water & sewer,Web form,195
+2024-03-01,Health & environment,Mobile app,64
+2024-03-01,Health & environment,Other,15
+2024-03-01,Health & environment,Phone,188
+2024-03-01,Health & environment,Web form,51
+2024-03-01,Neighborhood & property,Mobile app,789
+2024-03-01,Neighborhood & property,Other,77
+2024-03-01,Neighborhood & property,Phone,671
+2024-03-01,Neighborhood & property,Web form,659
+2024-03-01,Other,Mobile app,196
+2024-03-01,Other,Other,52
+2024-03-01,Other,Phone,358
+2024-03-01,Other,Web form,105
+2024-03-01,Parking,Mobile app,145
+2024-03-01,Parking,Other,10
+2024-03-01,Parking,Phone,121
+2024-03-01,Parking,Web form,80
+2024-03-01,Parks & trees,Mobile app,217
+2024-03-01,Parks & trees,Other,10
+2024-03-01,Parks & trees,Phone,219
+2024-03-01,Parks & trees,Web form,84
+2024-03-01,Snow,Phone,1
+2024-03-01,Solid waste,Mobile app,839
+2024-03-01,Solid waste,Other,139
+2024-03-01,Solid waste,Phone,1533
+2024-03-01,Solid waste,Web form,163
+2024-03-01,Streets & public works,Mobile app,1085
+2024-03-01,Streets & public works,Other,60
+2024-03-01,Streets & public works,Phone,755
+2024-03-01,Streets & public works,Web form,362
+2024-03-01,Water & sewer,Mobile app,512
+2024-03-01,Water & sewer,Other,108
+2024-03-01,Water & sewer,Phone,1396
+2024-03-01,Water & sewer,Web form,208
+2024-04-01,Health & environment,Mobile app,67
+2024-04-01,Health & environment,Other,23
+2024-04-01,Health & environment,Phone,251
+2024-04-01,Health & environment,Web form,30
+2024-04-01,Neighborhood & property,Mobile app,780
+2024-04-01,Neighborhood & property,Other,106
+2024-04-01,Neighborhood & property,Phone,944
+2024-04-01,Neighborhood & property,Web form,698
+2024-04-01,Other,Mobile app,183
+2024-04-01,Other,Other,39
+2024-04-01,Other,Phone,233
+2024-04-01,Other,Web form,114
+2024-04-01,Parking,Mobile app,134
+2024-04-01,Parking,Other,3
+2024-04-01,Parking,Phone,166
+2024-04-01,Parking,Web form,96
+2024-04-01,Parks & trees,Mobile app,444
+2024-04-01,Parks & trees,Other,32
+2024-04-01,Parks & trees,Phone,590
+2024-04-01,Parks & trees,Web form,137
+2024-04-01,Solid waste,Mobile app,920
+2024-04-01,Solid waste,Other,172
+2024-04-01,Solid waste,Phone,1892
+2024-04-01,Solid waste,Web form,196
+2024-04-01,Streets & public works,Mobile app,1085
+2024-04-01,Streets & public works,Other,67
+2024-04-01,Streets & public works,Phone,837
+2024-04-01,Streets & public works,Web form,418
+2024-04-01,Water & sewer,Mobile app,540
+2024-04-01,Water & sewer,Other,91
+2024-04-01,Water & sewer,Phone,1317
+2024-04-01,Water & sewer,Web form,253
+2024-05-01,Health & environment,Mobile app,108
+2024-05-01,Health & environment,Other,17
+2024-05-01,Health & environment,Phone,244
+2024-05-01,Health & environment,Web form,63
+2024-05-01,Neighborhood & property,Mobile app,504
+2024-05-01,Neighborhood & property,Other,23
+2024-05-01,Neighborhood & property,Phone,360
+2024-05-01,Neighborhood & property,Web form,205
+2024-05-01,Other,Mobile app,245
+2024-05-01,Other,Other,28
+2024-05-01,Other,Phone,129
+2024-05-01,Other,Web form,115
+2024-05-01,Parking,Mobile app,132
+2024-05-01,Parking,Other,18
+2024-05-01,Parking,Phone,127
+2024-05-01,Parking,Web form,80
+2024-05-01,Parks & trees,Mobile app,769
+2024-05-01,Parks & trees,Other,45
+2024-05-01,Parks & trees,Phone,615
+2024-05-01,Parks & trees,Web form,262
+2024-05-01,Solid waste,Mobile app,1302
+2024-05-01,Solid waste,Other,176
+2024-05-01,Solid waste,Phone,2176
+2024-05-01,Solid waste,Web form,396
+2024-05-01,Streets & public works,Mobile app,1306
+2024-05-01,Streets & public works,Other,90
+2024-05-01,Streets & public works,Phone,707
+2024-05-01,Streets & public works,Web form,470
+2024-05-01,Water & sewer,Mobile app,107
+2024-05-01,Water & sewer,Other,15
+2024-05-01,Water & sewer,Phone,214
+2024-05-01,Water & sewer,Web form,51
+2024-06-01,Health & environment,Mobile app,60
+2024-06-01,Health & environment,Other,23
+2024-06-01,Health & environment,Phone,291
+2024-06-01,Health & environment,Web form,45
+2024-06-01,Neighborhood & property,Mobile app,868
+2024-06-01,Neighborhood & property,Other,166
+2024-06-01,Neighborhood & property,Phone,1569
+2024-06-01,Neighborhood & property,Web form,783
+2024-06-01,Other,Mobile app,253
+2024-06-01,Other,Other,90
+2024-06-01,Other,Phone,310
+2024-06-01,Other,Web form,148
+2024-06-01,Parking,Mobile app,129
+2024-06-01,Parking,Other,4
+2024-06-01,Parking,Phone,134
+2024-06-01,Parking,Web form,63
+2024-06-01,Parks & trees,Mobile app,674
+2024-06-01,Parks & trees,Other,42
+2024-06-01,Parks & trees,Phone,491
+2024-06-01,Parks & trees,Web form,242
+2024-06-01,Solid waste,Mobile app,1414
+2024-06-01,Solid waste,Other,368
+2024-06-01,Solid waste,Phone,2163
+2024-06-01,Solid waste,Web form,454
+2024-06-01,Streets & public works,Mobile app,1040
+2024-06-01,Streets & public works,Other,55
+2024-06-01,Streets & public works,Phone,620
+2024-06-01,Streets & public works,Web form,372
+2024-06-01,Water & sewer,Mobile app,465
+2024-06-01,Water & sewer,Other,65
+2024-06-01,Water & sewer,Phone,771
+2024-06-01,Water & sewer,Web form,201
+2024-07-01,Health & environment,Mobile app,55
+2024-07-01,Health & environment,Other,28
+2024-07-01,Health & environment,Phone,349
+2024-07-01,Health & environment,Web form,87
+2024-07-01,Neighborhood & property,Mobile app,997
+2024-07-01,Neighborhood & property,Other,153
+2024-07-01,Neighborhood & property,Phone,1133
+2024-07-01,Neighborhood & property,Web form,817
+2024-07-01,Other,Mobile app,216
+2024-07-01,Other,Other,67
+2024-07-01,Other,Phone,246
+2024-07-01,Other,Web form,185
+2024-07-01,Parking,Mobile app,134
+2024-07-01,Parking,Other,10
+2024-07-01,Parking,Phone,156
+2024-07-01,Parking,Web form,99
+2024-07-01,Parks & trees,Mobile app,545
+2024-07-01,Parks & trees,Other,37
+2024-07-01,Parks & trees,Phone,554
+2024-07-01,Parks & trees,Web form,222
+2024-07-01,Solid waste,Mobile app,1533
+2024-07-01,Solid waste,Other,240
+2024-07-01,Solid waste,Phone,2543
+2024-07-01,Solid waste,Web form,404
+2024-07-01,Streets & public works,Mobile app,883
+2024-07-01,Streets & public works,Other,51
+2024-07-01,Streets & public works,Phone,787
+2024-07-01,Streets & public works,Web form,399
+2024-07-01,Water & sewer,Mobile app,549
+2024-07-01,Water & sewer,Other,86
+2024-07-01,Water & sewer,Phone,1027
+2024-07-01,Water & sewer,Web form,261
+2024-08-01,Health & environment,Mobile app,60
+2024-08-01,Health & environment,Other,42
+2024-08-01,Health & environment,Phone,318
+2024-08-01,Health & environment,Web form,68
+2024-08-01,Neighborhood & property,Mobile app,1017
+2024-08-01,Neighborhood & property,Other,207
+2024-08-01,Neighborhood & property,Phone,942
+2024-08-01,Neighborhood & property,Web form,873
+2024-08-01,Other,Mobile app,285
+2024-08-01,Other,Other,54
+2024-08-01,Other,Phone,206
+2024-08-01,Other,Web form,333
+2024-08-01,Parking,Mobile app,157
+2024-08-01,Parking,Other,11
+2024-08-01,Parking,Phone,135
+2024-08-01,Parking,Web form,95
+2024-08-01,Parks & trees,Mobile app,649
+2024-08-01,Parks & trees,Other,47
+2024-08-01,Parks & trees,Phone,525
+2024-08-01,Parks & trees,Web form,254
+2024-08-01,Solid waste,Mobile app,1984
+2024-08-01,Solid waste,Other,185
+2024-08-01,Solid waste,Phone,2804
+2024-08-01,Solid waste,Web form,518
+2024-08-01,Streets & public works,Mobile app,1038
+2024-08-01,Streets & public works,Other,76
+2024-08-01,Streets & public works,Phone,663
+2024-08-01,Streets & public works,Web form,429
+2024-08-01,Water & sewer,Mobile app,501
+2024-08-01,Water & sewer,Other,55
+2024-08-01,Water & sewer,Phone,866
+2024-08-01,Water & sewer,Web form,221
+2024-09-01,Health & environment,Mobile app,68
+2024-09-01,Health & environment,Other,28
+2024-09-01,Health & environment,Phone,250
+2024-09-01,Health & environment,Web form,60
+2024-09-01,Neighborhood & property,Mobile app,746
+2024-09-01,Neighborhood & property,Other,122
+2024-09-01,Neighborhood & property,Phone,622
+2024-09-01,Neighborhood & property,Web form,706
+2024-09-01,Other,Mobile app,157
+2024-09-01,Other,Other,66
+2024-09-01,Other,Phone,197
+2024-09-01,Other,Web form,109
+2024-09-01,Parking,Mobile app,147
+2024-09-01,Parking,Other,5
+2024-09-01,Parking,Phone,121
+2024-09-01,Parking,Web form,57
+2024-09-01,Parks & trees,Mobile app,359
+2024-09-01,Parks & trees,Other,48
+2024-09-01,Parks & trees,Phone,345
+2024-09-01,Parks & trees,Web form,132
+2024-09-01,Solid waste,Mobile app,1501
+2024-09-01,Solid waste,Other,177
+2024-09-01,Solid waste,Phone,2496
+2024-09-01,Solid waste,Web form,387
+2024-09-01,Streets & public works,Mobile app,816
+2024-09-01,Streets & public works,Other,58
+2024-09-01,Streets & public works,Phone,593
+2024-09-01,Streets & public works,Web form,310
+2024-09-01,Water & sewer,Mobile app,441
+2024-09-01,Water & sewer,Other,65
+2024-09-01,Water & sewer,Phone,960
+2024-09-01,Water & sewer,Web form,178
+2024-10-01,Health & environment,Mobile app,108
+2024-10-01,Health & environment,Other,25
+2024-10-01,Health & environment,Phone,319
+2024-10-01,Health & environment,Web form,48
+2024-10-01,Neighborhood & property,Mobile app,610
+2024-10-01,Neighborhood & property,Other,123
+2024-10-01,Neighborhood & property,Phone,618
+2024-10-01,Neighborhood & property,Web form,553
+2024-10-01,Other,Mobile app,122
+2024-10-01,Other,Other,112
+2024-10-01,Other,Phone,244
+2024-10-01,Other,Web form,108
+2024-10-01,Parking,Mobile app,131
+2024-10-01,Parking,Other,9
+2024-10-01,Parking,Phone,115
+2024-10-01,Parking,Web form,62
+2024-10-01,Parks & trees,Mobile app,297
+2024-10-01,Parks & trees,Other,41
+2024-10-01,Parks & trees,Phone,427
+2024-10-01,Parks & trees,Web form,111
+2024-10-01,Solid waste,Mobile app,1556
+2024-10-01,Solid waste,Other,227
+2024-10-01,Solid waste,Phone,3341
+2024-10-01,Solid waste,Web form,388
+2024-10-01,Streets & public works,Mobile app,722
+2024-10-01,Streets & public works,Other,76
+2024-10-01,Streets & public works,Phone,633
+2024-10-01,Streets & public works,Web form,255
+2024-10-01,Water & sewer,Mobile app,580
+2024-10-01,Water & sewer,Other,78
+2024-10-01,Water & sewer,Phone,1241
+2024-10-01,Water & sewer,Web form,239
+2024-11-01,Health & environment,Mobile app,41
+2024-11-01,Health & environment,Other,27
+2024-11-01,Health & environment,Phone,236
+2024-11-01,Health & environment,Web form,51
+2024-11-01,Neighborhood & property,Mobile app,465
+2024-11-01,Neighborhood & property,Other,100
+2024-11-01,Neighborhood & property,Phone,408
+2024-11-01,Neighborhood & property,Web form,446
+2024-11-01,Other,Mobile app,132
+2024-11-01,Other,Other,82
+2024-11-01,Other,Phone,158
+2024-11-01,Other,Web form,91
+2024-11-01,Parking,Mobile app,115
+2024-11-01,Parking,Other,3
+2024-11-01,Parking,Phone,74
+2024-11-01,Parking,Web form,62
+2024-11-01,Parks & trees,Mobile app,183
+2024-11-01,Parks & trees,Other,25
+2024-11-01,Parks & trees,Phone,245
+2024-11-01,Parks & trees,Web form,94
+2024-11-01,Solid waste,Mobile app,1461
+2024-11-01,Solid waste,Other,193
+2024-11-01,Solid waste,Phone,2741
+2024-11-01,Solid waste,Web form,324
+2024-11-01,Streets & public works,Mobile app,616
+2024-11-01,Streets & public works,Other,40
+2024-11-01,Streets & public works,Phone,493
+2024-11-01,Streets & public works,Web form,270
+2024-11-01,Water & sewer,Mobile app,306
+2024-11-01,Water & sewer,Other,30
+2024-11-01,Water & sewer,Phone,855
+2024-11-01,Water & sewer,Web form,138
+2024-12-01,Health & environment,Mobile app,45
+2024-12-01,Health & environment,Other,24
+2024-12-01,Health & environment,Phone,203
+2024-12-01,Health & environment,Web form,47
+2024-12-01,Neighborhood & property,Mobile app,448
+2024-12-01,Neighborhood & property,Other,97
+2024-12-01,Neighborhood & property,Phone,415
+2024-12-01,Neighborhood & property,Web form,376
+2024-12-01,Other,Mobile app,124
+2024-12-01,Other,Other,116
+2024-12-01,Other,Phone,145
+2024-12-01,Other,Web form,73
+2024-12-01,Parking,Mobile app,108
+2024-12-01,Parking,Other,1
+2024-12-01,Parking,Phone,109
+2024-12-01,Parking,Web form,39
+2024-12-01,Parks & trees,Mobile app,94
+2024-12-01,Parks & trees,Other,16
+2024-12-01,Parks & trees,Phone,127
+2024-12-01,Parks & trees,Web form,45
+2024-12-01,Snow,Mobile app,3
+2024-12-01,Snow,Other,1
+2024-12-01,Snow,Phone,2
+2024-12-01,Snow,Web form,2
+2024-12-01,Solid waste,Mobile app,1607
+2024-12-01,Solid waste,Other,215
+2024-12-01,Solid waste,Phone,3148
+2024-12-01,Solid waste,Web form,361
+2024-12-01,Streets & public works,Mobile app,577
+2024-12-01,Streets & public works,Other,41
+2024-12-01,Streets & public works,Phone,386
+2024-12-01,Streets & public works,Web form,238
+2024-12-01,Water & sewer,Mobile app,441
+2024-12-01,Water & sewer,Other,54
+2024-12-01,Water & sewer,Phone,999
+2024-12-01,Water & sewer,Web form,183
+2025-01-01,Health & environment,Mobile app,38
+2025-01-01,Health & environment,Other,18
+2025-01-01,Health & environment,Phone,224
+2025-01-01,Health & environment,Web form,43
+2025-01-01,Neighborhood & property,Mobile app,397
+2025-01-01,Neighborhood & property,Other,79
+2025-01-01,Neighborhood & property,Phone,289
+2025-01-01,Neighborhood & property,Web form,338
+2025-01-01,Other,Mobile app,246
+2025-01-01,Other,Other,39
+2025-01-01,Other,Phone,235
+2025-01-01,Other,Web form,156
+2025-01-01,Parking,Mobile app,167
+2025-01-01,Parking,Other,6
+2025-01-01,Parking,Phone,136
+2025-01-01,Parking,Web form,62
+2025-01-01,Parks & trees,Mobile app,83
+2025-01-01,Parks & trees,Other,10
+2025-01-01,Parks & trees,Phone,57
+2025-01-01,Parks & trees,Web form,33
+2025-01-01,Snow,Mobile app,3660
+2025-01-01,Snow,Other,110
+2025-01-01,Snow,Phone,2068
+2025-01-01,Snow,Web form,1992
+2025-01-01,Solid waste,Mobile app,2064
+2025-01-01,Solid waste,Other,232
+2025-01-01,Solid waste,Phone,2823
+2025-01-01,Solid waste,Web form,498
+2025-01-01,Streets & public works,Mobile app,1059
+2025-01-01,Streets & public works,Other,46
+2025-01-01,Streets & public works,Phone,384
+2025-01-01,Streets & public works,Web form,358
+2025-01-01,Water & sewer,Mobile app,595
+2025-01-01,Water & sewer,Other,42
+2025-01-01,Water & sewer,Phone,1057
+2025-01-01,Water & sewer,Web form,203
+2025-02-01,Health & environment,Mobile app,41
+2025-02-01,Health & environment,Other,17
+2025-02-01,Health & environment,Phone,166
+2025-02-01,Health & environment,Web form,43
+2025-02-01,Neighborhood & property,Mobile app,564
+2025-02-01,Neighborhood & property,Other,78
+2025-02-01,Neighborhood & property,Phone,337
+2025-02-01,Neighborhood & property,Web form,311
+2025-02-01,Other,Mobile app,93
+2025-02-01,Other,Other,35
+2025-02-01,Other,Phone,191
+2025-02-01,Other,Web form,72
+2025-02-01,Parking,Mobile app,124
+2025-02-01,Parking,Other,1
+2025-02-01,Parking,Phone,120
+2025-02-01,Parking,Web form,75
+2025-02-01,Parks & trees,Mobile app,100
+2025-02-01,Parks & trees,Other,6
+2025-02-01,Parks & trees,Phone,82
+2025-02-01,Parks & trees,Web form,34
+2025-02-01,Snow,Mobile app,201
+2025-02-01,Snow,Other,24
+2025-02-01,Snow,Phone,274
+2025-02-01,Snow,Web form,50
+2025-02-01,Solid waste,Mobile app,1455
+2025-02-01,Solid waste,Other,125
+2025-02-01,Solid waste,Phone,1966
+2025-02-01,Solid waste,Web form,213
+2025-02-01,Streets & public works,Mobile app,1399
+2025-02-01,Streets & public works,Other,58
+2025-02-01,Streets & public works,Phone,524
+2025-02-01,Streets & public works,Web form,412
+2025-02-01,Water & sewer,Mobile app,455
+2025-02-01,Water & sewer,Other,61
+2025-02-01,Water & sewer,Phone,1157
+2025-02-01,Water & sewer,Web form,143
+2025-03-01,Health & environment,Mobile app,48
+2025-03-01,Health & environment,Other,25
+2025-03-01,Health & environment,Phone,218
+2025-03-01,Health & environment,Web form,72
+2025-03-01,Neighborhood & property,Mobile app,851
+2025-03-01,Neighborhood & property,Other,233
+2025-03-01,Neighborhood & property,Phone,674
+2025-03-01,Neighborhood & property,Web form,653
+2025-03-01,Other,Mobile app,196
+2025-03-01,Other,Other,48
+2025-03-01,Other,Phone,235
+2025-03-01,Other,Web form,140
+2025-03-01,Parking,Mobile app,142
+2025-03-01,Parking,Other,3
+2025-03-01,Parking,Phone,155
+2025-03-01,Parking,Web form,79
+2025-03-01,Parks & trees,Mobile app,381
+2025-03-01,Parks & trees,Other,30
+2025-03-01,Parks & trees,Phone,399
+2025-03-01,Parks & trees,Web form,105
+2025-03-01,Snow,Mobile app,11
+2025-03-01,Snow,Other,1
+2025-03-01,Snow,Phone,7
+2025-03-01,Snow,Web form,3
+2025-03-01,Solid waste,Mobile app,1398
+2025-03-01,Solid waste,Other,188
+2025-03-01,Solid waste,Phone,2339
+2025-03-01,Solid waste,Web form,261
+2025-03-01,Streets & public works,Mobile app,2144
+2025-03-01,Streets & public works,Other,82
+2025-03-01,Streets & public works,Phone,949
+2025-03-01,Streets & public works,Web form,726
+2025-03-01,Water & sewer,Mobile app,454
+2025-03-01,Water & sewer,Other,56
+2025-03-01,Water & sewer,Phone,1181
+2025-03-01,Water & sewer,Web form,305
+2025-04-01,Health & environment,Mobile app,54
+2025-04-01,Health & environment,Other,36
+2025-04-01,Health & environment,Phone,288
+2025-04-01,Health & environment,Web form,69
+2025-04-01,Neighborhood & property,Mobile app,771
+2025-04-01,Neighborhood & property,Other,138
+2025-04-01,Neighborhood & property,Phone,721
+2025-04-01,Neighborhood & property,Web form,693
+2025-04-01,Other,Mobile app,163
+2025-04-01,Other,Other,50
+2025-04-01,Other,Phone,235
+2025-04-01,Other,Web form,128
+2025-04-01,Parking,Mobile app,134
+2025-04-01,Parking,Other,6
+2025-04-01,Parking,Phone,145
+2025-04-01,Parking,Web form,77
+2025-04-01,Parks & trees,Mobile app,308
+2025-04-01,Parks & trees,Other,23
+2025-04-01,Parks & trees,Phone,364
+2025-04-01,Parks & trees,Web form,109
+2025-04-01,Solid waste,Mobile app,1288
+2025-04-01,Solid waste,Other,231
+2025-04-01,Solid waste,Phone,2694
+2025-04-01,Solid waste,Web form,262
+2025-04-01,Streets & public works,Mobile app,1408
+2025-04-01,Streets & public works,Other,76
+2025-04-01,Streets & public works,Phone,840
+2025-04-01,Streets & public works,Web form,603
+2025-04-01,Water & sewer,Mobile app,421
+2025-04-01,Water & sewer,Other,67
+2025-04-01,Water & sewer,Phone,1192
+2025-04-01,Water & sewer,Web form,210
+2025-05-01,Health & environment,Mobile app,71
+2025-05-01,Health & environment,Other,22
+2025-05-01,Health & environment,Phone,258
+2025-05-01,Health & environment,Web form,113
+2025-05-01,Neighborhood & property,Mobile app,1197
+2025-05-01,Neighborhood & property,Other,164
+2025-05-01,Neighborhood & property,Phone,1132
+2025-05-01,Neighborhood & property,Web form,807
+2025-05-01,Other,Mobile app,146
+2025-05-01,Other,Other,35
+2025-05-01,Other,Phone,204
+2025-05-01,Other,Web form,136
+2025-05-01,Parking,Mobile app,149
+2025-05-01,Parking,Other,6
+2025-05-01,Parking,Phone,129
+2025-05-01,Parking,Web form,70
+2025-05-01,Parks & trees,Mobile app,510
+2025-05-01,Parks & trees,Other,22
+2025-05-01,Parks & trees,Phone,473
+2025-05-01,Parks & trees,Web form,155
+2025-05-01,Solid waste,Mobile app,1276
+2025-05-01,Solid waste,Other,129
+2025-05-01,Solid waste,Phone,2250
+2025-05-01,Solid waste,Web form,260
+2025-05-01,Streets & public works,Mobile app,1181
+2025-05-01,Streets & public works,Other,61
+2025-05-01,Streets & public works,Phone,839
+2025-05-01,Streets & public works,Web form,472
+2025-05-01,Water & sewer,Mobile app,461
+2025-05-01,Water & sewer,Other,63
+2025-05-01,Water & sewer,Phone,619
+2025-05-01,Water & sewer,Web form,180
+2025-06-01,Animal services,Phone,12
+2025-06-01,Health & environment,Mobile app,85
+2025-06-01,Health & environment,Other,28
+2025-06-01,Health & environment,Phone,317
+2025-06-01,Health & environment,Web form,77
+2025-06-01,Neighborhood & property,Mobile app,983
+2025-06-01,Neighborhood & property,Other,158
+2025-06-01,Neighborhood & property,Phone,993
+2025-06-01,Neighborhood & property,Web form,838
+2025-06-01,Other,Mobile app,148
+2025-06-01,Other,Other,23
+2025-06-01,Other,Phone,224
+2025-06-01,Other,Web form,128
+2025-06-01,Parking,Mobile app,141
+2025-06-01,Parking,Other,9
+2025-06-01,Parking,Phone,139
+2025-06-01,Parking,Web form,68
+2025-06-01,Parks & trees,Mobile app,693
+2025-06-01,Parks & trees,Other,51
+2025-06-01,Parks & trees,Phone,614
+2025-06-01,Parks & trees,Web form,217
+2025-06-01,Solid waste,Mobile app,1602
+2025-06-01,Solid waste,Other,231
+2025-06-01,Solid waste,Phone,2509
+2025-06-01,Solid waste,Web form,356
+2025-06-01,Streets & public works,Mobile app,1194
+2025-06-01,Streets & public works,Other,54
+2025-06-01,Streets & public works,Phone,712
+2025-06-01,Streets & public works,Web form,425
+2025-06-01,Water & sewer,Mobile app,687
+2025-06-01,Water & sewer,Other,63
+2025-06-01,Water & sewer,Phone,646
+2025-06-01,Water & sewer,Web form,262
+2025-07-01,Animal services,Mobile app,8
+2025-07-01,Animal services,Other,8
+2025-07-01,Animal services,Phone,93
+2025-07-01,Animal services,Web form,6
+2025-07-01,Health & environment,Mobile app,92
+2025-07-01,Health & environment,Other,36
+2025-07-01,Health & environment,Phone,397
+2025-07-01,Health & environment,Web form,107
+2025-07-01,Neighborhood & property,Mobile app,1048
+2025-07-01,Neighborhood & property,Other,116
+2025-07-01,Neighborhood & property,Phone,1003
+2025-07-01,Neighborhood & property,Web form,790
+2025-07-01,Other,Mobile app,144
+2025-07-01,Other,Other,32
+2025-07-01,Other,Phone,206
+2025-07-01,Other,Web form,145
+2025-07-01,Parking,Mobile app,168
+2025-07-01,Parking,Other,8
+2025-07-01,Parking,Phone,130
+2025-07-01,Parking,Web form,75
+2025-07-01,Parks & trees,Mobile app,792
+2025-07-01,Parks & trees,Other,43
+2025-07-01,Parks & trees,Phone,754
+2025-07-01,Parks & trees,Web form,219
+2025-07-01,Solid waste,Mobile app,1692
+2025-07-01,Solid waste,Other,339
+2025-07-01,Solid waste,Phone,3120
+2025-07-01,Solid waste,Web form,352
+2025-07-01,Streets & public works,Mobile app,1120
+2025-07-01,Streets & public works,Other,81
+2025-07-01,Streets & public works,Phone,844
+2025-07-01,Streets & public works,Web form,435
+2025-07-01,Water & sewer,Mobile app,611
+2025-07-01,Water & sewer,Other,67
+2025-07-01,Water & sewer,Phone,838
+2025-07-01,Water & sewer,Web form,237
+2025-08-01,Animal services,Mobile app,209
+2025-08-01,Animal services,Other,70
+2025-08-01,Animal services,Phone,1185
+2025-08-01,Animal services,Web form,120
+2025-08-01,Health & environment,Mobile app,80
+2025-08-01,Health & environment,Other,18
+2025-08-01,Health & environment,Phone,330
+2025-08-01,Health & environment,Web form,78
+2025-08-01,Neighborhood & property,Mobile app,1168
+2025-08-01,Neighborhood & property,Other,125
+2025-08-01,Neighborhood & property,Phone,938
+2025-08-01,Neighborhood & property,Web form,749
+2025-08-01,Other,Mobile app,131
+2025-08-01,Other,Other,47
+2025-08-01,Other,Phone,193
+2025-08-01,Other,Web form,129
+2025-08-01,Parking,Mobile app,139
+2025-08-01,Parking,Other,11
+2025-08-01,Parking,Phone,120
+2025-08-01,Parking,Web form,86
+2025-08-01,Parks & trees,Mobile app,711
+2025-08-01,Parks & trees,Other,45
+2025-08-01,Parks & trees,Phone,572
+2025-08-01,Parks & trees,Web form,244
+2025-08-01,Solid waste,Mobile app,1205
+2025-08-01,Solid waste,Other,307
+2025-08-01,Solid waste,Phone,2169
+2025-08-01,Solid waste,Web form,341
+2025-08-01,Streets & public works,Mobile app,984
+2025-08-01,Streets & public works,Other,75
+2025-08-01,Streets & public works,Phone,742
+2025-08-01,Streets & public works,Web form,498
+2025-08-01,Water & sewer,Mobile app,592
+2025-08-01,Water & sewer,Other,64
+2025-08-01,Water & sewer,Phone,561
+2025-08-01,Water & sewer,Web form,311
+2025-09-01,Animal services,Mobile app,176
+2025-09-01,Animal services,Other,94
+2025-09-01,Animal services,Phone,1005
+2025-09-01,Animal services,Web form,120
+2025-09-01,Health & environment,Mobile app,59
+2025-09-01,Health & environment,Other,28
+2025-09-01,Health & environment,Phone,279
+2025-09-01,Health & environment,Web form,66
+2025-09-01,Neighborhood & property,Mobile app,924
+2025-09-01,Neighborhood & property,Other,113
+2025-09-01,Neighborhood & property,Phone,660
+2025-09-01,Neighborhood & property,Web form,634
+2025-09-01,Other,Mobile app,113
+2025-09-01,Other,Other,108
+2025-09-01,Other,Phone,168
+2025-09-01,Other,Web form,90
+2025-09-01,Parking,Mobile app,160
+2025-09-01,Parking,Other,10
+2025-09-01,Parking,Phone,110
+2025-09-01,Parking,Web form,71
+2025-09-01,Parks & trees,Mobile app,311
+2025-09-01,Parks & trees,Other,29
+2025-09-01,Parks & trees,Phone,425
+2025-09-01,Parks & trees,Web form,172
+2025-09-01,Solid waste,Mobile app,1208
+2025-09-01,Solid waste,Other,268
+2025-09-01,Solid waste,Phone,2401
+2025-09-01,Solid waste,Web form,281
+2025-09-01,Streets & public works,Mobile app,767
+2025-09-01,Streets & public works,Other,70
+2025-09-01,Streets & public works,Phone,695
+2025-09-01,Streets & public works,Web form,435
+2025-09-01,Water & sewer,Mobile app,443
+2025-09-01,Water & sewer,Other,45
+2025-09-01,Water & sewer,Phone,664
+2025-09-01,Water & sewer,Web form,237
+2025-10-01,Animal services,Mobile app,193
+2025-10-01,Animal services,Other,79
+2025-10-01,Animal services,Phone,1047
+2025-10-01,Animal services,Web form,120
+2025-10-01,Health & environment,Mobile app,59
+2025-10-01,Health & environment,Other,30
+2025-10-01,Health & environment,Phone,283
+2025-10-01,Health & environment,Web form,86
+2025-10-01,Neighborhood & property,Mobile app,724
+2025-10-01,Neighborhood & property,Other,134
+2025-10-01,Neighborhood & property,Phone,583
+2025-10-01,Neighborhood & property,Web form,467
+2025-10-01,Other,Mobile app,98
+2025-10-01,Other,Other,49
+2025-10-01,Other,Phone,183
+2025-10-01,Other,Web form,99
+2025-10-01,Parking,Mobile app,133
+2025-10-01,Parking,Other,2
+2025-10-01,Parking,Phone,120
+2025-10-01,Parking,Web form,85
+2025-10-01,Parks & trees,Mobile app,299
+2025-10-01,Parks & trees,Other,23
+2025-10-01,Parks & trees,Phone,349
+2025-10-01,Parks & trees,Web form,118
+2025-10-01,Snow,Other,1
+2025-10-01,Solid waste,Mobile app,1376
+2025-10-01,Solid waste,Other,243
+2025-10-01,Solid waste,Phone,2473
+2025-10-01,Solid waste,Web form,292
+2025-10-01,Streets & public works,Mobile app,816
+2025-10-01,Streets & public works,Other,69
+2025-10-01,Streets & public works,Phone,650
+2025-10-01,Streets & public works,Web form,374
+2025-10-01,Water & sewer,Mobile app,480
+2025-10-01,Water & sewer,Other,71
+2025-10-01,Water & sewer,Phone,647
+2025-10-01,Water & sewer,Web form,169
+2025-11-01,Animal services,Mobile app,230
+2025-11-01,Animal services,Other,76
+2025-11-01,Animal services,Phone,806
+2025-11-01,Animal services,Web form,89
+2025-11-01,Health & environment,Mobile app,55
+2025-11-01,Health & environment,Other,29
+2025-11-01,Health & environment,Phone,226
+2025-11-01,Health & environment,Web form,113
+2025-11-01,Neighborhood & property,Mobile app,520
+2025-11-01,Neighborhood & property,Other,159
+2025-11-01,Neighborhood & property,Phone,332
+2025-11-01,Neighborhood & property,Web form,388
+2025-11-01,Other,Mobile app,126
+2025-11-01,Other,Other,25
+2025-11-01,Other,Phone,124
+2025-11-01,Other,Web form,115
+2025-11-01,Parking,Mobile app,102
+2025-11-01,Parking,Other,1
+2025-11-01,Parking,Phone,79
+2025-11-01,Parking,Web form,56
+2025-11-01,Parks & trees,Mobile app,176
+2025-11-01,Parks & trees,Other,10
+2025-11-01,Parks & trees,Phone,176
+2025-11-01,Parks & trees,Web form,74
+2025-11-01,Snow,Mobile app,1
+2025-11-01,Solid waste,Mobile app,1205
+2025-11-01,Solid waste,Other,216
+2025-11-01,Solid waste,Phone,1694
+2025-11-01,Solid waste,Web form,248
+2025-11-01,Streets & public works,Mobile app,619
+2025-11-01,Streets & public works,Other,28
+2025-11-01,Streets & public works,Phone,426
+2025-11-01,Streets & public works,Web form,324
+2025-11-01,Water & sewer,Mobile app,456
+2025-11-01,Water & sewer,Other,48
+2025-11-01,Water & sewer,Phone,655
+2025-11-01,Water & sewer,Web form,186
+2025-12-01,Animal services,Mobile app,226
+2025-12-01,Animal services,Other,90
+2025-12-01,Animal services,Phone,947
+2025-12-01,Animal services,Web form,101
+2025-12-01,Health & environment,Mobile app,58
+2025-12-01,Health & environment,Other,45
+2025-12-01,Health & environment,Phone,211
+2025-12-01,Health & environment,Web form,66
+2025-12-01,Neighborhood & property,Mobile app,482
+2025-12-01,Neighborhood & property,Other,118
+2025-12-01,Neighborhood & property,Phone,359
+2025-12-01,Neighborhood & property,Web form,392
+2025-12-01,Other,Mobile app,109
+2025-12-01,Other,Other,20
+2025-12-01,Other,Phone,142
+2025-12-01,Other,Web form,66
+2025-12-01,Parking,Mobile app,99
+2025-12-01,Parking,Other,8
+2025-12-01,Parking,Phone,113
+2025-12-01,Parking,Web form,81
+2025-12-01,Parks & trees,Mobile app,166
+2025-12-01,Parks & trees,Other,15
+2025-12-01,Parks & trees,Phone,136
+2025-12-01,Parks & trees,Web form,50
+2025-12-01,Snow,Mobile app,44
+2025-12-01,Snow,Other,9
+2025-12-01,Snow,Phone,19
+2025-12-01,Snow,Web form,12
+2025-12-01,Solid waste,Mobile app,1552
+2025-12-01,Solid waste,Other,276
+2025-12-01,Solid waste,Phone,2207
+2025-12-01,Solid waste,Web form,298
+2025-12-01,Streets & public works,Mobile app,680
+2025-12-01,Streets & public works,Other,44
+2025-12-01,Streets & public works,Phone,441
+2025-12-01,Streets & public works,Web form,270
+2025-12-01,Water & sewer,Mobile app,412
+2025-12-01,Water & sewer,Other,47
+2025-12-01,Water & sewer,Phone,654
+2025-12-01,Water & sewer,Web form,141
+2026-01-01,Animal services,Mobile app,239
+2026-01-01,Animal services,Other,90
+2026-01-01,Animal services,Phone,988
+2026-01-01,Animal services,Web form,72
+2026-01-01,Health & environment,Mobile app,56
+2026-01-01,Health & environment,Other,47
+2026-01-01,Health & environment,Phone,261
+2026-01-01,Health & environment,Web form,53
+2026-01-01,Neighborhood & property,Mobile app,483
+2026-01-01,Neighborhood & property,Other,111
+2026-01-01,Neighborhood & property,Phone,367
+2026-01-01,Neighborhood & property,Web form,514
+2026-01-01,Other,Mobile app,93
+2026-01-01,Other,Other,28
+2026-01-01,Other,Phone,134
+2026-01-01,Other,Web form,89
+2026-01-01,Parking,Mobile app,122
+2026-01-01,Parking,Other,7
+2026-01-01,Parking,Phone,98
+2026-01-01,Parking,Web form,57
+2026-01-01,Parks & trees,Mobile app,114
+2026-01-01,Parks & trees,Other,20
+2026-01-01,Parks & trees,Phone,98
+2026-01-01,Parks & trees,Web form,45
+2026-01-01,Snow,Mobile app,154
+2026-01-01,Snow,Other,23
+2026-01-01,Snow,Phone,152
+2026-01-01,Snow,Web form,125
+2026-01-01,Solid waste,Mobile app,1380
+2026-01-01,Solid waste,Other,248
+2026-01-01,Solid waste,Phone,1807
+2026-01-01,Solid waste,Web form,262
+2026-01-01,Streets & public works,Mobile app,718
+2026-01-01,Streets & public works,Other,56
+2026-01-01,Streets & public works,Phone,448
+2026-01-01,Streets & public works,Web form,296
+2026-01-01,Water & sewer,Mobile app,336
+2026-01-01,Water & sewer,Other,65
+2026-01-01,Water & sewer,Phone,724
+2026-01-01,Water & sewer,Web form,131
+2026-02-01,Animal services,Mobile app,206
+2026-02-01,Animal services,Other,55
+2026-02-01,Animal services,Phone,850
+2026-02-01,Animal services,Web form,62
+2026-02-01,Health & environment,Mobile app,64
+2026-02-01,Health & environment,Other,51
+2026-02-01,Health & environment,Phone,193
+2026-02-01,Health & environment,Web form,56
+2026-02-01,Neighborhood & property,Mobile app,577
+2026-02-01,Neighborhood & property,Other,124
+2026-02-01,Neighborhood & property,Phone,414
+2026-02-01,Neighborhood & property,Web form,451
+2026-02-01,Other,Mobile app,118
+2026-02-01,Other,Other,20
+2026-02-01,Other,Phone,153
+2026-02-01,Other,Web form,86
+2026-02-01,Parking,Mobile app,130
+2026-02-01,Parking,Other,10
+2026-02-01,Parking,Phone,117
+2026-02-01,Parking,Web form,59
+2026-02-01,Parks & trees,Mobile app,157
+2026-02-01,Parks & trees,Other,11
+2026-02-01,Parks & trees,Phone,144
+2026-02-01,Parks & trees,Web form,53
+2026-02-01,Snow,Mobile app,6
+2026-02-01,Snow,Phone,7
+2026-02-01,Solid waste,Mobile app,980
+2026-02-01,Solid waste,Other,190
+2026-02-01,Solid waste,Phone,1635
+2026-02-01,Solid waste,Web form,187
+2026-02-01,Streets & public works,Mobile app,810
+2026-02-01,Streets & public works,Other,34
+2026-02-01,Streets & public works,Phone,472
+2026-02-01,Streets & public works,Web form,286
+2026-02-01,Water & sewer,Mobile app,385
+2026-02-01,Water & sewer,Other,49
+2026-02-01,Water & sewer,Phone,649
+2026-02-01,Water & sewer,Web form,135
+2026-03-01,Animal services,Mobile app,225
+2026-03-01,Animal services,Other,48
+2026-03-01,Animal services,Phone,1026
+2026-03-01,Animal services,Web form,70
+2026-03-01,Health & environment,Mobile app,90
+2026-03-01,Health & environment,Other,48
+2026-03-01,Health & environment,Phone,291
+2026-03-01,Health & environment,Web form,79
+2026-03-01,Neighborhood & property,Mobile app,679
+2026-03-01,Neighborhood & property,Other,181
+2026-03-01,Neighborhood & property,Phone,608
+2026-03-01,Neighborhood & property,Web form,623
+2026-03-01,Other,Mobile app,157
+2026-03-01,Other,Other,38
+2026-03-01,Other,Phone,169
+2026-03-01,Other,Web form,110
+2026-03-01,Parking,Mobile app,167
+2026-03-01,Parking,Other,5
+2026-03-01,Parking,Phone,113
+2026-03-01,Parking,Web form,75
+2026-03-01,Parks & trees,Mobile app,272
+2026-03-01,Parks & trees,Other,28
+2026-03-01,Parks & trees,Phone,270
+2026-03-01,Parks & trees,Web form,82
+2026-03-01,Snow,Other,1
+2026-03-01,Snow,Phone,3
+2026-03-01,Snow,Web form,1
+2026-03-01,Solid waste,Mobile app,1274
+2026-03-01,Solid waste,Other,291
+2026-03-01,Solid waste,Phone,2036
+2026-03-01,Solid waste,Web form,244
+2026-03-01,Streets & public works,Mobile app,1182
+2026-03-01,Streets & public works,Other,88
+2026-03-01,Streets & public works,Phone,767
+2026-03-01,Streets & public works,Web form,476
+2026-03-01,Water & sewer,Mobile app,440
+2026-03-01,Water & sewer,Other,50
+2026-03-01,Water & sewer,Phone,735
+2026-03-01,Water & sewer,Web form,161
+2026-04-01,Animal services,Mobile app,225
+2026-04-01,Animal services,Other,62
+2026-04-01,Animal services,Phone,1187
+2026-04-01,Animal services,Web form,62
+2026-04-01,Health & environment,Mobile app,105
+2026-04-01,Health & environment,Other,44
+2026-04-01,Health & environment,Phone,331
+2026-04-01,Health & environment,Web form,80
+2026-04-01,Neighborhood & property,Mobile app,761
+2026-04-01,Neighborhood & property,Other,162
+2026-04-01,Neighborhood & property,Phone,715
+2026-04-01,Neighborhood & property,Web form,616
+2026-04-01,Other,Mobile app,159
+2026-04-01,Other,Other,37
+2026-04-01,Other,Phone,202
+2026-04-01,Other,Web form,74
+2026-04-01,Parking,Mobile app,163
+2026-04-01,Parking,Other,7
+2026-04-01,Parking,Phone,125
+2026-04-01,Parking,Web form,78
+2026-04-01,Parks & trees,Mobile app,437
+2026-04-01,Parks & trees,Other,41
+2026-04-01,Parks & trees,Phone,424
+2026-04-01,Parks & trees,Web form,94
+2026-04-01,Solid waste,Mobile app,1392
+2026-04-01,Solid waste,Other,255
+2026-04-01,Solid waste,Phone,2249
+2026-04-01,Solid waste,Web form,227
+2026-04-01,Streets & public works,Mobile app,1207
+2026-04-01,Streets & public works,Other,125
+2026-04-01,Streets & public works,Phone,844
+2026-04-01,Streets & public works,Web form,494
+2026-04-01,Water & sewer,Mobile app,484
+2026-04-01,Water & sewer,Other,84
+2026-04-01,Water & sewer,Phone,953
+2026-04-01,Water & sewer,Web form,194
+2026-05-01,Animal services,Mobile app,239
+2026-05-01,Animal services,Other,54
+2026-05-01,Animal services,Phone,1073
+2026-05-01,Animal services,Web form,54
+2026-05-01,Health & environment,Mobile app,103
+2026-05-01,Health & environment,Other,71
+2026-05-01,Health & environment,Phone,244
+2026-05-01,Health & environment,Web form,71
+2026-05-01,Neighborhood & property,Mobile app,1103
+2026-05-01,Neighborhood & property,Other,255
+2026-05-01,Neighborhood & property,Phone,1013
+2026-05-01,Neighborhood & property,Web form,713
+2026-05-01,Other,Mobile app,138
+2026-05-01,Other,Other,28
+2026-05-01,Other,Phone,172
+2026-05-01,Other,Web form,87
+2026-05-01,Parking,Mobile app,155
+2026-05-01,Parking,Other,5
+2026-05-01,Parking,Phone,105
+2026-05-01,Parking,Web form,49
+2026-05-01,Parks & trees,Mobile app,674
+2026-05-01,Parks & trees,Other,53
+2026-05-01,Parks & trees,Phone,562
+2026-05-01,Parks & trees,Web form,162
+2026-05-01,Solid waste,Mobile app,1332
+2026-05-01,Solid waste,Other,280
+2026-05-01,Solid waste,Phone,2070
+2026-05-01,Solid waste,Web form,238
+2026-05-01,Streets & public works,Mobile app,1139
+2026-05-01,Streets & public works,Other,75
+2026-05-01,Streets & public works,Phone,712
+2026-05-01,Streets & public works,Web form,396
+2026-05-01,Water & sewer,Mobile app,372
+2026-05-01,Water & sewer,Other,70
+2026-05-01,Water & sewer,Phone,656
+2026-05-01,Water & sewer,Web form,90
+2026-06-01,Animal services,Mobile app,285
+2026-06-01,Animal services,Other,48
+2026-06-01,Animal services,Phone,1095
+2026-06-01,Animal services,Web form,79
+2026-06-01,Health & environment,Mobile app,94
+2026-06-01,Health & environment,Other,99
+2026-06-01,Health & environment,Phone,302
+2026-06-01,Health & environment,Web form,108
+2026-06-01,Neighborhood & property,Mobile app,1715
+2026-06-01,Neighborhood & property,Other,276
+2026-06-01,Neighborhood & property,Phone,1013
+2026-06-01,Neighborhood & property,Web form,793
+2026-06-01,Other,Mobile app,165
+2026-06-01,Other,Other,63
+2026-06-01,Other,Phone,191
+2026-06-01,Other,Web form,110
+2026-06-01,Parking,Mobile app,219
+2026-06-01,Parking,Other,4
+2026-06-01,Parking,Phone,103
+2026-06-01,Parking,Web form,79
+2026-06-01,Parks & trees,Mobile app,1186
+2026-06-01,Parks & trees,Other,89
+2026-06-01,Parks & trees,Phone,941
+2026-06-01,Parks & trees,Web form,246
+2026-06-01,Solid waste,Mobile app,1939
+2026-06-01,Solid waste,Other,326
+2026-06-01,Solid waste,Phone,2285
+2026-06-01,Solid waste,Web form,367
+2026-06-01,Streets & public works,Mobile app,1167
+2026-06-01,Streets & public works,Other,88
+2026-06-01,Streets & public works,Phone,763
+2026-06-01,Streets & public works,Web form,391
+2026-06-01,Water & sewer,Mobile app,390
+2026-06-01,Water & sewer,Other,59
+2026-06-01,Water & sewer,Phone,836
+2026-06-01,Water & sewer,Web form,125
+2026-07-01,Animal services,Mobile app,249
+2026-07-01,Animal services,Other,50
+2026-07-01,Animal services,Phone,1100
+2026-07-01,Animal services,Web form,58
+2026-07-01,Health & environment,Mobile app,125
+2026-07-01,Health & environment,Other,105
+2026-07-01,Health & environment,Phone,298
+2026-07-01,Health & environment,Web form,98
+2026-07-01,Neighborhood & property,Mobile app,1203
+2026-07-01,Neighborhood & property,Other,262
+2026-07-01,Neighborhood & property,Phone,1008
+2026-07-01,Neighborhood & property,Web form,838
+2026-07-01,Other,Mobile app,135
+2026-07-01,Other,Other,47
+2026-07-01,Other,Phone,190
+2026-07-01,Other,Web form,104
+2026-07-01,Parking,Mobile app,181
+2026-07-01,Parking,Other,7
+2026-07-01,Parking,Phone,99
+2026-07-01,Parking,Web form,83
+2026-07-01,Parks & trees,Mobile app,577
+2026-07-01,Parks & trees,Other,82
+2026-07-01,Parks & trees,Phone,575
+2026-07-01,Parks & trees,Web form,176
+2026-07-01,Solid waste,Mobile app,1507
+2026-07-01,Solid waste,Other,397
+2026-07-01,Solid waste,Phone,2115
+2026-07-01,Solid waste,Web form,283
+2026-07-01,Streets & public works,Mobile app,933
+2026-07-01,Streets & public works,Other,132
+2026-07-01,Streets & public works,Phone,714
+2026-07-01,Streets & public works,Web form,308
+2026-07-01,Water & sewer,Mobile app,412
+2026-07-01,Water & sewer,Other,81
+2026-07-01,Water & sewer,Phone,825
+2026-07-01,Water & sewer,Web form,119
+2026-08-01,Animal services,Mobile app,215
+2026-08-01,Animal services,Other,50
+2026-08-01,Animal services,Phone,921
+2026-08-01,Animal services,Web form,56
+2026-08-01,Health & environment,Mobile app,102
+2026-08-01,Health & environment,Other,119
+2026-08-01,Health & environment,Phone,217
+2026-08-01,Health & environment,Web form,71
+2026-08-01,Neighborhood & property,Mobile app,1199
+2026-08-01,Neighborhood & property,Other,275
+2026-08-01,Neighborhood & property,Phone,852
+2026-08-01,Neighborhood & property,Web form,752
+2026-08-01,Other,Mobile app,120
+2026-08-01,Other,Other,23
+2026-08-01,Other,Phone,145
+2026-08-01,Other,Web form,123
+2026-08-01,Parking,Mobile app,202
+2026-08-01,Parking,Other,11
+2026-08-01,Parking,Phone,92
+2026-08-01,Parking,Web form,55
+2026-08-01,Parks & trees,Mobile app,537
+2026-08-01,Parks & trees,Other,63
+2026-08-01,Parks & trees,Phone,398
+2026-08-01,Parks & trees,Web form,138
+2026-08-01,Solid waste,Mobile app,1191
+2026-08-01,Solid waste,Other,385
+2026-08-01,Solid waste,Phone,1687
+2026-08-01,Solid waste,Web form,225
+2026-08-01,Streets & public works,Mobile app,969
+2026-08-01,Streets & public works,Other,102
+2026-08-01,Streets & public works,Phone,648
+2026-08-01,Streets & public works,Web form,418
+2026-08-01,Water & sewer,Mobile app,402
+2026-08-01,Water & sewer,Other,43
+2026-08-01,Water & sewer,Phone,732
+2026-08-01,Water & sewer,Web form,115
+2026-09-01,Animal services,Mobile app,227
+2026-09-01,Animal services,Other,34
+2026-09-01,Animal services,Phone,1012
+2026-09-01,Animal services,Web form,60
+2026-09-01,Health & environment,Mobile app,102
+2026-09-01,Health & environment,Other,87
+2026-09-01,Health & environment,Phone,268
+2026-09-01,Health & environment,Web form,85
+2026-09-01,Neighborhood & property,Mobile app,781
+2026-09-01,Neighborhood & property,Other,179
+2026-09-01,Neighborhood & property,Phone,673
+2026-09-01,Neighborhood & property,Web form,665
+2026-09-01,Other,Mobile app,139
+2026-09-01,Other,Other,12
+2026-09-01,Other,Phone,195
+2026-09-01,Other,Web form,83
+2026-09-01,Parking,Mobile app,145
+2026-09-01,Parking,Other,5
+2026-09-01,Parking,Phone,86
+2026-09-01,Parking,Web form,54
+2026-09-01,Parks & trees,Mobile app,485
+2026-09-01,Parks & trees,Other,31
+2026-09-01,Parks & trees,Phone,600
+2026-09-01,Parks & trees,Web form,153
+2026-09-01,Solid waste,Mobile app,1225
+2026-09-01,Solid waste,Other,233
+2026-09-01,Solid waste,Phone,2066
+2026-09-01,Solid waste,Web form,235
+2026-09-01,Streets & public works,Mobile app,886
+2026-09-01,Streets & public works,Other,55
+2026-09-01,Streets & public works,Phone,721
+2026-09-01,Streets & public works,Web form,359
+2026-09-01,Water & sewer,Mobile app,322
+2026-09-01,Water & sewer,Other,49
+2026-09-01,Water & sewer,Phone,706
+2026-09-01,Water & sewer,Web form,98
+2026-10-01,Animal services,Mobile app,216
+2026-10-01,Animal services,Other,45
+2026-10-01,Animal services,Phone,981
+2026-10-01,Animal services,Web form,57
+2026-10-01,Health & environment,Mobile app,118
+2026-10-01,Health & environment,Other,70
+2026-10-01,Health & environment,Phone,219
+2026-10-01,Health & environment,Web form,77
+2026-10-01,Neighborhood & property,Mobile app,770
+2026-10-01,Neighborhood & property,Other,184
+2026-10-01,Neighborhood & property,Phone,526
+2026-10-01,Neighborhood & property,Web form,494
+2026-10-01,Other,Mobile app,118
+2026-10-01,Other,Other,17
+2026-10-01,Other,Phone,197
+2026-10-01,Other,Web form,103
+2026-10-01,Parking,Mobile app,179
+2026-10-01,Parking,Other,14
+2026-10-01,Parking,Phone,88
+2026-10-01,Parking,Web form,64
+2026-10-01,Parks & trees,Mobile app,434
+2026-10-01,Parks & trees,Other,38
+2026-10-01,Parks & trees,Phone,426
+2026-10-01,Parks & trees,Web form,106
+2026-10-01,Solid waste,Mobile app,1406
+2026-10-01,Solid waste,Other,178
+2026-10-01,Solid waste,Phone,2105
+2026-10-01,Solid waste,Web form,284
+2026-10-01,Streets & public works,Mobile app,892
+2026-10-01,Streets & public works,Other,54
+2026-10-01,Streets & public works,Phone,609
+2026-10-01,Streets & public works,Web form,349
+2026-10-01,Water & sewer,Mobile app,473
+2026-10-01,Water & sewer,Other,56
+2026-10-01,Water & sewer,Phone,847
+2026-10-01,Water & sewer,Web form,155
+2026-11-01,Animal services,Mobile app,202
+2026-11-01,Animal services,Other,25
+2026-11-01,Animal services,Phone,807
+2026-11-01,Animal services,Web form,49
+2026-11-01,Health & environment,Mobile app,96
+2026-11-01,Health & environment,Other,62
+2026-11-01,Health & environment,Phone,189
+2026-11-01,Health & environment,Web form,60
+2026-11-01,Neighborhood & property,Mobile app,433
+2026-11-01,Neighborhood & property,Other,156
+2026-11-01,Neighborhood & property,Phone,349
+2026-11-01,Neighborhood & property,Web form,310
+2026-11-01,Other,Mobile app,84
+2026-11-01,Other,Other,16
+2026-11-01,Other,Phone,111
+2026-11-01,Other,Web form,68
+2026-11-01,Parking,Mobile app,120
+2026-11-01,Parking,Other,7
+2026-11-01,Parking,Phone,89
+2026-11-01,Parking,Web form,54
+2026-11-01,Parks & trees,Mobile app,177
+2026-11-01,Parks & trees,Other,86
+2026-11-01,Parks & trees,Phone,168
+2026-11-01,Parks & trees,Web form,69
+2026-11-01,Snow,Phone,1
+2026-11-01,Solid waste,Mobile app,1395
+2026-11-01,Solid waste,Other,194
+2026-11-01,Solid waste,Phone,1908
+2026-11-01,Solid waste,Web form,281
+2026-11-01,Streets & public works,Mobile app,674
+2026-11-01,Streets & public works,Other,41
+2026-11-01,Streets & public works,Phone,435
+2026-11-01,Streets & public works,Web form,288
+2026-11-01,Water & sewer,Mobile app,353
+2026-11-01,Water & sewer,Other,38
+2026-11-01,Water & sewer,Phone,592
+2026-11-01,Water & sewer,Web form,149
