@@ -1,0 +1,11 @@
+family,requests,resolved_n,within_7_days,within_30_days,within_90_days,median_days_resolved,p90_days_resolved
+Animal services,15804,15418,90.6,96.1,97.1,0.0,6.0
+Health & environment,5589,5554,73.2,95.7,99.2,3.0,17.0
+Neighborhood & property,22750,15904,29.0,47.3,58.8,12.0,120.0
+Other,4841,3719,46.4,60.6,70.3,4.0,80.0
+Parking,3922,3816,67.5,95.5,97.1,5.0,13.5
+Parks & trees,10286,9476,54.9,76.2,87.0,5.0,54.0
+Snow,539,534,90.5,98.1,99.1,2.0,7.0
+Solid waste,46595,45097,74.3,91.0,94.8,2.0,18.0
+Streets & public works,21811,20610,63.3,83.6,90.1,4.0,37.0
+Water & sewer,16173,15232,66.4,79.3,87.4,3.0,57.0
