@@ -15,16 +15,16 @@ I analyzed about 857,000 requests from Kansas City's 311 system (February 2021 t
 The Power BI file is in `dashboard/kc-311-dashboard.pbix`. It loads the aggregate tables in `outputs/`.
 
 **Overview:** weekly volume, the last four weeks against the same weeks last year, and seasonality by month.
-![Overview](figures/dashboard_overview.png)
+![Overview](outputs/figures/dashboard_overview.png)
 
 **Forecast:** actual volume against two forecast versions, with a table that marks each week as inside or outside the likely range.
-![Forecast](figures/dashboard_forecast.png)
+![Forecast](outputs/figures/dashboard_forecast.png)
 
 **Requests:** what residents ask for, and how requests are submitted (phone, mobile app, web form).
-![Requests](figures/dashboard_requests.png)
+![Requests](outputsfigures/dashboard_requests.png)
 
 **Where and how fast:** requests by council district and how quickly each type of work gets resolved.
-![Where and how fast](figures/dashboard_where_how_fast.png)
+![Where and how fast](outputs/figures/dashboard_where_how_fast.png)
 
 ## Data
 
