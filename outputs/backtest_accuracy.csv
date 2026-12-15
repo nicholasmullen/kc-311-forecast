@@ -1,0 +1,6 @@
+model,wape_1_week,wape_4_weeks,wape_8_weeks
+Ridge v2 (holiday flags),8.2,9.5,10.6
+Ridge v1,8.7,9.9,10.8
+Gradient boosting,11.4,11.5,12.9
+Last observed value,10.8,13.1,17.9
+"Same week, 2 prior years",13.6,13.6,13.6
